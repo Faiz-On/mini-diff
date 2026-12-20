@@ -7,17 +7,30 @@ if(NOT CMAKE_BUILD_TYPE)
   set(CMAKE_BUILD_TYPE Release)
 endif()
 
+# VS Code's CMake Tools builds Debug by default. Keep the debug info but optimise as well,
+# otherwise the timings the program reports are several times too slow.
+if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+  set(CMAKE_CXX_FLAGS_DEBUG "-g -O2")
+endif()
+# Link the compiler's own libraries in, so the programs run on PCs without MinGW.
+if(MINGW)
+  add_link_options(-static)
+endif()
+
 # Command-line diff tool and the test/benchmark program (no raylib needed)
-add_executable(mydiff main.cpp diff.hpp)
-add_executable(tests  tests.cpp diff.hpp)
+add_executable(mydiff main.cpp args.cpp diff.hpp algorithms.hpp)
+add_executable(tests  tests.cpp diff.hpp editor.hpp algorithms.hpp)
 if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
   target_compile_options(mydiff PRIVATE -Wall -Wextra)
   target_compile_options(tests  PRIVATE -Wall -Wextra)
 endif()
+if(WIN32)
+  target_link_libraries(mydiff PRIVATE shell32)
+endif()
 
 # Windows icon + version info. windres cannot cope with spaces in paths (e.g. "D:/Mini diff"),
 # so the .rc and .ico are copied into the build folder and windres runs there with relative names.
-set(DIFFPP_SOURCES gui.cpp filedialog.cpp diff.hpp)
+set(DIFFPP_SOURCES gui.cpp filedialog.cpp args.cpp diff.hpp editor.hpp algorithms.hpp logo_png.h)
 set(DIFFPP_RES_OBJ "")
 # project layout:  <root>/src (this file)   <root>/assets (icon)   <root>/test   <root>/build
 get_filename_component(DIFFPP_ASSETS "${CMAKE_CURRENT_SOURCE_DIR}/../assets" ABSOLUTE)
@@ -50,11 +63,11 @@ find_library(RAYLIB_LIB NAMES raylib libraylib PATHS "${RAYLIB_DIR}/src" NO_DEFA
 if(RAYLIB_LIB AND EXISTS "${RAYLIB_DIR}/src/raylib.h")
   message(STATUS "raylib header : ${RAYLIB_DIR}/src/raylib.h")
   message(STATUS "raylib library: ${RAYLIB_LIB}")
-  add_executable(diffpp ${DIFFPP_SOURCES})
+  add_executable(diffpp WIN32 ${DIFFPP_SOURCES})   # WIN32: no console window
   target_include_directories(diffpp PRIVATE "${RAYLIB_DIR}/src")
   target_link_libraries(diffpp PRIVATE "${RAYLIB_LIB}")
   if(WIN32)
-    target_link_libraries(diffpp PRIVATE opengl32 gdi32 winmm shell32 comdlg32)
+    target_link_libraries(diffpp PRIVATE opengl32 gdi32 winmm shell32 ole32 uuid)
   endif()
   if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
     target_compile_options(diffpp PRIVATE -Wall -Wextra)

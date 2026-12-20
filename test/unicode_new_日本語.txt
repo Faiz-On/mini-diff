@@ -1,0 +1,7 @@
+Greetings in different languages
+English: Hello, how are you today?
+Japanese: こんばんは、お元気ですか？
+Chinese: 你好，今天天气很好。
+Russian: Привет, как твои дела?
+Emoji: 🍎 apple, 🍊 orange, 🍇 grapes
+Math: α + β = δ, ∏ from i = 1 to n

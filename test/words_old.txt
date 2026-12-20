@@ -1,0 +1,9 @@
+Diff++ Lab Report - Week 3
+
+The program reads two text files and compares them line by line.
+Each distinct line is stored in a hash table and given an integer ID.
+Myers' algorithm then finds the shortest edit script in O(ND) time.
+The result is shown side by side, with deleted lines in red.
+Testing was done on 500 random pairs of files.
+All tests passed on the first attempt.
+Submitted by: Group 4, Section B

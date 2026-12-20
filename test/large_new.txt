@@ -1,0 +1,5961 @@
+00000 tango india 63734 changed
+00001 november hotel 31722 changed
+00002 foxtrot hotel 36630 changed
+00003 juliet november 75974 changed
+00004 november bravo 3905
+00005 charlie november 93378 changed
+00006 mike tango 98394 changed
+00007 romeo golf 93850
+00008 romeo november 28893
+00009 oscar sierra 36463
+00010 papa quebec 80692 changed
+00012 charlie tango 91610 changed
+00013 mike golf 28564 changed
+00015 hotel mike 78700 changed
+00016 oscar romeo 16361
+00017 mike charlie 72357
+00018 alpha mike 74928 changed
+00019 papa november 94919 changed
+00021 india lima 34060 changed
+00022 sierra quebec 78525 changed
+00023 bravo mike 47785 changed
+inserted after 00023 hotel
+00024 foxtrot charlie 80668 changed
+00025 charlie quebec 33442 changed
+00026 november india 24382 changed
+00027 quebec charlie 30384 changed
+00028 hotel foxtrot 60589
+00029 mike india 83886
+00030 romeo hotel 89733
+00031 papa november 22010 changed
+00032 bravo kilo 52581
+00033 india charlie 27653
+00034 foxtrot romeo 16270 changed
+00035 papa mike 84259
+00036 romeo foxtrot 32197 changed
+00037 foxtrot india 67272 changed
+00038 romeo romeo 34438
+00039 foxtrot bravo 61481 changed
+00040 tango lima 75217 changed
+00041 echo quebec 64686
+00042 charlie bravo 14371
+00043 tango bravo 8791 changed
+00044 juliet oscar 69323 changed
+00045 mike mike 78104
+00046 oscar quebec 32953
+00047 romeo alpha 89166
+00048 delta romeo 98419
+00049 india kilo 14621
+00050 juliet november 20730
+00051 oscar alpha 94646
+00052 india quebec 99871
+00053 foxtrot quebec 13947
+00054 juliet quebec 79818
+00055 tango november 50144 changed
+00056 kilo papa 26044 changed
+00057 echo oscar 77388 changed
+00058 papa alpha 14662
+00059 hotel echo 2146 changed
+00060 bravo hotel 74364
+00061 oscar lima 26829 changed
+00063 romeo echo 16828
+00064 papa romeo 21643
+00065 oscar mike 85646 changed
+00066 juliet lima 67182 changed
+00067 papa charlie 46200 changed
+00068 quebec foxtrot 1449 changed
+00069 romeo india 7849 changed
+inserted after 00069 golf
+00070 hotel charlie 44313
+00072 hotel sierra 28864
+00073 lima bravo 67763 changed
+00074 bravo hotel 8834
+00076 quebec hotel 36500
+00077 papa golf 70678
+00078 echo sierra 75525
+00079 papa hotel 61993
+00080 november golf 12363
+00081 delta november 46438
+00082 november november 61213
+00083 bravo delta 7944
+00084 bravo juliet 1587 changed
+00085 sierra golf 54734 changed
+00086 romeo oscar 18373
+00087 november foxtrot 36509
+00088 charlie foxtrot 4910 changed
+00089 oscar romeo 12833
+00090 bravo romeo 1934
+00091 charlie hotel 21798
+00092 oscar kilo 80844 changed
+00093 papa india 75634 changed
+00094 foxtrot mike 282
+00095 kilo quebec 20394 changed
+00096 juliet november 91303
+00097 romeo papa 20289
+00098 golf juliet 28534
+00099 bravo sierra 96434
+00100 quebec juliet 65388 changed
+00101 kilo bravo 6572
+00102 sierra papa 65909
+00103 echo romeo 29311 changed
+00104 hotel oscar 20087 changed
+00105 charlie tango 8907
+00107 sierra hotel 75880
+00108 tango papa 86885 changed
+00109 bravo november 53205 changed
+00110 papa alpha 43749 changed
+00111 hotel papa 64469 changed
+00112 golf mike 56374 changed
+00113 tango foxtrot 44054 changed
+00114 mike charlie 13193 changed
+00115 charlie alpha 60068
+inserted after 00115 romeo
+00117 charlie romeo 27938
+00118 quebec india 17361
+00119 papa foxtrot 4284 changed
+00120 lima juliet 20676
+00121 oscar romeo 92214
+00122 sierra charlie 5299 changed
+00123 delta bravo 76397 changed
+00124 alpha golf 22273 changed
+00125 delta echo 34664
+00126 juliet tango 68955 changed
+00127 romeo echo 35697
+00128 juliet tango 27607
+00129 quebec delta 65066 changed
+00130 india quebec 64032
+inserted after 00130 kilo
+00131 india bravo 12097
+00132 november india 5778
+00133 alpha kilo 17146
+00134 india foxtrot 97154
+00135 oscar romeo 92493
+00136 november romeo 1267
+00137 hotel oscar 19493 changed
+00138 bravo sierra 15429 changed
+00139 lima sierra 72420
+00140 echo november 16704
+00141 kilo sierra 31359 changed
+00143 hotel delta 46357
+00144 romeo november 81351
+00145 echo hotel 21299
+00146 foxtrot november 3248
+inserted after 00146 foxtrot
+00147 lima charlie 6411 changed
+inserted after 00147 india
+00148 papa oscar 86288 changed
+00149 delta mike 5075
+00151 oscar lima 40001
+00152 hotel hotel 3101
+00153 golf mike 43025
+00154 foxtrot india 54499 changed
+00155 lima quebec 52386
+00156 echo hotel 67211 changed
+00157 delta india 23405
+00158 sierra india 5014
+00159 delta tango 56959
+00160 lima kilo 57199
+00161 alpha delta 63281 changed
+00162 mike sierra 24914
+00163 quebec india 69582 changed
+00164 november alpha 68146
+00165 romeo golf 47739
+00166 november charlie 87062
+00167 sierra romeo 38036 changed
+00168 delta juliet 66469
+inserted after 00168 kilo
+00169 sierra charlie 62195 changed
+00171 echo golf 55108
+00172 mike foxtrot 80676
+00173 india juliet 85466 changed
+00174 romeo alpha 39829
+00175 juliet golf 56346
+00176 hotel bravo 29071 changed
+00179 papa foxtrot 86356
+00180 charlie juliet 67561
+00182 hotel juliet 29444
+00183 golf echo 3201
+00184 bravo hotel 62277
+00185 tango charlie 59692
+00186 november sierra 25485
+00187 hotel mike 73499 changed
+00188 golf alpha 89795 changed
+00189 hotel papa 2711 changed
+00190 hotel foxtrot 91214
+00191 juliet india 54470 changed
+00193 juliet juliet 71082 changed
+00194 quebec romeo 78047
+00195 delta alpha 31398 changed
+00196 quebec november 71810
+00197 foxtrot delta 59151 changed
+00198 papa oscar 33972
+00199 hotel india 68327
+00200 papa hotel 35992
+00201 oscar charlie 93525
+00202 foxtrot mike 24811 changed
+00203 alpha tango 11327 changed
+00204 kilo foxtrot 68430 changed
+00205 hotel mike 90957
+00206 echo golf 8418
+00207 mike november 13575 changed
+00208 romeo oscar 54496
+00209 tango papa 76854 changed
+00210 hotel papa 73067 changed
+00211 lima golf 5500 changed
+inserted after 00211 golf
+00212 lima alpha 87107 changed
+00213 juliet mike 54921
+00214 romeo romeo 79069
+00215 hotel papa 28760
+00216 india november 63654
+00217 alpha mike 44057
+00218 papa romeo 72299 changed
+00219 tango bravo 83634 changed
+00220 november juliet 5103 changed
+00221 juliet echo 91213 changed
+00222 echo india 44556 changed
+00223 foxtrot bravo 34099
+00224 papa juliet 96813 changed
+00225 juliet kilo 24218 changed
+00226 mike india 98567
+00227 november india 10735
+00228 delta india 43749 changed
+00229 sierra golf 76313 changed
+00230 india juliet 99697 changed
+00231 bravo alpha 32411
+00232 golf alpha 81439
+00233 echo hotel 16544
+00234 romeo juliet 13164 changed
+00235 golf oscar 91680
+inserted after 00235 november
+00236 kilo india 97136 changed
+00237 sierra alpha 14002 changed
+00238 lima mike 71036 changed
+00239 romeo hotel 10749 changed
+00240 sierra delta 82685 changed
+00241 mike mike 93718
+00242 quebec hotel 53465 changed
+inserted after 00242 quebec
+00243 hotel delta 91382
+00244 juliet tango 15866
+00245 sierra bravo 45508
+00247 quebec juliet 45123 changed
+00248 kilo alpha 55057
+00249 papa delta 56822
+00250 lima oscar 92708
+00251 echo november 23086
+00252 quebec india 80728
+inserted after 00252 delta
+00254 echo sierra 24164 changed
+00255 kilo hotel 11359
+00256 bravo hotel 32767 changed
+00257 oscar sierra 79997
+00258 golf india 14760 changed
+00259 papa kilo 23834
+00260 papa golf 46507
+inserted after 00260 delta
+00261 oscar echo 19265 changed
+00262 tango india 72848
+00263 november mike 86444 changed
+00264 golf echo 27103 changed
+00265 hotel papa 64082 changed
+00268 charlie juliet 29045
+00269 mike hotel 40135
+00270 delta juliet 18441 changed
+00271 alpha papa 99959 changed
+00272 november romeo 43357
+00273 lima oscar 35509
+00274 juliet india 30217
+00275 delta golf 41359
+00276 hotel oscar 17496 changed
+inserted after 00276 hotel
+00277 foxtrot golf 28361
+00278 papa india 94972
+00279 sierra quebec 78222
+00280 lima quebec 33398 changed
+00281 quebec juliet 97832 changed
+00282 delta hotel 37068 changed
+00283 romeo tango 75289 changed
+00284 bravo bravo 72529
+00285 juliet echo 83606
+00286 alpha kilo 90392 changed
+00288 papa oscar 44657
+00289 foxtrot bravo 33092
+00291 golf mike 87796 changed
+00292 sierra bravo 19887
+00293 papa tango 25725 changed
+00294 kilo lima 61785 changed
+00295 romeo november 79471
+00297 quebec mike 59049
+00298 oscar juliet 77139
+00299 november juliet 74531
+00301 romeo oscar 94166 changed
+00302 golf india 86563
+00303 india alpha 77004 changed
+00304 foxtrot romeo 9838
+00305 foxtrot alpha 53545
+00306 hotel tango 15568 changed
+00307 tango romeo 97834 changed
+00308 juliet juliet 92141
+inserted after 00308 india
+00309 oscar charlie 90096
+00310 hotel india 81927
+inserted after 00310 papa
+00311 sierra golf 55723
+00313 sierra hotel 75454 changed
+00315 oscar romeo 91218 changed
+00316 sierra juliet 57560
+00317 delta oscar 90266
+00318 foxtrot hotel 96662 changed
+inserted after 00318 foxtrot
+00319 golf golf 17383 changed
+00320 oscar hotel 81087 changed
+00321 golf lima 82199 changed
+00322 kilo tango 32816
+00324 sierra sierra 2719
+00325 foxtrot lima 4604 changed
+00326 foxtrot papa 68021
+00327 foxtrot golf 9596 changed
+00328 hotel foxtrot 34883 changed
+00329 papa charlie 61605
+00330 lima november 43687
+00331 kilo delta 21079
+00332 kilo november 90921
+00333 papa juliet 86846
+00334 mike romeo 4809
+00335 oscar november 22562 changed
+00336 india kilo 15194
+00337 golf alpha 25725 changed
+00338 romeo oscar 11930 changed
+00339 echo bravo 30112 changed
+00340 lima tango 99148
+00341 papa oscar 99613
+00342 bravo golf 35003
+00343 romeo echo 37752
+00344 hotel echo 31520 changed
+00345 alpha tango 31365
+00346 foxtrot juliet 72199
+00347 alpha romeo 53476
+00348 charlie hotel 14871
+00349 echo foxtrot 5769 changed
+00350 echo papa 93926
+00351 juliet quebec 92459
+00352 india november 63242
+00353 papa hotel 59871
+00354 romeo echo 50277
+00355 golf tango 66616
+00356 india kilo 3926 changed
+inserted after 00356 alpha
+00357 november kilo 66550
+00358 india alpha 37072
+00359 juliet sierra 76011
+00360 sierra charlie 10830 changed
+00361 romeo papa 45236
+00363 romeo mike 59682
+00364 kilo golf 91422
+00365 echo lima 41005 changed
+00366 quebec juliet 98635 changed
+00367 romeo echo 78688 changed
+00368 mike mike 86991
+00369 echo papa 4852
+00370 juliet quebec 81481 changed
+00371 papa bravo 66472 changed
+00372 tango bravo 366 changed
+00373 alpha echo 53736
+00374 echo charlie 61537
+00375 india kilo 81691
+00376 mike sierra 16114 changed
+00377 india quebec 29864 changed
+00378 bravo lima 40648 changed
+00379 tango charlie 30771
+00380 bravo papa 6951 changed
+00381 tango tango 73172 changed
+00382 alpha tango 83393 changed
+00383 juliet alpha 6028
+00384 bravo india 6158 changed
+00385 lima lima 56450
+00386 echo hotel 69621
+00387 november sierra 89364
+00388 india foxtrot 71758 changed
+00389 charlie tango 50140
+00390 tango hotel 65230
+00391 sierra echo 30433
+00392 india hotel 20297 changed
+00393 mike tango 88854 changed
+00394 sierra juliet 53430 changed
+00395 november echo 48268 changed
+00396 sierra juliet 83746
+00397 india charlie 60550 changed
+00398 juliet golf 50422
+00399 papa delta 31091
+00400 lima juliet 5546 changed
+00401 sierra juliet 91655
+00402 romeo foxtrot 38513 changed
+00403 mike india 1061
+00404 sierra bravo 79482
+00405 india juliet 67237 changed
+00406 tango lima 28705
+00407 golf tango 32850
+00408 echo delta 82242
+00409 bravo juliet 57779
+00410 india kilo 95092 changed
+00411 echo charlie 38680
+00412 kilo bravo 37971 changed
+00413 juliet hotel 26822 changed
+00414 lima golf 68971 changed
+00415 delta mike 95479 changed
+00416 delta charlie 12396 changed
+00417 kilo delta 61385
+00418 charlie echo 98848
+00419 golf hotel 77767 changed
+00420 lima charlie 51717
+00421 kilo hotel 5139 changed
+00422 delta oscar 48311
+00423 india sierra 49941
+00424 lima delta 88452
+00425 hotel papa 3280
+00426 oscar quebec 53372 changed
+00427 tango hotel 84889
+00428 foxtrot golf 3482 changed
+00429 delta kilo 54397 changed
+00430 tango quebec 1719 changed
+00431 papa papa 34588 changed
+00432 delta hotel 70457
+00433 echo mike 59459
+00434 lima romeo 54935
+00435 sierra echo 54379
+00436 delta papa 80694
+00437 november india 4288
+00438 lima golf 58115
+00439 oscar hotel 47537
+00440 delta lima 71364
+00441 hotel mike 69453 changed
+00442 india golf 16011
+00443 oscar charlie 86870
+00444 foxtrot golf 79504 changed
+00445 hotel oscar 36047 changed
+00447 charlie romeo 27152
+00448 sierra golf 30539
+00449 kilo echo 78116
+00450 alpha india 18964
+00451 echo romeo 32853
+00452 papa mike 56186 changed
+00453 alpha echo 1947
+inserted after 00453 delta
+00454 echo november 2355 changed
+00455 kilo alpha 22838
+00456 golf lima 51195 changed
+00457 november quebec 14896
+00458 charlie papa 58756
+00459 lima quebec 77812
+00460 delta oscar 66039
+00461 hotel tango 5683
+00462 kilo lima 6822 changed
+00463 alpha bravo 62781
+00464 mike november 89928
+00465 delta papa 93375
+00466 oscar charlie 10589
+00467 kilo tango 19442
+00468 charlie echo 36046
+00469 tango sierra 71874
+00470 romeo alpha 69181 changed
+00471 quebec juliet 59469
+00472 romeo quebec 17890 changed
+00473 lima tango 94877 changed
+00474 lima oscar 90584 changed
+00475 oscar hotel 54239
+inserted after 00475 lima
+00476 kilo oscar 52262
+00477 juliet juliet 75246 changed
+00478 oscar india 76401 changed
+00480 papa charlie 11957
+00482 delta lima 17054
+00483 romeo bravo 76869
+00484 romeo romeo 43207
+00485 delta november 46346
+00486 november bravo 37700
+00487 quebec juliet 19029 changed
+00488 mike sierra 32532 changed
+00489 golf echo 86079
+00490 papa hotel 14184
+00491 lima romeo 48176
+00492 delta india 75248
+00493 hotel november 73526
+00494 tango tango 88470
+00495 echo november 52980 changed
+00496 india alpha 23647
+00497 india juliet 44541
+inserted after 00497 romeo
+00498 lima alpha 23777
+00499 november alpha 84139 changed
+00500 mike charlie 18595
+00501 alpha charlie 97794
+00502 quebec golf 49308
+00503 november oscar 44681
+00504 hotel quebec 18156 changed
+00505 kilo sierra 78148
+inserted after 00505 juliet
+00506 charlie bravo 20392
+00507 foxtrot tango 6522
+00508 echo sierra 79954 changed
+00509 echo mike 77399 changed
+00510 oscar november 35804
+00511 golf quebec 14918
+00512 lima november 14534
+00513 charlie golf 1957 changed
+00514 quebec juliet 5952
+00515 hotel mike 78554
+00516 bravo alpha 26794
+00517 kilo delta 33021 changed
+00518 india juliet 43007
+00519 sierra juliet 66719 changed
+00520 november foxtrot 16932
+00521 mike romeo 92231
+00522 hotel quebec 73233
+inserted after 00522 quebec
+00524 bravo november 2456
+00525 mike quebec 26484 changed
+00526 sierra november 75156
+00527 alpha bravo 8679 changed
+00528 india charlie 38408 changed
+00529 kilo bravo 59393 changed
+00530 quebec golf 76344 changed
+00531 november delta 31891
+00532 lima hotel 83558 changed
+00533 papa oscar 58024 changed
+00534 bravo oscar 18314 changed
+00535 kilo foxtrot 10011
+00536 echo lima 2550 changed
+00537 papa papa 50393 changed
+00538 lima echo 30968
+00539 delta echo 33550
+00540 golf foxtrot 78957
+inserted after 00540 quebec
+00541 echo charlie 23218
+00542 papa oscar 98886
+00543 sierra sierra 58838
+00544 kilo lima 93705 changed
+00545 mike delta 61235 changed
+00546 alpha golf 21531 changed
+00547 foxtrot alpha 49785 changed
+00548 bravo lima 66497
+00549 charlie juliet 60521
+00550 papa romeo 75161 changed
+00551 golf golf 58653 changed
+00552 charlie tango 77867
+00553 bravo foxtrot 75865 changed
+00554 mike juliet 66881 changed
+inserted after 00554 delta
+00556 oscar golf 89397 changed
+00557 papa romeo 14192 changed
+00558 bravo oscar 13566
+00559 kilo charlie 66132
+00560 foxtrot bravo 32472
+00561 oscar oscar 68690
+00562 quebec tango 20807
+00563 lima lima 37079
+00564 golf india 68082 changed
+00566 papa tango 57400 changed
+00568 mike juliet 33029
+00569 tango echo 43694
+00570 kilo november 3821 changed
+00571 echo lima 40662
+00572 mike echo 77993
+00573 charlie juliet 73259
+00574 mike kilo 16750
+00575 quebec charlie 84675
+00576 november quebec 47425
+00577 alpha lima 40483
+00578 foxtrot golf 44791
+00579 papa golf 29693
+00580 alpha mike 70860 changed
+00581 juliet delta 66543
+00582 lima kilo 88327 changed
+00583 kilo tango 17176
+00584 tango mike 20218
+inserted after 00584 kilo
+00585 foxtrot foxtrot 90812
+00586 india mike 74636 changed
+00587 foxtrot charlie 74792 changed
+00588 lima hotel 58222
+00589 tango juliet 98617
+00590 oscar hotel 69993
+00591 hotel juliet 61474
+00592 golf lima 88907
+00593 sierra oscar 60513
+00594 juliet mike 65916
+00595 quebec november 21241
+00596 golf tango 18140
+00597 india bravo 84040
+00598 papa lima 72684
+00599 delta quebec 16341
+00600 juliet echo 39077 changed
+00601 tango quebec 72553 changed
+00602 echo november 12021
+00603 hotel oscar 45820
+00604 alpha november 6980
+00605 mike quebec 49015
+00607 romeo mike 58665 changed
+00608 foxtrot alpha 80685 changed
+00609 charlie tango 8320 changed
+00610 bravo juliet 61925
+00611 echo papa 58799
+00612 tango alpha 10384
+00613 alpha india 28266
+00614 echo romeo 95320
+00615 tango quebec 55476
+00616 delta juliet 31147
+00617 juliet delta 6258
+inserted after 00617 romeo
+00618 quebec alpha 52244 changed
+00619 tango oscar 8232
+00620 india alpha 86975 changed
+00621 mike mike 95379 changed
+00622 quebec sierra 31711
+00623 delta foxtrot 36647 changed
+00624 kilo lima 35169 changed
+00625 hotel sierra 54600
+00626 foxtrot charlie 68614
+00627 tango juliet 24338 changed
+00628 romeo quebec 66535
+00629 romeo alpha 51177
+00630 mike hotel 25502 changed
+00631 mike lima 33246
+00632 mike foxtrot 34174 changed
+00633 lima hotel 96068
+00634 delta sierra 96362
+00635 kilo echo 5811
+00636 lima romeo 44374
+00637 sierra foxtrot 52907 changed
+00638 hotel kilo 69434 changed
+00639 charlie oscar 4847
+00640 juliet golf 5741
+00641 mike lima 47946 changed
+inserted after 00641 papa
+00642 juliet quebec 52196
+00643 romeo papa 33202
+00644 kilo papa 89142 changed
+00645 alpha golf 40189 changed
+00646 quebec sierra 9766 changed
+00647 papa tango 63471 changed
+00648 kilo sierra 30935 changed
+00649 lima golf 51711 changed
+00650 oscar delta 42830 changed
+00651 golf foxtrot 47986 changed
+00652 november papa 95399 changed
+00653 tango foxtrot 71496
+00655 tango india 19619 changed
+00656 juliet juliet 58447
+00657 tango november 21842
+00658 lima foxtrot 59851 changed
+00659 bravo lima 80589
+00660 november india 83816
+00661 bravo charlie 87973
+00662 mike lima 67251
+00663 lima echo 30803 changed
+00664 tango oscar 4561
+00665 foxtrot echo 43370 changed
+00666 lima lima 50181
+00668 echo oscar 48623
+00670 sierra echo 69397
+00671 lima mike 41207
+00672 india hotel 14869
+00673 alpha foxtrot 65410
+00674 kilo sierra 55307 changed
+00675 delta india 34116
+00676 oscar golf 80199
+00677 echo juliet 80528 changed
+00678 delta echo 9706
+00680 alpha bravo 5619 changed
+00681 hotel sierra 84848 changed
+00682 hotel echo 84233 changed
+00683 juliet juliet 20644
+00684 foxtrot lima 66683
+00685 alpha kilo 44555 changed
+00686 echo hotel 64752
+00688 sierra lima 61263
+00689 quebec quebec 80859 changed
+00690 charlie charlie 40539
+00691 mike papa 68903
+00692 november november 75353
+00693 oscar oscar 94288 changed
+00694 charlie oscar 61057
+00695 lima quebec 96829 changed
+00696 romeo sierra 23850
+00697 echo november 65911
+00698 foxtrot romeo 13875 changed
+00699 charlie echo 26238 changed
+00700 foxtrot kilo 92973
+00701 hotel lima 68012
+00702 alpha charlie 68103 changed
+00703 foxtrot golf 94050 changed
+00704 romeo foxtrot 61821 changed
+00705 romeo charlie 65873
+00706 foxtrot lima 62924 changed
+00707 lima romeo 82278 changed
+00708 echo sierra 4285 changed
+00709 sierra bravo 3718
+00710 charlie bravo 84076
+00711 sierra india 85344
+00712 golf sierra 54602
+00713 romeo foxtrot 94147 changed
+00714 papa foxtrot 8299 changed
+00715 oscar golf 73988 changed
+00716 mike juliet 59446
+00717 charlie bravo 20719
+00718 sierra sierra 80584 changed
+00720 november kilo 86146 changed
+00721 juliet hotel 72500 changed
+00722 foxtrot kilo 85631 changed
+00723 romeo delta 41827
+00724 hotel oscar 16059
+00725 juliet india 54771 changed
+00726 echo delta 6632
+00727 juliet mike 80658
+00728 mike juliet 32392 changed
+00729 kilo sierra 94519
+00730 papa tango 93780 changed
+00731 oscar tango 76318 changed
+00732 foxtrot oscar 9159 changed
+00733 tango oscar 99581 changed
+00734 quebec oscar 31552
+00735 golf sierra 46254
+00736 sierra romeo 68019 changed
+00737 delta echo 47750 changed
+00738 papa juliet 70345
+00739 alpha delta 56482
+00740 echo india 95355
+00741 lima mike 47964
+00742 bravo mike 6705
+00743 sierra romeo 25513
+00744 lima romeo 37827
+00745 lima quebec 46840 changed
+00746 oscar romeo 36663
+00747 bravo golf 2272 changed
+00748 mike charlie 75060 changed
+00749 lima kilo 73116
+00750 foxtrot golf 95414 changed
+00751 tango quebec 52610
+00752 quebec bravo 5938
+00753 sierra lima 87032 changed
+inserted after 00753 juliet
+00754 india quebec 25277 changed
+00755 oscar echo 79463
+00756 quebec echo 42987
+00757 sierra papa 12180 changed
+00758 mike bravo 83006 changed
+00759 golf foxtrot 15476 changed
+00760 quebec quebec 69774
+00762 delta tango 97782 changed
+00763 mike mike 13697 changed
+00764 delta tango 94590 changed
+inserted after 00764 echo
+00765 alpha tango 62205
+00766 india sierra 75711
+00767 hotel bravo 76483
+00768 papa foxtrot 68712
+00769 sierra golf 56550 changed
+00770 alpha foxtrot 59682 changed
+00771 delta golf 2482
+00772 oscar kilo 54890
+00773 echo november 90505
+00774 alpha romeo 89527 changed
+00775 tango papa 96447
+00776 bravo echo 67984
+00777 echo echo 78161 changed
+00778 sierra golf 91832 changed
+00779 kilo foxtrot 60249
+00780 charlie alpha 28130 changed
+00781 lima india 79963
+00782 papa golf 32311
+00783 india romeo 39124
+00784 oscar delta 18596 changed
+00786 lima mike 40231 changed
+00787 alpha india 9823 changed
+00788 sierra romeo 49767
+inserted after 00788 papa
+00789 mike lima 19198
+00790 foxtrot papa 30252 changed
+00791 foxtrot tango 81189 changed
+00792 india papa 28047
+00794 hotel echo 16578 changed
+00795 delta tango 97110
+00796 kilo india 20787 changed
+00797 bravo quebec 29579
+00798 juliet bravo 32728 changed
+00799 lima mike 65062 changed
+00800 papa delta 89285
+00802 foxtrot november 85575
+00803 papa papa 85267
+00804 juliet november 22607 changed
+00805 delta echo 32912 changed
+00806 bravo romeo 7785 changed
+00807 bravo foxtrot 54773
+00808 alpha november 72593 changed
+00810 juliet bravo 1214
+inserted after 00811 alpha
+00812 delta kilo 37298
+00813 oscar romeo 68723
+00814 alpha delta 44920 changed
+00815 oscar india 25272
+00816 oscar delta 32309 changed
+00817 oscar india 94188
+00818 foxtrot alpha 96549
+00819 quebec india 64491 changed
+00820 golf foxtrot 80079
+00821 mike november 67538
+inserted after 00821 sierra
+00823 delta foxtrot 18430
+00825 alpha india 50275
+00826 romeo alpha 43746 changed
+00827 india kilo 39576
+00828 mike foxtrot 57603 changed
+00829 india lima 90802
+00831 charlie quebec 31529 changed
+00832 foxtrot mike 89925
+00833 india mike 54369 changed
+00834 kilo sierra 3268 changed
+00835 tango hotel 28721
+00836 echo papa 20078
+00837 india bravo 2575 changed
+00838 hotel romeo 72356 changed
+00839 romeo golf 99858
+00840 hotel tango 10730
+00841 alpha kilo 32675 changed
+00842 lima charlie 73946
+00843 india tango 79803 changed
+00844 quebec golf 75065
+00845 romeo echo 21566
+00846 kilo quebec 57912
+00847 delta golf 93967
+00848 sierra papa 11919
+00849 sierra oscar 89804 changed
+00851 november oscar 73912
+00852 bravo romeo 60604
+00853 papa juliet 6436 changed
+00854 india alpha 97754
+00855 golf sierra 9572
+00857 charlie romeo 7897
+00858 charlie papa 4159
+00859 juliet november 23590
+00860 echo november 49081
+00861 india foxtrot 56464 changed
+00862 mike charlie 89486
+00863 bravo quebec 60390 changed
+00864 lima delta 23392
+00865 bravo foxtrot 86606 changed
+00866 india delta 71532 changed
+00867 alpha juliet 60686
+00868 romeo november 69721
+00869 mike hotel 32441
+00870 oscar lima 20332
+00872 oscar alpha 95807 changed
+00873 november tango 2050
+00874 quebec alpha 9254 changed
+00875 delta tango 4400
+00876 echo foxtrot 99330 changed
+00877 bravo hotel 97064
+00878 bravo mike 57535
+00879 oscar quebec 48994 changed
+00880 foxtrot bravo 3367 changed
+00881 papa kilo 62033 changed
+00882 sierra kilo 75690
+00883 sierra charlie 39263 changed
+00884 charlie foxtrot 66964 changed
+00885 quebec hotel 54206
+00886 juliet india 7989
+00888 mike sierra 87854 changed
+00889 papa bravo 45143
+00890 sierra lima 30059 changed
+00891 charlie sierra 55511 changed
+00893 romeo papa 31584
+00894 hotel juliet 92743
+00895 echo oscar 7552
+00896 mike lima 14025 changed
+00897 romeo quebec 17575
+00898 mike hotel 33422
+00899 juliet bravo 79265 changed
+00900 charlie oscar 48637
+00901 charlie romeo 94972
+00902 india tango 56270 changed
+inserted after 00902 oscar
+00903 mike tango 79026
+00905 mike echo 20946 changed
+00906 hotel november 36073 changed
+00907 quebec sierra 29098 changed
+00909 bravo november 18017 changed
+00910 echo quebec 58349 changed
+00911 alpha tango 8311 changed
+00912 delta sierra 99180 changed
+00913 tango foxtrot 26813 changed
+00914 golf papa 94334 changed
+00915 foxtrot hotel 5739 changed
+00916 quebec delta 52508 changed
+00917 lima kilo 54254
+inserted after 00917 foxtrot
+00918 india juliet 64958 changed
+00919 delta november 41665 changed
+00920 romeo sierra 75909
+00921 sierra november 52699 changed
+00922 golf kilo 30149
+00923 mike sierra 32208
+00924 quebec echo 91775 changed
+00925 kilo india 64044
+00926 papa oscar 22050
+00927 lima foxtrot 18344
+00928 romeo papa 24123
+00929 romeo bravo 68674
+00930 india november 67760 changed
+00931 hotel kilo 81598 changed
+00932 mike india 71554 changed
+00933 echo alpha 28668
+00934 quebec oscar 48916
+00935 bravo tango 83588
+00936 tango papa 86413
+00937 papa alpha 866
+00938 romeo romeo 53914
+00939 sierra india 41098 changed
+00940 delta tango 17664 changed
+00941 alpha quebec 91469
+00942 november foxtrot 14026
+00943 mike bravo 46040 changed
+00944 hotel golf 81235
+00945 quebec india 46457
+00946 india mike 10357
+00947 lima mike 60161
+00949 hotel juliet 89658
+00950 sierra india 42946 changed
+00951 papa alpha 6442 changed
+inserted after 00951 sierra
+00952 echo juliet 69514 changed
+00953 bravo juliet 49327 changed
+00954 papa november 84529
+00955 kilo sierra 12499
+00956 quebec bravo 30115
+00959 india romeo 73860
+00960 lima papa 99125 changed
+00961 alpha golf 76943
+inserted after 00961 oscar
+00962 echo mike 10084
+00963 hotel golf 66377 changed
+00964 echo hotel 48434 changed
+00966 foxtrot november 44106 changed
+00967 mike kilo 79121 changed
+00968 bravo alpha 91067 changed
+00970 echo juliet 23729 changed
+00971 alpha india 59054
+00972 papa hotel 46636
+00973 romeo mike 56603
+00974 foxtrot sierra 86595
+00975 delta charlie 23183 changed
+00976 juliet hotel 93468
+00977 charlie charlie 35123
+00978 echo mike 93280
+00979 echo mike 41507
+00980 lima delta 11995
+inserted after 00980 romeo
+00981 papa sierra 67668 changed
+00982 lima india 13399
+00983 echo charlie 24561
+00984 sierra tango 46971 changed
+00985 romeo quebec 53483
+inserted after 00985 india
+00988 november charlie 19303 changed
+00989 mike alpha 38253
+00990 november mike 11101
+00991 romeo hotel 74967
+00992 lima sierra 95616 changed
+00993 mike foxtrot 18198
+inserted after 00993 romeo
+00994 foxtrot lima 34698 changed
+00995 echo delta 88047 changed
+00996 foxtrot november 36170
+00997 november juliet 63469
+00998 charlie lima 32990
+00999 november india 40042 changed
+01000 oscar kilo 96962 changed
+01001 charlie delta 18342 changed
+01002 oscar juliet 70420 changed
+01003 tango mike 43193
+01004 oscar kilo 56441
+01005 tango echo 39378
+01007 golf papa 41180
+01008 foxtrot papa 22245 changed
+inserted after 01008 romeo
+01009 juliet papa 75481
+01010 hotel kilo 49290
+01011 alpha romeo 7966 changed
+01012 mike hotel 5466 changed
+01013 sierra romeo 23583
+01014 hotel kilo 94265 changed
+01015 oscar golf 57469
+01016 juliet charlie 53627
+01017 juliet alpha 4687 changed
+01018 juliet hotel 33119
+01019 echo november 49412
+01020 charlie oscar 78372
+01021 papa sierra 52534
+01022 romeo quebec 90663
+01023 foxtrot india 33305 changed
+01024 lima romeo 77833
+01025 bravo romeo 27559 changed
+01026 lima foxtrot 84803
+01027 tango bravo 73822
+01028 mike kilo 56420
+01029 kilo hotel 84364 changed
+01030 oscar quebec 67173 changed
+01031 quebec romeo 76089
+01032 sierra hotel 58429
+01034 sierra quebec 19758
+01035 lima alpha 63277
+01036 kilo papa 75861 changed
+01037 charlie delta 95702
+01038 echo lima 40880
+01039 hotel bravo 11736 changed
+01040 quebec papa 45652
+01041 papa delta 57431
+01042 echo golf 72973 changed
+01043 juliet bravo 93163
+01044 sierra delta 19785 changed
+01045 delta foxtrot 97057
+01046 hotel quebec 22865
+01047 romeo foxtrot 43383
+01048 romeo november 60562
+01049 hotel mike 82543
+01050 sierra romeo 27799 changed
+01051 delta alpha 24263 changed
+01052 tango golf 58926
+inserted after 01052 quebec
+01053 november mike 15022 changed
+inserted after 01053 alpha
+01054 alpha golf 26972
+01055 india charlie 75674
+01056 delta romeo 24505
+01057 alpha romeo 10959 changed
+01058 mike charlie 37848 changed
+01059 papa quebec 83769
+01060 kilo hotel 84037 changed
+01061 tango mike 76939
+01062 delta lima 46135
+01063 oscar tango 22613
+01064 juliet tango 77354
+01065 november sierra 41470 changed
+01066 delta hotel 40026
+inserted after 01066 golf
+01067 delta foxtrot 48929
+01068 echo quebec 50916
+01069 november tango 18070
+inserted after 01069 india
+01070 sierra mike 55448
+01071 foxtrot papa 83296
+01072 alpha bravo 57135 changed
+01073 foxtrot papa 37858
+01074 charlie alpha 84843 changed
+01075 charlie charlie 92285 changed
+01076 lima alpha 63518
+01077 oscar romeo 42458 changed
+01078 romeo quebec 85599
+01079 papa november 89744
+01080 papa november 93079
+01081 romeo golf 56347 changed
+01082 romeo echo 49534 changed
+01083 hotel juliet 4285
+01084 tango oscar 2021 changed
+01085 juliet foxtrot 59942
+01086 sierra papa 72053
+01087 quebec papa 80526 changed
+01088 sierra november 23672 changed
+01089 lima romeo 99193
+01090 bravo oscar 71611
+inserted after 01090 tango
+01091 alpha charlie 17393 changed
+01092 hotel juliet 4224
+01093 oscar india 45688
+01094 charlie oscar 15386
+01095 hotel golf 96680
+01096 charlie romeo 766 changed
+01097 tango november 21755
+01098 tango echo 27082
+01099 golf bravo 74720
+01100 lima romeo 36842
+01101 papa oscar 38114 changed
+01102 kilo juliet 37923
+01103 tango foxtrot 9781 changed
+01104 delta echo 98316
+01105 november bravo 36349
+01106 echo echo 32725
+01107 echo kilo 32447
+01108 echo tango 62590 changed
+01109 sierra india 82288
+01110 november mike 59243
+01111 charlie charlie 52802
+01112 quebec india 91056
+01113 romeo lima 89262 changed
+01114 kilo sierra 324
+01115 quebec echo 378 changed
+01116 lima papa 7 changed
+01117 bravo charlie 82853 changed
+01118 golf papa 35197
+01120 romeo sierra 17117
+01121 papa foxtrot 65942 changed
+01122 bravo bravo 13051
+01123 oscar alpha 16284
+01124 charlie papa 68179 changed
+01125 alpha november 26518
+01126 india oscar 31505 changed
+01127 india charlie 85798
+01128 lima india 10803
+01129 lima foxtrot 6787
+01130 charlie bravo 46062 changed
+01131 hotel november 85915
+01132 delta sierra 48732 changed
+01133 golf papa 10215
+01134 echo sierra 29647
+01135 quebec oscar 1217
+01136 charlie bravo 97500 changed
+01137 november echo 62613
+01139 bravo bravo 60604 changed
+01141 papa india 91837 changed
+01142 echo echo 8966
+01143 quebec sierra 1110
+01144 tango foxtrot 57684
+01145 echo sierra 68406 changed
+01146 echo november 80750
+01147 oscar golf 11362
+01148 india india 61894 changed
+01150 mike lima 56280
+01151 kilo echo 32477
+01152 india charlie 32527
+01153 romeo tango 78644
+01154 tango juliet 90502
+01155 india kilo 5951 changed
+01156 quebec tango 66784
+01158 juliet golf 95469 changed
+01159 hotel kilo 19842 changed
+01160 india romeo 57071 changed
+inserted after 01160 november
+01162 india juliet 71033 changed
+01163 sierra november 47895
+01164 hotel mike 82656 changed
+01165 echo romeo 6217 changed
+01166 oscar india 92364 changed
+01167 tango kilo 46194 changed
+01168 bravo mike 66402
+01169 juliet quebec 54451
+01170 bravo romeo 43687 changed
+01171 bravo papa 82436 changed
+01172 echo india 10957
+01173 juliet charlie 67017
+01174 charlie delta 60646 changed
+01175 kilo mike 76865
+01176 charlie juliet 91576
+inserted after 01176 kilo
+01177 november hotel 7589
+01179 delta oscar 80254
+01180 tango bravo 40539
+01181 foxtrot delta 1660
+01182 india charlie 89468 changed
+01183 charlie echo 23886 changed
+01184 sierra lima 7801 changed
+inserted after 01184 november
+01185 lima echo 98274
+01186 kilo delta 44205 changed
+01187 kilo november 35649
+01188 quebec charlie 34465
+01189 sierra charlie 65031
+01190 tango kilo 4193 changed
+01191 papa delta 58057 changed
+01192 foxtrot lima 20618
+01193 india delta 75223
+01194 delta hotel 97095
+01195 alpha hotel 87349 changed
+01196 alpha mike 37728 changed
+01197 papa lima 50197
+01198 echo foxtrot 4635
+inserted after 01198 sierra
+01199 india lima 16522 changed
+01200 kilo hotel 54559
+01201 kilo india 10208
+01202 sierra lima 15650
+01203 quebec bravo 23507
+01204 hotel quebec 6019
+01205 mike charlie 60960
+01206 juliet juliet 42899
+01207 charlie romeo 59866
+01208 alpha lima 26302
+01209 sierra kilo 19203 changed
+inserted after 01209 mike
+01210 bravo november 63818 changed
+01211 lima sierra 64665
+01212 november romeo 7705 changed
+01213 oscar papa 34441 changed
+inserted after 01213 hotel
+01214 november alpha 30539
+01215 romeo lima 83354
+01216 alpha kilo 191
+01217 juliet juliet 76159 changed
+01218 golf quebec 31217
+01219 mike papa 60093 changed
+01220 echo india 12193
+01221 golf foxtrot 82953 changed
+01222 papa golf 49739 changed
+01223 mike foxtrot 37469 changed
+01224 quebec echo 83521
+01225 foxtrot sierra 92072 changed
+01226 hotel juliet 43388 changed
+01227 bravo sierra 5221 changed
+01228 india kilo 51505
+01229 hotel alpha 83519 changed
+01230 india hotel 9789
+01231 golf echo 76638
+01232 delta charlie 50335 changed
+01233 echo tango 851 changed
+01234 kilo november 15825
+01235 romeo lima 27215
+01236 oscar juliet 60731
+01237 india delta 11851
+01238 foxtrot juliet 92367
+01239 tango bravo 28183
+01240 kilo echo 11955
+01242 hotel november 87954 changed
+01243 alpha echo 59975 changed
+01244 alpha mike 59270
+01245 romeo romeo 32748
+01246 tango echo 143 changed
+01247 lima foxtrot 29576 changed
+01248 bravo hotel 17133
+01250 tango foxtrot 8850 changed
+01251 india charlie 2857
+01252 charlie golf 84670
+01253 oscar echo 12055
+01254 kilo delta 5596
+01255 oscar bravo 22018
+01256 lima kilo 72120 changed
+01257 mike papa 3864
+01258 mike november 22650
+01259 lima golf 24530
+01260 india india 58459
+01261 echo bravo 80492
+01262 tango tango 32215
+01263 juliet papa 54000
+01264 romeo papa 7992
+01265 charlie india 50202
+01266 echo november 26143
+01267 sierra papa 22593 changed
+01268 juliet bravo 86161 changed
+01269 lima papa 71371
+01270 papa lima 74141
+01271 romeo golf 80614 changed
+01272 hotel echo 86833 changed
+01273 charlie india 36535 changed
+01274 golf echo 98213 changed
+01275 papa quebec 46849
+01276 sierra hotel 20922
+01277 delta hotel 86096
+01278 hotel india 69951
+01279 bravo hotel 75457
+01280 golf bravo 36306 changed
+01281 foxtrot hotel 77662
+01282 oscar papa 47077 changed
+01283 delta hotel 48880 changed
+01284 echo quebec 12260 changed
+01285 golf papa 71057
+01286 alpha bravo 45145 changed
+01287 bravo charlie 7362
+01289 sierra delta 80098 changed
+01290 charlie alpha 85427 changed
+01291 golf echo 44663
+01292 foxtrot kilo 7806
+01293 alpha echo 76888
+01294 tango bravo 20856 changed
+01295 lima charlie 48967
+01296 mike sierra 13242
+inserted after 01296 hotel
+01297 kilo juliet 42284
+01298 echo foxtrot 95990
+01299 foxtrot echo 74381 changed
+01300 kilo foxtrot 92691
+inserted after 01301 bravo
+01302 romeo lima 54746 changed
+01303 mike juliet 96206
+01304 juliet echo 23292
+01305 mike echo 11024 changed
+01306 sierra bravo 23865
+01307 sierra juliet 33388 changed
+01308 november mike 25735 changed
+01309 papa echo 43406
+01310 november lima 1118 changed
+01311 kilo foxtrot 83386
+01312 foxtrot mike 17654 changed
+01313 alpha india 27483
+01314 hotel charlie 45938
+01315 india delta 94426
+01316 alpha bravo 50585
+01317 oscar november 21802
+01318 echo delta 89021 changed
+01319 lima romeo 49197
+01320 papa tango 90078 changed
+01321 hotel foxtrot 59151
+01322 hotel juliet 93220 changed
+01323 alpha kilo 34226
+01324 golf romeo 44411 changed
+01325 foxtrot mike 21090
+01326 charlie romeo 12203
+01327 kilo tango 80431
+01328 papa alpha 56534
+01329 hotel hotel 32181 changed
+01330 bravo hotel 10164 changed
+01331 kilo golf 24901
+01332 november romeo 94638
+01333 india lima 61198 changed
+01334 sierra india 65454 changed
+01335 delta bravo 51498
+01336 sierra romeo 64349
+01337 kilo golf 47250 changed
+01339 juliet tango 62957
+01340 tango quebec 50109 changed
+01341 golf india 16577 changed
+01342 lima alpha 70187 changed
+01343 kilo tango 40153 changed
+01344 papa papa 86643
+01345 echo kilo 48655 changed
+01346 oscar foxtrot 14790 changed
+01347 oscar india 17918 changed
+01348 foxtrot oscar 5848
+01349 foxtrot mike 16061 changed
+01350 india romeo 76483 changed
+01351 sierra bravo 19808
+01353 lima romeo 54262
+01354 bravo oscar 74261 changed
+01355 bravo mike 68495
+01356 alpha alpha 70013 changed
+01357 papa sierra 30886
+01358 papa juliet 10348
+01359 delta charlie 48281 changed
+01361 tango echo 15765
+01362 india foxtrot 56747 changed
+01363 golf golf 16539
+01364 papa bravo 14736 changed
+01365 november golf 82211
+01366 echo tango 33801
+01367 quebec november 44752 changed
+01368 mike romeo 52082
+01370 quebec oscar 1620
+01371 golf golf 61345 changed
+inserted after 01371 india
+01372 november delta 54321
+01373 lima echo 57583 changed
+01374 lima kilo 85075 changed
+01375 delta delta 73752
+inserted after 01375 echo
+01376 delta juliet 70206
+01377 lima november 34620
+01378 oscar golf 15717 changed
+01379 tango papa 4910
+01380 foxtrot india 52818
+01381 echo tango 79777
+01382 charlie papa 21558 changed
+01383 golf mike 81583 changed
+01384 papa india 48816
+01385 alpha tango 84525 changed
+01386 juliet india 64437
+01387 delta hotel 17614
+01388 juliet oscar 42056
+01389 golf hotel 19445 changed
+01390 charlie golf 57896
+01392 quebec tango 79681 changed
+01393 papa hotel 46404 changed
+01394 november charlie 66489 changed
+01395 mike charlie 6416 changed
+01396 quebec sierra 3794
+01397 papa delta 66278 changed
+01398 bravo hotel 4334
+01399 alpha papa 16342 changed
+01400 romeo hotel 73174 changed
+01401 oscar quebec 52028
+01402 papa november 92727 changed
+01403 lima papa 77862
+01406 golf echo 18564 changed
+01407 charlie juliet 3597
+01408 mike bravo 21352
+01409 echo lima 73428 changed
+01410 hotel golf 35269
+01411 november quebec 2628
+01412 alpha papa 17342
+01413 lima mike 7492 changed
+01414 hotel india 79736
+01415 juliet india 55549
+01416 mike lima 60161
+01417 papa hotel 8738 changed
+01418 bravo india 52011 changed
+01419 mike sierra 13410
+01420 papa kilo 30030 changed
+01421 lima romeo 84848
+01422 tango tango 37051
+01423 charlie hotel 50510 changed
+01424 charlie kilo 36239
+01425 mike hotel 74830 changed
+01426 juliet golf 19651
+01427 india papa 5902 changed
+01428 charlie foxtrot 82078 changed
+01429 november india 9439 changed
+01430 alpha papa 38745
+01431 india alpha 74655 changed
+01432 mike sierra 27724 changed
+01433 sierra golf 44979
+01434 hotel romeo 83665
+01435 papa lima 66494
+01436 foxtrot november 20748 changed
+01437 papa delta 17819 changed
+01438 juliet charlie 26448 changed
+01439 india romeo 99997
+01440 foxtrot kilo 85778
+01441 charlie hotel 46567
+01443 kilo lima 34152
+01444 papa papa 30320 changed
+01445 delta papa 7035
+01446 mike alpha 60343 changed
+01447 charlie papa 25499
+01448 quebec delta 89220
+01449 mike quebec 39106
+01450 november bravo 19762
+01451 echo golf 44914
+01452 november sierra 59974
+01453 delta tango 12018 changed
+01454 juliet golf 4047 changed
+01455 kilo foxtrot 41079
+01456 bravo alpha 59251
+01457 bravo foxtrot 15866 changed
+01458 alpha lima 63738 changed
+01459 juliet sierra 83897 changed
+01460 tango november 83032
+01461 november mike 56233
+inserted after 01461 november
+01462 papa mike 611
+01463 romeo november 65065 changed
+01464 lima alpha 42233
+01465 quebec golf 2348
+01466 golf mike 45555 changed
+01467 lima juliet 16899
+01468 alpha november 32016 changed
+01469 sierra juliet 21891
+01470 mike india 74061 changed
+01471 oscar oscar 10364 changed
+01472 quebec tango 68697
+01473 mike hotel 42086 changed
+01474 echo kilo 64248
+01475 lima golf 21611
+01476 foxtrot quebec 21115 changed
+01477 hotel echo 27681
+01478 charlie kilo 80488 changed
+01479 foxtrot delta 48049
+01480 bravo mike 83928
+01481 india romeo 81675
+01482 november hotel 39129 changed
+01483 delta alpha 6322
+01484 delta november 58237
+01485 india charlie 40023 changed
+01486 tango sierra 32058 changed
+01487 india india 75801 changed
+01488 india november 34576 changed
+inserted after 01488 romeo
+01489 hotel bravo 77767 changed
+01491 echo november 13751
+01492 quebec tango 15431
+01493 juliet delta 13928
+01494 papa golf 79823
+01495 hotel foxtrot 13580 changed
+01496 golf lima 92200
+01498 papa bravo 62774 changed
+01499 golf papa 43332
+01500 november lima 44129 changed
+01501 charlie delta 75255
+01502 hotel alpha 5624 changed
+01503 quebec charlie 94838
+01504 charlie echo 94835 changed
+01505 hotel oscar 38800
+01506 lima delta 17873 changed
+01507 oscar kilo 51574 changed
+01508 juliet lima 88705
+01509 sierra kilo 82313 changed
+01510 delta delta 99379
+inserted after 01510 november
+01511 bravo alpha 18139
+01512 foxtrot kilo 46861
+01513 lima romeo 39104 changed
+01514 charlie lima 44921
+01515 charlie hotel 71046 changed
+01516 golf juliet 24060 changed
+01518 foxtrot delta 17368
+inserted after 01518 hotel
+01519 oscar juliet 24000 changed
+01520 delta alpha 39486 changed
+01521 sierra oscar 23758
+01522 tango mike 47002
+01523 tango alpha 89714
+01524 echo papa 63979
+01525 kilo echo 74590 changed
+01526 sierra bravo 20052 changed
+01527 kilo alpha 92349
+01528 quebec sierra 94866
+01529 oscar india 24683 changed
+01530 kilo bravo 20337 changed
+01531 tango delta 56734
+01532 hotel papa 45318
+01533 mike echo 73183
+01534 mike kilo 23746 changed
+01535 foxtrot golf 26350 changed
+01536 papa foxtrot 9812
+01537 echo alpha 17621 changed
+01538 kilo india 6599
+01539 alpha hotel 2879 changed
+01540 oscar oscar 8876 changed
+01541 november oscar 47867 changed
+01542 november echo 62703 changed
+01543 kilo hotel 98093 changed
+01544 lima golf 7346 changed
+01545 alpha delta 52879
+01546 november bravo 73024
+01547 papa foxtrot 30800 changed
+inserted after 01547 india
+01548 tango tango 83563
+01549 echo romeo 38797 changed
+01550 golf oscar 44676
+01551 lima bravo 29218
+01552 oscar kilo 73420
+inserted after 01552 oscar
+01553 tango tango 62014
+01554 lima oscar 14945
+01555 lima bravo 57586 changed
+01556 kilo lima 83055
+01557 romeo oscar 95636 changed
+01558 papa papa 42089 changed
+01560 november delta 33330
+01561 india bravo 50635 changed
+01562 delta mike 28257
+01563 oscar golf 93950
+01564 kilo delta 99241
+01565 charlie foxtrot 20388 changed
+01566 sierra kilo 50499 changed
+01567 oscar sierra 66086
+01568 echo papa 568
+01569 hotel papa 32650 changed
+01570 november sierra 63298
+01571 foxtrot delta 17038 changed
+01572 sierra foxtrot 95747
+01573 echo delta 50778
+01574 lima romeo 54516 changed
+01575 quebec mike 54875
+inserted after 01575 charlie
+01576 tango hotel 35860
+inserted after 01576 papa
+01577 bravo hotel 78415 changed
+01578 tango tango 33006 changed
+01579 kilo delta 64748 changed
+01580 papa mike 98099 changed
+01581 oscar foxtrot 21436 changed
+inserted after 01581 juliet
+01582 delta mike 23088 changed
+01583 india sierra 84678 changed
+01584 juliet lima 88129
+01585 echo foxtrot 66046
+inserted after 01585 romeo
+01586 romeo kilo 93107
+01587 juliet oscar 2427 changed
+01588 papa sierra 74794
+01589 november romeo 37477
+01590 oscar alpha 21785 changed
+inserted after 01590 lima
+01591 delta alpha 49921
+01592 echo bravo 87851
+01593 bravo golf 34993
+01594 oscar papa 33735 changed
+01595 india echo 8130
+01596 juliet golf 98775
+01597 romeo bravo 47013
+01598 hotel india 24246 changed
+01599 romeo hotel 97309
+01600 lima sierra 20134 changed
+inserted after 01600 charlie
+01601 quebec juliet 90824
+01602 tango echo 3640 changed
+01603 november kilo 72368
+01604 juliet delta 9350 changed
+01605 india golf 81338
+inserted after 01606 sierra
+01607 sierra mike 30486 changed
+01608 tango golf 95015
+01609 november foxtrot 81582 changed
+01610 foxtrot charlie 24507
+01611 mike charlie 43938 changed
+01612 mike bravo 56165
+inserted after 01612 romeo
+01613 golf golf 94876 changed
+01614 echo foxtrot 76544
+01615 india sierra 70049 changed
+01616 foxtrot charlie 84196 changed
+01617 echo kilo 78234
+01618 bravo tango 86755
+01619 juliet quebec 86867 changed
+01620 lima romeo 20139 changed
+01621 kilo quebec 28830
+01622 foxtrot quebec 8936
+01623 sierra delta 69578 changed
+01624 romeo romeo 52876
+01625 juliet echo 88305 changed
+inserted after 01625 mike
+01626 quebec papa 57965 changed
+01627 lima juliet 28632
+01628 tango quebec 62240
+01629 romeo alpha 15036
+01630 mike juliet 97695 changed
+01632 foxtrot delta 80021 changed
+01633 delta mike 33631
+01634 golf foxtrot 2242 changed
+01635 juliet foxtrot 80181 changed
+01636 delta juliet 96041 changed
+01637 bravo juliet 85397
+01638 golf kilo 67357
+01639 papa tango 58525 changed
+01640 romeo romeo 960
+01641 charlie golf 87862
+01642 golf november 13621
+01643 golf romeo 92109
+01644 romeo alpha 7472 changed
+01646 kilo bravo 11471
+01647 charlie bravo 23329
+01648 golf foxtrot 70679 changed
+01649 sierra hotel 33901
+01650 kilo bravo 42813 changed
+01651 quebec hotel 72067 changed
+01652 alpha mike 88250
+01653 november tango 22402 changed
+01654 tango charlie 99085
+01655 mike romeo 91423 changed
+01656 charlie lima 65907
+01657 delta juliet 89899
+01658 romeo golf 65745 changed
+01659 golf golf 63393 changed
+01660 mike alpha 62126
+01661 foxtrot romeo 28818
+01662 echo mike 71529
+01663 juliet echo 39066
+01664 oscar delta 32483 changed
+01665 delta alpha 9749 changed
+01666 bravo alpha 75067
+01667 hotel tango 19969 changed
+01668 romeo charlie 39936
+01669 golf lima 27752
+01670 tango charlie 69252 changed
+01671 foxtrot foxtrot 28939
+01672 tango india 25470
+inserted after 01672 papa
+01673 delta foxtrot 87946
+01674 lima sierra 21895 changed
+inserted after 01674 romeo
+01675 romeo oscar 84498
+01676 romeo charlie 38096
+01677 echo oscar 79521 changed
+01679 kilo lima 16805
+01680 hotel delta 37373
+01681 tango charlie 25362
+01682 kilo papa 59067
+01683 kilo tango 86431
+01684 juliet sierra 19974
+01685 sierra sierra 47774
+01686 lima mike 69974 changed
+01687 lima sierra 12347 changed
+01689 lima echo 89073
+01690 kilo papa 60666
+01691 india november 82349 changed
+01692 papa romeo 14264
+01693 foxtrot tango 10744
+01694 india echo 70597
+01695 golf india 96147
+01696 charlie charlie 2441
+01697 quebec alpha 76269
+01698 sierra mike 77337
+01699 alpha romeo 504 changed
+01700 india romeo 70736
+01701 papa echo 47948
+01702 tango sierra 37254 changed
+01703 quebec golf 79726 changed
+01704 quebec quebec 11869
+01705 mike lima 65820
+01706 alpha hotel 80482
+01707 mike sierra 70311 changed
+01708 mike juliet 76582 changed
+01709 kilo alpha 79289 changed
+01710 echo papa 47028
+01711 bravo hotel 99807
+01712 bravo foxtrot 52228 changed
+01713 india lima 30673
+01714 tango bravo 2369 changed
+01715 romeo india 46998 changed
+01716 oscar bravo 5230
+inserted after 01716 romeo
+01717 kilo delta 92240
+01718 quebec india 97243
+inserted after 01718 papa
+01719 romeo romeo 31058 changed
+01720 sierra foxtrot 49369
+01721 mike lima 77028
+01722 charlie quebec 32975
+01723 mike hotel 67681
+inserted after 01723 oscar
+01724 mike lima 45224
+01725 golf bravo 89084 changed
+01726 mike delta 77617 changed
+01727 oscar foxtrot 30145
+01728 lima mike 38375 changed
+01729 sierra golf 57445 changed
+01730 foxtrot foxtrot 47477
+01731 oscar sierra 6787 changed
+01732 hotel november 43283
+01733 delta quebec 61879 changed
+01734 papa papa 27617
+01735 golf november 48806 changed
+01736 hotel india 38748 changed
+01737 bravo echo 75168
+01738 sierra foxtrot 17658
+inserted after 01738 papa
+01739 kilo november 73220 changed
+01741 bravo mike 18581 changed
+01742 kilo lima 80121 changed
+01743 alpha juliet 11239
+01744 golf oscar 79498
+01745 foxtrot delta 79821 changed
+inserted after 01745 hotel
+01746 juliet oscar 3853 changed
+01747 mike juliet 70934 changed
+01748 tango quebec 34671
+01749 november kilo 22376 changed
+01750 tango sierra 9023
+01751 alpha papa 10726 changed
+01752 lima golf 13320 changed
+01753 golf quebec 66107
+01754 hotel mike 16741 changed
+01755 delta foxtrot 62373
+01756 papa hotel 83898 changed
+01757 romeo quebec 98616
+01759 echo tango 70685
+01760 alpha november 68425
+01761 november lima 5693
+01762 foxtrot sierra 87633 changed
+01763 papa mike 45943
+01764 sierra sierra 12807
+01766 lima tango 11014 changed
+01767 bravo quebec 83457 changed
+inserted after 01767 juliet
+01768 november india 24775
+01769 alpha alpha 75757
+01770 lima golf 46743 changed
+01771 quebec juliet 14697 changed
+01772 golf kilo 53588
+01773 lima delta 20287
+01774 november sierra 33244
+01775 tango golf 4803 changed
+01776 sierra lima 80200
+01777 delta quebec 28543 changed
+01778 golf november 72365
+01779 quebec tango 23883 changed
+01780 papa quebec 70116 changed
+01781 papa india 40193
+01782 foxtrot papa 71212 changed
+01783 romeo november 24111 changed
+01784 foxtrot delta 58349 changed
+01786 kilo hotel 63259 changed
+01787 romeo tango 91364
+01788 bravo foxtrot 51000
+01789 papa golf 38343 changed
+01790 charlie papa 58024 changed
+01791 charlie charlie 34483
+01792 charlie juliet 29423 changed
+01793 sierra tango 75443 changed
+01794 november india 44755 changed
+01795 quebec juliet 93271
+01796 bravo delta 6320 changed
+01797 papa oscar 1403
+01798 golf quebec 37487
+01799 kilo foxtrot 12478 changed
+01800 quebec quebec 91547
+01801 hotel tango 22214
+01802 juliet mike 36298 changed
+01803 alpha foxtrot 11382
+01804 india mike 46285
+01805 mike mike 76818
+01806 golf quebec 2014
+01807 lima papa 43069 changed
+01808 juliet romeo 76406
+01809 quebec delta 77638 changed
+01810 oscar sierra 60654 changed
+01811 oscar mike 75354
+01812 alpha india 22942
+01813 november quebec 13954
+01814 romeo charlie 65951
+01815 juliet kilo 15336
+01816 alpha kilo 98384 changed
+01817 india kilo 12960 changed
+01818 oscar mike 73815
+01819 papa hotel 99283
+01820 kilo oscar 89337
+01821 oscar sierra 3584
+01822 papa delta 33792
+01823 quebec kilo 98564 changed
+01824 hotel hotel 41383
+01825 november lima 67699
+01826 romeo alpha 91857
+01827 kilo sierra 1488 changed
+01828 tango sierra 82611 changed
+01829 kilo charlie 72686
+01830 foxtrot papa 41139
+01831 november november 76703 changed
+01832 india foxtrot 97800
+01833 golf papa 96614
+01834 golf hotel 96394
+01835 oscar alpha 87678 changed
+01836 mike alpha 97796 changed
+01837 hotel sierra 10462 changed
+inserted after 01837 romeo
+01838 sierra papa 40288 changed
+01839 papa tango 868
+01840 november bravo 75231 changed
+01841 lima tango 41342
+01842 papa sierra 36009
+01843 papa foxtrot 66995
+inserted after 01843 kilo
+01844 echo juliet 27810 changed
+01845 charlie kilo 91378 changed
+01846 quebec november 62694
+01847 romeo bravo 65860
+01849 tango mike 74494 changed
+01850 tango bravo 92315 changed
+inserted after 01850 kilo
+01851 alpha alpha 88356
+01852 golf mike 76153
+01854 tango india 24530
+01855 kilo mike 49227 changed
+01856 india papa 80358
+01857 delta delta 49785 changed
+01858 tango bravo 86510 changed
+01859 november lima 47851
+01860 mike india 59077
+01861 foxtrot sierra 17188
+01863 alpha kilo 32685 changed
+01864 november mike 25698
+01865 charlie november 10032 changed
+inserted after 01865 delta
+01866 alpha foxtrot 55249
+01867 papa echo 82660
+01868 quebec romeo 94445
+01869 kilo papa 39326
+01870 india bravo 48929 changed
+01871 romeo romeo 160 changed
+01872 foxtrot bravo 28241
+inserted after 01872 echo
+01873 india papa 82557
+01874 quebec delta 34510 changed
+01875 kilo india 47312
+01876 lima romeo 73071
+01877 india lima 2599
+01878 november delta 46018
+01879 tango golf 75609
+inserted after 01879 papa
+01881 juliet lima 42610
+01882 quebec papa 96537
+01883 oscar charlie 49947
+01884 romeo india 80434 changed
+01885 echo foxtrot 83962
+01886 kilo november 82742
+01887 tango sierra 53054
+01888 charlie charlie 21233
+01889 kilo hotel 41088
+01890 kilo juliet 93117
+01891 golf alpha 84122 changed
+01892 mike india 58313
+01893 lima sierra 68280
+01894 oscar november 21930
+01895 foxtrot alpha 16389
+01896 hotel india 97501
+inserted after 01896 juliet
+01897 charlie golf 21877
+01898 mike delta 12524
+01899 charlie papa 71884
+01900 bravo alpha 52037
+01901 quebec hotel 95983 changed
+01904 alpha tango 1632 changed
+01905 lima golf 67194 changed
+01906 echo echo 69041
+01907 echo mike 17464 changed
+01908 lima kilo 62410
+01909 oscar romeo 35705
+01910 romeo oscar 17709
+01911 charlie tango 4567 changed
+01912 oscar echo 959 changed
+01913 alpha bravo 92704 changed
+01914 romeo juliet 45504
+01915 sierra golf 20913 changed
+01916 charlie oscar 40352
+01917 lima november 34053
+01918 echo juliet 1383
+01919 echo echo 98389 changed
+01920 echo lima 37586
+inserted after 01920 romeo
+01921 papa romeo 1090
+01922 papa papa 39270
+01923 alpha november 38393
+01924 charlie papa 39131 changed
+01925 alpha india 90950 changed
+01926 november delta 14140 changed
+01927 mike hotel 21400
+inserted after 01927 juliet
+01928 november delta 90117 changed
+01929 alpha echo 71585 changed
+01930 hotel quebec 80375
+01931 india juliet 84994
+01932 tango kilo 30991 changed
+01933 golf charlie 23908
+01934 lima golf 53643 changed
+01935 oscar tango 59345
+inserted after 01935 oscar
+01936 india tango 64486
+01937 papa hotel 17899 changed
+01938 echo bravo 70119
+01939 oscar golf 80653 changed
+01940 bravo oscar 22500 changed
+01941 romeo mike 74235 changed
+inserted after 01941 quebec
+01942 charlie echo 1930
+01943 echo foxtrot 15722 changed
+inserted after 01943 india
+01944 india november 14663 changed
+01945 foxtrot romeo 8965 changed
+01946 india juliet 32096 changed
+01947 echo bravo 34931
+01948 juliet juliet 17268 changed
+01949 mike alpha 18883 changed
+01950 sierra india 99002 changed
+01951 delta hotel 50436
+01952 oscar hotel 96681
+inserted after 01952 india
+01953 oscar papa 23631 changed
+01954 foxtrot november 84089 changed
+01955 hotel echo 61646 changed
+01956 juliet kilo 20789
+01957 romeo alpha 88752 changed
+01958 delta india 63075
+01959 romeo lima 14673 changed
+01960 delta sierra 87479 changed
+01961 hotel november 42534
+01962 alpha foxtrot 36188
+01963 sierra delta 51879
+01965 tango romeo 54214 changed
+01966 tango echo 48679
+01967 charlie hotel 20669
+01969 bravo alpha 65562 changed
+01970 india alpha 67000 changed
+01972 echo papa 30497
+01973 bravo papa 38217 changed
+01974 lima oscar 96100
+01975 bravo mike 74878 changed
+01976 mike lima 94948
+01977 echo india 5175
+01978 tango echo 25871 changed
+01979 juliet romeo 91362
+01980 november india 58857 changed
+01981 foxtrot delta 29360 changed
+01982 kilo oscar 36087
+01984 charlie quebec 20319
+01985 oscar juliet 34517
+01986 romeo lima 59517
+01987 alpha quebec 49681
+01988 kilo alpha 27280 changed
+01989 alpha alpha 71898 changed
+01990 juliet mike 59432 changed
+01991 alpha alpha 67653 changed
+01992 quebec papa 72281
+01993 india delta 53240 changed
+01994 charlie mike 74411 changed
+01995 kilo delta 12616
+01996 papa golf 59866 changed
+01997 echo foxtrot 4099
+01998 golf delta 63618
+01999 golf delta 4170
+02000 romeo kilo 39348 changed
+02001 papa quebec 81785
+02002 sierra india 6433
+02004 bravo bravo 3022 changed
+02005 papa charlie 61349
+02006 bravo lima 73140
+02007 delta delta 94766 changed
+02008 bravo tango 34840
+02009 charlie kilo 12119 changed
+02010 charlie juliet 10215
+02011 quebec echo 99513 changed
+02012 delta hotel 69685
+02013 india alpha 8967 changed
+02014 hotel india 54116 changed
+02016 romeo november 97793
+02017 india mike 56615 changed
+02018 oscar november 13644
+02019 foxtrot foxtrot 72085
+02020 mike quebec 44238
+inserted after 02020 echo
+02021 foxtrot romeo 78632
+02022 quebec echo 18058 changed
+02023 romeo kilo 48722
+02024 november november 95140
+02025 mike echo 4414 changed
+02026 sierra romeo 28039
+02027 kilo echo 61285 changed
+02028 india lima 59297
+02029 juliet foxtrot 29133 changed
+02030 bravo juliet 78087
+inserted after 02030 charlie
+02031 delta romeo 18283 changed
+02032 romeo delta 89996 changed
+02033 foxtrot kilo 45344 changed
+02034 mike delta 4155 changed
+02035 quebec romeo 74798
+02036 november alpha 7049 changed
+02037 bravo oscar 46616
+02038 echo echo 34732
+inserted after 02038 foxtrot
+02039 echo sierra 96338 changed
+02040 hotel india 39361
+02041 alpha india 69776 changed
+02042 november november 98491 changed
+02043 charlie kilo 63246
+02044 foxtrot papa 90386
+02045 mike bravo 40037 changed
+02046 juliet bravo 95786
+02048 bravo kilo 45603
+02049 november november 15799
+02050 hotel alpha 47965 changed
+02051 mike bravo 39948
+02052 juliet papa 19516 changed
+02053 november charlie 64378 changed
+02054 kilo quebec 91457
+02055 delta echo 60142 changed
+02056 oscar alpha 66766 changed
+02058 charlie hotel 56614
+02059 juliet mike 19400
+02060 echo kilo 10819
+02061 tango oscar 53578 changed
+02063 tango juliet 62037 changed
+02064 foxtrot sierra 7876 changed
+02065 bravo november 14267 changed
+02066 sierra papa 39496 changed
+02067 kilo india 27456 changed
+02068 november mike 71786 changed
+02069 charlie kilo 83518 changed
+02070 lima foxtrot 46781 changed
+02071 kilo sierra 11743
+inserted after 02071 mike
+02072 delta november 55514
+02073 charlie delta 13248 changed
+02074 kilo lima 77840
+02075 alpha juliet 22184
+02076 hotel alpha 87646 changed
+02077 kilo sierra 37683 changed
+02078 bravo hotel 26173
+02079 lima echo 99317
+02080 november romeo 3040 changed
+02082 delta delta 5733 changed
+02083 lima juliet 25699 changed
+02084 foxtrot hotel 3841 changed
+02086 romeo golf 26712
+02087 hotel papa 18648 changed
+02088 india romeo 63311
+02089 bravo golf 21385 changed
+02090 alpha mike 76415
+02092 foxtrot bravo 37226
+02093 charlie india 4251 changed
+02094 papa delta 31549 changed
+02095 alpha charlie 50940
+02096 india lima 14141
+02097 alpha juliet 85119
+02098 mike hotel 49899
+02099 quebec delta 41347
+02100 papa tango 69672
+02101 charlie foxtrot 26066
+02102 quebec oscar 73490
+02103 quebec india 12913 changed
+02104 oscar quebec 43077 changed
+02105 papa mike 97568
+02106 oscar kilo 29288 changed
+02107 delta alpha 61937 changed
+02108 juliet hotel 65700
+02109 india bravo 82023
+02110 echo oscar 78478 changed
+02111 romeo india 29567
+02112 echo kilo 51491
+02113 quebec delta 80683 changed
+02114 mike quebec 88866
+02115 tango sierra 83065 changed
+02116 papa delta 70185 changed
+02117 hotel bravo 58642 changed
+02118 kilo oscar 71071
+02119 echo golf 85520
+02120 alpha romeo 48016 changed
+02121 golf echo 40501
+02122 foxtrot india 87704 changed
+02123 echo golf 51807 changed
+02124 delta mike 76687 changed
+inserted after 02124 mike
+02125 romeo delta 24134
+02126 kilo echo 95299
+02127 papa alpha 50978 changed
+02128 november juliet 58065
+02130 lima echo 11723 changed
+02131 alpha tango 80864
+02132 india tango 74323
+02133 alpha papa 1264 changed
+02134 quebec india 20518 changed
+02135 delta tango 70542 changed
+02136 papa echo 65840
+02137 tango papa 93325
+02138 alpha juliet 14042 changed
+02139 papa papa 18024
+02140 foxtrot golf 29658
+02141 echo delta 48273 changed
+02142 lima romeo 50873 changed
+02144 tango kilo 30496 changed
+02145 alpha kilo 2238 changed
+02146 hotel november 53066
+02147 bravo tango 96381
+02148 mike kilo 51662
+02149 tango sierra 77831
+02151 hotel romeo 44166 changed
+02152 oscar oscar 5559
+02153 charlie oscar 64576 changed
+02154 hotel sierra 48773 changed
+02155 mike quebec 82660
+02156 echo mike 83819 changed
+inserted after 02156 tango
+02157 oscar mike 39918
+02158 echo juliet 38367 changed
+02159 november juliet 80364
+02160 bravo quebec 18643
+02161 oscar oscar 11854
+02162 oscar delta 3580 changed
+02163 quebec oscar 16056 changed
+02164 mike november 42396
+02165 oscar alpha 23445
+02166 oscar sierra 93406
+02167 golf oscar 11820
+02168 india kilo 90664
+02169 alpha foxtrot 57973 changed
+02170 juliet quebec 42508 changed
+02171 lima charlie 68657
+02172 foxtrot kilo 34021 changed
+02173 quebec mike 19333 changed
+02174 quebec juliet 5989 changed
+02177 foxtrot bravo 54995
+02178 juliet juliet 95703
+02179 oscar juliet 82110
+02180 romeo mike 62375 changed
+02181 tango echo 28559 changed
+02183 papa papa 71237
+02184 alpha tango 64679
+02185 hotel golf 77183
+02186 papa oscar 53759
+02187 oscar charlie 78802
+02188 kilo lima 30843 changed
+02189 alpha quebec 79165 changed
+02190 romeo golf 6411
+02191 foxtrot echo 7217
+02192 oscar november 33734 changed
+02193 kilo november 59012 changed
+02194 juliet kilo 11495
+02195 bravo delta 54651
+02196 foxtrot november 10089 changed
+02197 juliet tango 86628
+02198 tango sierra 73685
+02199 foxtrot oscar 98216
+02200 sierra lima 4697
+02201 golf foxtrot 7816 changed
+02202 echo papa 13538 changed
+02203 oscar lima 85360 changed
+02205 delta india 43150
+02206 juliet foxtrot 80843 changed
+02207 juliet india 72415 changed
+02208 bravo delta 74890
+inserted after 02208 foxtrot
+02209 quebec charlie 63394
+02210 tango juliet 55974
+inserted after 02210 sierra
+02211 tango kilo 34034
+02212 foxtrot november 74532 changed
+02213 india foxtrot 88946 changed
+02214 sierra papa 68118
+inserted after 02215 charlie
+02216 tango hotel 92875
+02217 juliet golf 207
+02218 delta alpha 60933
+02219 delta golf 80649
+02220 november november 5962
+02221 kilo lima 73454
+02222 golf golf 24215 changed
+02223 golf juliet 33347
+02224 sierra hotel 14828 changed
+02226 alpha delta 89893
+02227 romeo alpha 70769 changed
+02228 sierra tango 3816
+02229 foxtrot golf 43321
+02230 lima tango 95489 changed
+02231 bravo echo 63110
+02232 echo oscar 70381
+02233 kilo oscar 54257
+02234 bravo quebec 39235
+02235 sierra kilo 72768
+02236 sierra delta 50805 changed
+02237 sierra kilo 46346
+02238 charlie echo 36760
+02239 november november 59318 changed
+02240 foxtrot oscar 21784 changed
+02241 golf sierra 64127 changed
+02242 tango delta 98505
+02243 alpha quebec 71582 changed
+02244 bravo india 54246
+02245 charlie papa 31148
+02247 romeo alpha 87176 changed
+02248 foxtrot tango 6089 changed
+02249 bravo golf 12137
+02250 oscar quebec 3268
+02251 papa quebec 20195
+02252 india romeo 75028 changed
+02253 quebec juliet 42904
+02254 golf hotel 27038 changed
+02255 echo golf 94970
+02256 echo lima 85455 changed
+02257 bravo delta 81027 changed
+02258 kilo juliet 43065 changed
+02259 tango charlie 43684
+inserted after 02259 mike
+02260 oscar bravo 13513
+02261 quebec juliet 2946
+02262 sierra juliet 83735
+02263 golf kilo 26287
+02264 golf juliet 36261
+02265 foxtrot sierra 55935 changed
+02266 delta india 19571
+inserted after 02266 sierra
+02267 foxtrot india 15002
+02268 alpha tango 73351
+02269 quebec delta 27076
+02270 romeo lima 72006
+02271 kilo india 18554
+02272 juliet sierra 32089
+02273 tango tango 80581 changed
+02274 echo hotel 65065 changed
+02275 oscar juliet 77070 changed
+02276 alpha mike 23888 changed
+02277 bravo delta 50279
+02278 bravo charlie 55897
+02279 delta sierra 17359 changed
+02281 lima hotel 94705 changed
+02282 juliet kilo 25971
+02283 kilo echo 87527 changed
+02284 oscar sierra 17274
+02285 echo alpha 81370 changed
+02287 sierra sierra 20753 changed
+02288 hotel echo 80863
+02289 echo india 8006 changed
+02290 foxtrot kilo 42567
+02291 oscar papa 3966
+02292 kilo delta 35508 changed
+02293 lima papa 60455
+02294 foxtrot juliet 45693
+02295 tango sierra 16697
+inserted after 02295 oscar
+02296 quebec delta 53174
+02297 delta kilo 72895
+02298 charlie juliet 69828
+02299 oscar mike 77402
+02300 charlie quebec 71467 changed
+02301 hotel romeo 20843
+02302 papa mike 8658
+02303 kilo golf 90971
+02304 alpha juliet 71136 changed
+02305 papa mike 75311 changed
+02306 hotel foxtrot 77189 changed
+02307 charlie sierra 63783
+02308 tango bravo 21748 changed
+02309 oscar kilo 72756
+02310 delta oscar 23091
+02311 juliet mike 9123
+02312 tango delta 89850
+02313 tango mike 42914
+02314 papa bravo 11866
+02315 golf echo 76122
+02317 foxtrot alpha 96948 changed
+02318 echo sierra 22057 changed
+02319 sierra oscar 25646
+02320 golf kilo 39286
+02321 sierra mike 22121 changed
+02322 lima alpha 98956 changed
+02323 mike foxtrot 99212 changed
+02324 foxtrot romeo 53895 changed
+02325 bravo lima 71943
+02326 bravo alpha 92190
+02327 romeo lima 14378
+02328 india charlie 37679 changed
+02329 alpha alpha 79362 changed
+02331 mike november 71449
+inserted after 02331 november
+02332 india kilo 6896 changed
+02333 golf foxtrot 8749 changed
+02334 bravo alpha 94001 changed
+02335 charlie sierra 28784 changed
+02336 echo echo 1520
+02337 foxtrot juliet 60775 changed
+02338 papa november 17796
+02339 charlie echo 84180
+inserted after 02340 quebec
+02341 papa bravo 41991 changed
+02343 november romeo 58988
+02344 november echo 51238 changed
+02345 foxtrot november 79242
+02346 alpha sierra 42672 changed
+02347 india november 11813 changed
+02349 delta golf 25982 changed
+02350 tango india 37108 changed
+02351 lima delta 76056
+02352 papa charlie 18623
+02353 india juliet 15244 changed
+02354 foxtrot oscar 61586 changed
+02355 lima papa 55079 changed
+02356 papa charlie 89662
+02357 romeo sierra 40959
+02358 tango bravo 45029
+02359 romeo alpha 61455
+02360 oscar quebec 61503
+02361 sierra kilo 55183
+02362 romeo oscar 2591 changed
+02363 foxtrot bravo 91101
+02364 tango juliet 95285
+02365 foxtrot bravo 22111 changed
+02366 juliet india 35038 changed
+02367 sierra bravo 86025
+02368 kilo golf 65664 changed
+02369 juliet papa 10814
+02370 echo quebec 10074
+inserted after 02370 lima
+02371 india india 17372
+02372 hotel mike 99754 changed
+02373 india alpha 97180
+inserted after 02373 oscar
+02374 quebec november 96199 changed
+02375 alpha alpha 78069 changed
+02376 oscar lima 22989
+02377 india hotel 63559
+02378 foxtrot quebec 4337
+02379 india hotel 42111 changed
+02380 tango echo 65004
+02381 hotel papa 69944 changed
+02382 oscar foxtrot 27637
+inserted after 02382 papa
+02383 sierra lima 7120
+02384 india delta 6884
+02385 foxtrot oscar 52264
+02386 papa juliet 62425
+02387 romeo hotel 49781
+02388 romeo oscar 85436 changed
+02389 november india 54276 changed
+02390 mike hotel 52970 changed
+02391 mike kilo 69501
+02392 juliet charlie 68087 changed
+02393 lima november 80017
+02394 bravo echo 59350 changed
+02395 india delta 33468
+02396 quebec juliet 43846 changed
+inserted after 02396 oscar
+02397 hotel sierra 25549
+02398 juliet hotel 47623 changed
+02399 foxtrot kilo 71776
+inserted after 02399 bravo
+02400 hotel oscar 34997 changed
+02401 alpha november 12805
+02402 papa oscar 87277 changed
+02403 oscar lima 28759
+02404 juliet india 25307
+02405 bravo alpha 81185
+02406 charlie bravo 77874
+02407 golf tango 83634
+02408 delta delta 11322
+02409 alpha quebec 59260 changed
+02410 sierra foxtrot 14528
+02411 foxtrot india 38609
+02412 oscar charlie 83726
+02413 golf sierra 54356 changed
+02414 kilo india 21229
+02415 charlie india 8177
+02416 mike mike 43601
+02417 bravo india 34690
+inserted after 02417 kilo
+02418 foxtrot oscar 9096
+02419 papa golf 79993
+02420 mike foxtrot 84604
+02421 delta oscar 7691 changed
+02422 romeo november 28624
+02423 tango delta 57878
+02424 india delta 4569
+02426 bravo charlie 52719 changed
+02427 papa echo 85572
+02428 alpha bravo 87111
+inserted after 02428 golf
+02429 mike india 19871
+02430 quebec tango 10497 changed
+02431 alpha quebec 92747
+02432 delta romeo 20174 changed
+02433 golf hotel 60771 changed
+02434 hotel alpha 50387
+02435 papa delta 74349
+02436 india foxtrot 53113 changed
+02437 golf sierra 70197 changed
+02438 charlie lima 70074
+02439 hotel kilo 39647 changed
+02440 juliet golf 23149
+02441 lima sierra 80018 changed
+02443 mike delta 82656
+02444 romeo oscar 24884 changed
+inserted after 02444 india
+02445 oscar golf 18342
+02446 bravo golf 3324
+02447 sierra hotel 64124
+02448 mike charlie 70851
+02449 bravo echo 90929 changed
+02450 oscar alpha 4855
+02451 kilo bravo 44265
+02452 bravo mike 15491
+02453 mike india 86943 changed
+02454 quebec sierra 99038 changed
+02455 sierra hotel 9441
+02456 bravo echo 64080
+02457 alpha papa 81051
+02458 bravo hotel 91920
+02459 echo alpha 22577
+02460 oscar bravo 14999 changed
+02461 oscar tango 22372
+inserted after 02463 alpha
+02464 tango hotel 8271
+02465 golf november 44216
+02466 mike kilo 15833
+02467 echo quebec 21706 changed
+02469 sierra foxtrot 43975
+02470 quebec kilo 98600 changed
+02471 echo november 22026
+inserted after 02471 echo
+02472 lima romeo 21627
+02473 oscar hotel 76282
+02474 oscar india 11641 changed
+02475 tango mike 20677
+02476 alpha papa 10580
+02477 alpha alpha 23516
+02478 charlie sierra 37189
+02479 november papa 90748
+02480 bravo quebec 17494 changed
+02481 delta oscar 7447 changed
+02482 november hotel 22878
+02484 foxtrot papa 80222
+02485 tango mike 82603 changed
+02486 november alpha 73100
+02487 hotel golf 15401
+02488 quebec delta 81123
+inserted after 02488 foxtrot
+02489 juliet echo 39093 changed
+02490 hotel oscar 82111
+02491 golf india 6955
+02492 golf delta 19558
+02493 lima hotel 1173 changed
+02494 foxtrot bravo 7081
+02496 november india 43816
+02497 oscar alpha 17283 changed
+02498 mike kilo 17427 changed
+02499 foxtrot foxtrot 3809
+02500 hotel november 33533 changed
+02501 romeo oscar 48131 changed
+02502 alpha hotel 52442 changed
+02503 quebec romeo 19250 changed
+02504 kilo hotel 14435
+02505 kilo hotel 12853
+02506 mike november 19958 changed
+02507 mike hotel 9637
+02508 mike oscar 79209 changed
+02509 bravo november 18997
+02510 golf tango 59636
+02511 foxtrot mike 48953
+02512 echo oscar 94348
+02513 golf lima 35349
+02514 bravo india 24378 changed
+02515 foxtrot november 73882 changed
+02516 november mike 9525 changed
+02517 oscar oscar 54817
+02519 tango sierra 78750 changed
+02520 tango romeo 32499 changed
+02521 romeo hotel 11334
+02522 november quebec 64122
+02523 golf sierra 62061
+02524 oscar india 1901
+02525 november hotel 32483
+02526 hotel india 68837 changed
+02527 hotel sierra 19525
+02528 tango hotel 12536 changed
+02529 bravo bravo 61689
+02530 quebec bravo 55797
+02531 echo mike 1290 changed
+inserted after 02531 charlie
+02532 bravo oscar 52284 changed
+02533 hotel charlie 73202
+02534 juliet hotel 4424 changed
+02535 echo lima 38769
+02536 delta alpha 26755 changed
+02537 papa juliet 21207
+02538 oscar sierra 97948
+02539 sierra alpha 59616
+inserted after 02539 tango
+02540 oscar echo 92161
+02541 mike foxtrot 48551
+02542 echo juliet 1488 changed
+02543 charlie mike 90538
+02544 foxtrot hotel 44149 changed
+02545 papa november 56112 changed
+02546 india tango 71098
+02547 tango mike 16397 changed
+02548 charlie tango 44000
+02549 bravo quebec 88428
+02550 lima bravo 14544
+inserted after 02550 lima
+02552 papa lima 32244 changed
+02553 tango november 53613 changed
+02554 romeo charlie 73499
+02555 golf echo 43899
+02556 hotel romeo 14884
+02557 papa sierra 92123
+02558 golf hotel 42003
+inserted after 02558 hotel
+02559 lima india 66003
+02560 foxtrot kilo 29561 changed
+02561 charlie lima 45249
+02562 oscar papa 65726
+02563 bravo papa 64250 changed
+02564 romeo romeo 38307
+02565 oscar tango 48253
+02566 charlie sierra 99850 changed
+02567 charlie charlie 51207
+02568 tango sierra 78331 changed
+02569 delta foxtrot 36168
+02570 oscar bravo 24887 changed
+02571 juliet juliet 36052 changed
+02572 tango alpha 35511 changed
+02573 romeo november 16865 changed
+02574 charlie alpha 90679 changed
+02576 charlie alpha 30451
+02577 quebec kilo 53961
+inserted after 02577 romeo
+02578 sierra kilo 85951
+02579 hotel foxtrot 70544 changed
+02580 lima mike 25242 changed
+02581 charlie romeo 46401 changed
+02582 romeo charlie 95540 changed
+02583 oscar india 35553 changed
+02584 lima juliet 6202
+02585 delta mike 6146 changed
+02586 oscar foxtrot 81085
+inserted after 02586 juliet
+02587 hotel alpha 93955 changed
+02588 foxtrot foxtrot 92813
+02589 alpha hotel 79194 changed
+02590 delta bravo 41500
+02591 romeo alpha 89256 changed
+02592 foxtrot bravo 31266 changed
+02593 golf romeo 92685
+02594 india alpha 86516 changed
+02595 echo lima 58776
+02596 tango kilo 11867 changed
+02597 november tango 27085 changed
+02598 mike papa 19055
+02600 alpha romeo 66507
+02601 kilo juliet 62116
+02602 quebec bravo 99888 changed
+inserted after 02603 tango
+02604 oscar kilo 90327
+02605 foxtrot bravo 89063 changed
+02606 echo romeo 15319
+02607 juliet alpha 52642
+02608 tango hotel 58454
+02609 hotel charlie 12042 changed
+02610 bravo tango 84058
+02611 delta delta 43946 changed
+02612 hotel india 25652
+02613 mike hotel 24441 changed
+02614 mike bravo 38701 changed
+02615 mike golf 64286
+02616 alpha kilo 29607 changed
+02617 quebec bravo 87394
+inserted after 02617 papa
+02618 lima mike 19391
+02619 papa bravo 69707 changed
+02620 lima alpha 37309
+02621 lima lima 40381
+02623 charlie tango 75011 changed
+02624 india november 63690 changed
+02625 foxtrot november 95499
+02627 tango charlie 18827
+02628 golf juliet 62208
+02629 quebec kilo 8665
+02630 romeo juliet 2155 changed
+02631 alpha november 83729
+02633 mike bravo 43338 changed
+02634 hotel bravo 51934 changed
+inserted after 02635 bravo
+02636 quebec charlie 84800 changed
+02637 alpha tango 71436 changed
+02638 golf sierra 5741 changed
+02639 oscar hotel 3517
+02640 alpha echo 34429
+02641 echo alpha 79732 changed
+02642 golf oscar 99218 changed
+02643 papa hotel 3728
+02644 delta sierra 85100 changed
+02645 charlie tango 97722
+inserted after 02645 tango
+02646 lima sierra 62978
+02647 oscar lima 64618 changed
+02648 papa delta 48916
+02649 sierra echo 5746 changed
+02650 india foxtrot 76238
+02651 juliet kilo 29508 changed
+02652 alpha romeo 15830 changed
+02653 foxtrot bravo 35739
+02654 golf juliet 37092 changed
+02655 mike foxtrot 22003 changed
+02656 juliet quebec 83747
+02657 charlie quebec 25403
+02658 november mike 1582 changed
+02659 foxtrot romeo 42284
+02661 lima delta 70047
+inserted after 02661 alpha
+02662 echo november 53228 changed
+inserted after 02662 golf
+02663 charlie lima 66056 changed
+02664 golf alpha 8893 changed
+02665 november kilo 21368
+02666 papa delta 41423 changed
+02667 oscar sierra 8105 changed
+02668 juliet charlie 27418 changed
+02669 oscar sierra 34779 changed
+02670 india lima 28022 changed
+02671 oscar charlie 15278
+02672 echo alpha 62851
+02673 oscar delta 75060 changed
+02674 quebec sierra 69667 changed
+02675 tango quebec 44832
+02676 foxtrot juliet 3769
+02677 kilo mike 16129 changed
+02678 kilo tango 64867 changed
+02679 echo golf 17067
+02680 charlie november 90546
+inserted after 02680 oscar
+02681 foxtrot hotel 97791 changed
+02682 papa november 5572
+02683 india hotel 783 changed
+02684 foxtrot foxtrot 3346 changed
+02686 echo tango 91567 changed
+02687 alpha delta 16225
+02688 tango golf 77018
+02689 bravo foxtrot 73488 changed
+02690 foxtrot mike 60317 changed
+02691 echo india 75989
+02692 oscar papa 31032 changed
+02693 quebec tango 31696
+02694 quebec sierra 8957
+02695 echo hotel 89916 changed
+02696 quebec golf 93822
+02697 golf juliet 22514
+02698 romeo alpha 95072
+02699 delta golf 66085
+02700 golf juliet 64833 changed
+02701 sierra foxtrot 57627
+02702 delta foxtrot 46507
+inserted after 02702 papa
+02703 kilo charlie 43025 changed
+02704 quebec hotel 53422
+02705 oscar kilo 57202 changed
+02706 oscar delta 68121
+02707 echo papa 99912
+02708 mike juliet 32224 changed
+02709 november echo 16814 changed
+02710 papa delta 50434
+02711 juliet oscar 78694
+02712 juliet oscar 29605
+02713 mike mike 39156 changed
+02714 oscar alpha 27175 changed
+02715 mike bravo 43916 changed
+02716 quebec juliet 17730 changed
+02717 bravo papa 92806 changed
+02718 papa india 2425 changed
+02719 echo mike 52510
+02720 sierra delta 97180
+02722 alpha november 20958 changed
+inserted after 02722 bravo
+02723 mike golf 66631 changed
+02724 mike india 53952 changed
+02725 oscar india 41295 changed
+02726 sierra sierra 35779
+02727 mike lima 62367
+02728 tango mike 63508
+02729 quebec india 19316
+02730 oscar delta 16015
+02731 india papa 65178
+02732 tango quebec 56000 changed
+inserted after 02732 tango
+02733 delta bravo 8942
+02734 juliet tango 92038 changed
+02735 november november 38875 changed
+02736 hotel sierra 33719 changed
+02737 delta foxtrot 94188 changed
+02738 charlie quebec 64512
+02739 oscar golf 38477
+02740 papa papa 66164
+02741 india romeo 45038
+02742 india alpha 535 changed
+02743 oscar november 97165 changed
+02744 mike oscar 41229
+02745 mike oscar 60248
+02746 bravo bravo 23182
+02747 papa juliet 22626 changed
+02748 foxtrot papa 56450
+02749 oscar quebec 91237 changed
+02750 mike papa 14336
+02751 sierra papa 86517
+02752 oscar quebec 84274 changed
+02753 papa papa 73695
+02754 foxtrot quebec 7305
+02755 quebec bravo 50386 changed
+02756 sierra mike 80863
+02757 lima juliet 42006
+02758 juliet oscar 97988 changed
+02759 bravo echo 48026
+02760 lima sierra 3525
+02761 kilo mike 12759
+02763 mike golf 88902 changed
+02764 hotel hotel 30752
+02765 juliet sierra 11133
+02766 delta bravo 71172 changed
+02767 kilo foxtrot 2583
+02768 echo alpha 12970 changed
+02769 kilo oscar 89703 changed
+02770 quebec november 34946
+02771 alpha papa 77068
+02772 kilo lima 64688 changed
+02773 sierra mike 42260
+02774 sierra delta 64010
+02775 mike quebec 58511 changed
+02776 papa quebec 87475
+02777 kilo foxtrot 80586
+02778 juliet lima 57146
+02780 echo foxtrot 33644 changed
+02781 quebec sierra 80166 changed
+02782 echo golf 26422 changed
+02783 hotel tango 97371
+02784 hotel kilo 61597 changed
+02785 sierra kilo 35830
+02786 charlie sierra 69607
+02787 tango juliet 35098 changed
+02788 november bravo 22722 changed
+inserted after 02788 kilo
+02789 juliet quebec 39309
+02790 november romeo 41071
+02791 golf november 52730
+02792 charlie golf 35273 changed
+02793 november charlie 79613 changed
+02794 alpha quebec 24450
+02795 sierra papa 27912
+02796 oscar india 83614
+02797 echo romeo 35222 changed
+02798 tango india 69026 changed
+inserted after 02798 kilo
+02799 golf lima 60619
+02800 mike papa 39210 changed
+02801 juliet november 53773
+inserted after 02801 kilo
+02802 kilo charlie 83090
+02803 india alpha 44142 changed
+02804 juliet foxtrot 33612
+02805 november alpha 22096 changed
+02806 echo bravo 30574 changed
+02807 quebec tango 99969 changed
+02808 juliet oscar 63620
+02809 romeo november 55314
+02810 bravo golf 20887
+02811 sierra oscar 87161 changed
+02812 november oscar 47523 changed
+02813 romeo foxtrot 84448
+02814 quebec november 96706 changed
+02815 bravo charlie 41144
+02816 alpha quebec 68417 changed
+02817 tango kilo 84067 changed
+02818 quebec india 13896 changed
+02819 hotel foxtrot 56277 changed
+inserted after 02819 lima
+02820 sierra quebec 15812
+02821 quebec sierra 68846
+02822 india papa 11829
+02823 quebec golf 12931 changed
+02825 foxtrot sierra 28001 changed
+02826 golf echo 14000
+02827 quebec charlie 61438 changed
+02828 echo mike 47423 changed
+02829 sierra bravo 64272
+02830 romeo lima 91700
+02831 delta kilo 71531
+02832 oscar echo 28844 changed
+02833 tango quebec 75926 changed
+inserted after 02833 echo
+02834 lima papa 93804
+02835 lima juliet 2762
+02836 november kilo 35747 changed
+02837 bravo hotel 33158
+02839 lima delta 70111
+02840 hotel oscar 50917
+02841 alpha mike 33493
+02842 juliet charlie 99177
+02843 golf sierra 68790 changed
+02844 foxtrot oscar 82752
+02845 kilo november 4440
+02846 india charlie 64447
+02847 papa november 43610
+02848 november delta 21016
+02849 india quebec 8698
+02850 quebec tango 99890 changed
+02851 mike romeo 27537 changed
+02852 alpha bravo 84066
+02853 alpha echo 2214 changed
+02854 echo hotel 77814 changed
+02855 delta tango 3651 changed
+02856 charlie romeo 71673 changed
+02857 foxtrot hotel 67681
+02858 echo tango 89883
+02859 november kilo 59177
+02860 echo alpha 85046 changed
+02861 mike mike 93751 changed
+02862 juliet golf 11062
+inserted after 02862 delta
+02863 sierra echo 28763 changed
+02864 romeo echo 50806 changed
+02865 hotel alpha 3010
+02866 romeo tango 82133
+02867 hotel charlie 60610
+02868 oscar bravo 31799 changed
+02869 papa kilo 60324 changed
+02871 india echo 11673
+02872 lima foxtrot 74349
+02873 delta alpha 94186
+inserted after 02873 papa
+02875 papa delta 29423
+02876 golf golf 34891
+02877 kilo kilo 82853 changed
+inserted after 02877 kilo
+02879 charlie quebec 62710 changed
+02880 golf november 23641
+02881 november echo 3771
+02882 bravo juliet 48187 changed
+02883 tango oscar 32547
+02884 charlie juliet 63359 changed
+02885 oscar charlie 1352
+02886 papa echo 42368
+02887 mike golf 93498
+02888 mike november 96482
+02889 tango india 9575
+02890 mike romeo 78871 changed
+02891 oscar oscar 80990 changed
+02892 echo hotel 83730 changed
+02893 tango bravo 702
+02894 quebec juliet 34524 changed
+02895 mike juliet 51733
+02896 hotel november 95109 changed
+02897 bravo sierra 23510
+02898 golf echo 80367 changed
+02899 papa quebec 86757 changed
+02900 sierra papa 47979 changed
+02901 quebec november 18585
+02902 india delta 41060
+02904 romeo golf 93148 changed
+inserted after 02904 sierra
+02905 juliet india 80338
+02906 juliet foxtrot 29723 changed
+02907 mike lima 9040 changed
+02908 papa echo 72833
+02909 november mike 3141 changed
+02910 echo bravo 30128
+02911 foxtrot bravo 61636
+02912 india foxtrot 92531
+02913 oscar november 15207
+02914 papa bravo 57870
+02915 charlie papa 35092 changed
+02916 oscar papa 14744
+02918 foxtrot foxtrot 10082 changed
+02919 sierra romeo 9411 changed
+02920 quebec india 73825
+02921 juliet india 87509 changed
+02922 alpha quebec 74814
+02923 foxtrot november 10070
+02924 papa oscar 37722 changed
+inserted after 02924 echo
+02925 delta kilo 3402
+02926 mike juliet 87089 changed
+02927 golf alpha 19865 changed
+02928 kilo echo 3784
+02929 charlie oscar 92760
+inserted after 02929 sierra
+02930 foxtrot delta 73115 changed
+02932 mike november 54245 changed
+02933 echo kilo 97859 changed
+02934 foxtrot bravo 17619 changed
+02935 bravo juliet 42358
+02936 bravo charlie 71716
+02937 tango mike 12130
+02938 golf oscar 55492 changed
+02939 hotel mike 11690
+02940 alpha golf 21356
+inserted after 02940 papa
+02941 mike mike 37347
+02942 juliet india 52901 changed
+02943 tango foxtrot 27694 changed
+02944 juliet tango 17208
+02945 mike lima 56922 changed
+02946 mike bravo 14423 changed
+02947 echo mike 28597 changed
+02948 india sierra 78687
+02949 november charlie 99154
+02950 november lima 80460
+02951 foxtrot foxtrot 63696 changed
+02952 india charlie 39142 changed
+02953 romeo kilo 325 changed
+02954 hotel echo 64922
+02955 golf india 37820 changed
+02956 romeo mike 63060 changed
+02957 charlie papa 39373
+02958 echo echo 89694
+02959 juliet hotel 68562
+02960 lima india 49541 changed
+02961 bravo romeo 10031
+02962 bravo quebec 14107
+02963 lima charlie 15002 changed
+02964 delta oscar 86619
+02965 sierra india 46590
+02966 charlie echo 90204 changed
+inserted after 02966 alpha
+02967 quebec alpha 14933
+02970 quebec lima 65804 changed
+02971 romeo papa 31877 changed
+02972 charlie kilo 12071 changed
+02973 november papa 70105 changed
+02974 foxtrot charlie 97914
+02975 romeo charlie 71931 changed
+02976 mike quebec 41953 changed
+02977 oscar bravo 53286 changed
+02978 delta alpha 22509
+inserted after 02978 november
+02979 papa oscar 90676
+02980 charlie lima 34508 changed
+02981 papa juliet 81067
+inserted after 02981 bravo
+02982 golf bravo 24250 changed
+02984 echo echo 1818
+02985 golf delta 2082
+inserted after 02985 kilo
+02986 golf alpha 27424
+02987 delta delta 37915 changed
+02988 november papa 4806 changed
+02989 kilo sierra 74237 changed
+02990 mike november 32748 changed
+02991 papa november 2859
+02992 echo india 4896 changed
+inserted after 02992 kilo
+02993 sierra echo 24142 changed
+02994 mike echo 85854 changed
+inserted after 02994 tango
+02995 hotel golf 38644
+02996 golf india 70016 changed
+02997 delta golf 29861 changed
+02998 quebec mike 15301 changed
+02999 tango india 43979 changed
+03001 juliet foxtrot 65614 changed
+03002 quebec sierra 94976
+03004 sierra quebec 56367 changed
+03005 bravo sierra 46741 changed
+03006 romeo charlie 35107
+03007 november papa 15327
+03008 papa tango 84696
+03009 lima oscar 91424
+03010 tango papa 30415 changed
+03011 juliet golf 61504
+03012 lima oscar 30422
+03013 quebec hotel 77025
+03014 kilo tango 93742
+03015 papa mike 20670 changed
+03016 quebec bravo 81210 changed
+03018 tango golf 37022
+03019 mike sierra 91484 changed
+03020 oscar india 51617 changed
+03021 hotel kilo 27312 changed
+03022 november papa 39800
+03024 bravo alpha 47026
+03025 india lima 88726
+03026 golf mike 64730 changed
+03027 delta kilo 62235 changed
+03028 november delta 80945
+03029 hotel delta 73660
+03030 romeo hotel 42464 changed
+03031 kilo lima 6117
+03032 romeo india 19815
+03034 delta mike 95778 changed
+03035 papa sierra 83743 changed
+03036 tango tango 13352
+03037 romeo bravo 66493
+03039 quebec charlie 13304 changed
+03040 foxtrot juliet 92820
+03041 oscar quebec 65325
+03042 papa golf 62126 changed
+03043 foxtrot alpha 12506 changed
+03044 delta golf 57554
+03045 november alpha 32154
+03046 echo mike 95933 changed
+03047 echo delta 37417 changed
+03048 juliet oscar 52017 changed
+03049 november lima 82502
+03050 hotel echo 98724
+03051 quebec november 29908
+03052 echo november 54186
+03054 delta oscar 18178 changed
+03055 echo alpha 94060
+03056 quebec charlie 11112
+03057 sierra india 66273 changed
+03058 delta foxtrot 84152 changed
+03059 mike bravo 86530
+03060 echo sierra 7577
+03062 romeo hotel 28632 changed
+03063 kilo lima 1035
+inserted after 03063 mike
+03064 lima sierra 3609 changed
+03065 echo mike 58482
+03066 golf romeo 81836
+03067 charlie golf 29677 changed
+03068 lima mike 25859
+03069 juliet charlie 4845
+03070 romeo kilo 51117
+03071 echo quebec 70882
+03072 juliet golf 12166
+03073 quebec romeo 40927
+03074 quebec kilo 99227
+03075 charlie november 64700 changed
+03076 india romeo 11946 changed
+03077 juliet sierra 85780 changed
+03078 november quebec 14475
+03079 juliet foxtrot 5066 changed
+03080 quebec lima 16228
+03081 bravo delta 58816
+03083 charlie tango 78934 changed
+inserted after 03083 juliet
+03084 golf india 65790 changed
+03085 romeo tango 30649
+03086 echo bravo 27463 changed
+03087 bravo papa 74117 changed
+03088 sierra delta 26923 changed
+03089 charlie kilo 62986 changed
+03090 quebec sierra 25238
+03091 lima oscar 12843
+03092 delta sierra 89370 changed
+03093 charlie charlie 8151
+inserted after 03093 echo
+03094 oscar alpha 21177 changed
+03095 golf oscar 10233
+03096 charlie delta 17369 changed
+03097 sierra romeo 68019
+03098 papa charlie 79635 changed
+03100 mike juliet 56190 changed
+03101 romeo charlie 4916 changed
+03102 papa oscar 16958
+03103 mike delta 75706 changed
+03104 echo delta 45659 changed
+03105 hotel charlie 43976 changed
+03106 tango november 86755 changed
+03107 romeo india 45140 changed
+03108 lima sierra 37957
+03109 bravo quebec 20093
+03110 delta lima 39967
+inserted after 03110 lima
+03111 charlie oscar 76513 changed
+03112 papa alpha 18726
+03113 echo sierra 55280
+03115 golf foxtrot 96948
+03116 papa alpha 16033
+03117 delta sierra 82400 changed
+03118 oscar lima 86954 changed
+03119 lima quebec 38829 changed
+03120 oscar kilo 49454
+03121 papa tango 17407
+03122 mike echo 99669 changed
+inserted after 03123 mike
+03124 oscar echo 95402
+03125 kilo charlie 81889
+03126 tango november 50755
+03127 hotel alpha 49554 changed
+03128 romeo bravo 87876
+03129 bravo quebec 58337 changed
+03130 alpha alpha 83646 changed
+03132 india delta 63682 changed
+03133 papa november 22085 changed
+03134 golf tango 71019
+03135 sierra bravo 74743
+03136 echo romeo 19409 changed
+03137 papa quebec 2446
+03138 delta romeo 23559
+03139 alpha india 26975
+03140 tango sierra 78052 changed
+03141 charlie bravo 95196 changed
+03142 tango delta 29907 changed
+03143 bravo papa 3049
+03144 kilo november 23659
+03145 kilo golf 41770 changed
+03146 kilo mike 33708
+03147 quebec sierra 17203 changed
+03148 november juliet 15421 changed
+03149 echo foxtrot 33496
+03150 charlie echo 40212
+03151 november foxtrot 7721
+03152 echo romeo 2253 changed
+03153 juliet delta 81534 changed
+03154 mike delta 41948
+03155 charlie tango 43636 changed
+03156 quebec delta 85955 changed
+03157 bravo golf 31407
+03158 tango sierra 30997
+03159 papa quebec 98617
+03160 quebec romeo 79985 changed
+03161 lima papa 73301 changed
+03162 oscar romeo 53356
+03163 romeo sierra 15126 changed
+03164 tango oscar 32844 changed
+03165 india romeo 76830
+03167 kilo romeo 42357 changed
+03168 november oscar 10998
+03169 quebec golf 18660
+03170 lima romeo 22044
+03171 sierra alpha 54932 changed
+03173 alpha oscar 81360
+03174 tango romeo 56249 changed
+inserted after 03174 charlie
+03175 bravo papa 35822
+03177 mike lima 82864
+inserted after 03178 mike
+03179 oscar november 12220 changed
+03181 romeo bravo 18351 changed
+03182 delta echo 95036
+03183 mike tango 80449 changed
+03184 golf tango 66167
+03185 oscar papa 23638 changed
+03186 india oscar 35784
+inserted after 03186 juliet
+03187 hotel kilo 44778
+03188 india foxtrot 27864 changed
+03189 bravo india 10487 changed
+03190 delta kilo 44827 changed
+03191 papa alpha 1255
+03192 kilo kilo 60101 changed
+03193 papa mike 70533
+03194 papa sierra 49653 changed
+inserted after 03194 india
+03195 oscar bravo 31347 changed
+03196 echo tango 44294 changed
+03197 foxtrot hotel 10822 changed
+03198 foxtrot alpha 16353
+03199 oscar lima 25295
+03200 echo tango 57027 changed
+03201 alpha india 89201
+03202 lima golf 11792
+03203 juliet foxtrot 78674 changed
+03204 juliet charlie 53381 changed
+03205 lima bravo 36799
+03206 hotel sierra 23080 changed
+03207 golf papa 649 changed
+03208 mike delta 36352
+03209 sierra quebec 64751
+03210 hotel sierra 20564 changed
+03211 lima alpha 24241 changed
+03213 sierra hotel 84277 changed
+03214 hotel papa 79193 changed
+03215 quebec india 25146
+inserted after 03215 alpha
+03216 sierra kilo 56398 changed
+03217 kilo mike 93787 changed
+03218 papa charlie 67387 changed
+03219 tango juliet 322 changed
+03220 november india 15953
+03221 quebec oscar 64955
+03222 lima golf 17919 changed
+03223 mike oscar 61010 changed
+03224 india november 69784
+03225 juliet oscar 96195 changed
+03226 alpha delta 80601 changed
+03227 charlie sierra 3325
+03228 hotel november 9757
+03229 hotel golf 21558
+03230 kilo juliet 8237
+03232 foxtrot papa 84948 changed
+03234 delta papa 31242
+03235 kilo papa 71754 changed
+03236 quebec hotel 9556
+03237 tango tango 57478
+03238 delta mike 62712 changed
+03239 delta charlie 7954
+03240 papa november 26803 changed
+03241 golf papa 16135 changed
+03242 oscar bravo 39514
+03243 quebec juliet 84819 changed
+03245 juliet echo 79465 changed
+03246 alpha hotel 59448 changed
+03247 november hotel 78587
+03248 tango alpha 59429
+03249 mike oscar 56112
+03250 tango tango 13274
+03251 november lima 78569 changed
+03252 quebec kilo 77045
+03253 golf delta 13459
+03254 alpha tango 93493
+03255 charlie sierra 25377
+03256 sierra echo 83540
+03257 quebec india 46581
+03258 november papa 94977
+03259 golf quebec 18279 changed
+inserted after 03259 delta
+03260 hotel echo 5776
+03261 mike lima 21452 changed
+03262 foxtrot november 58342 changed
+03263 lima juliet 76502
+03264 echo papa 23996 changed
+03265 lima hotel 32624 changed
+03266 kilo juliet 48343
+03267 mike tango 61507 changed
+03268 oscar quebec 38470 changed
+03269 india sierra 37745 changed
+03270 november lima 25612
+inserted after 03270 november
+03271 golf golf 8965
+03272 kilo golf 87537
+03273 papa oscar 78612
+03274 kilo delta 18742 changed
+03275 november echo 98394 changed
+03277 delta oscar 5530
+03278 alpha tango 57783 changed
+03279 india echo 9561 changed
+03280 november lima 572 changed
+03281 papa kilo 97003
+03282 mike golf 52469
+03283 foxtrot alpha 47555
+03284 alpha charlie 46908
+03285 lima papa 94770 changed
+03286 echo juliet 57725
+03287 quebec juliet 91503 changed
+03288 bravo alpha 26099
+03289 golf juliet 22825
+03290 oscar romeo 89212 changed
+03291 foxtrot kilo 72680
+03292 hotel foxtrot 25688
+03293 alpha foxtrot 34313
+03294 delta alpha 88795
+03295 echo mike 85835
+03296 mike papa 52455 changed
+03299 quebec november 26274 changed
+inserted after 03299 charlie
+03300 november charlie 15531
+03301 echo echo 24856
+inserted after 03301 bravo
+03302 golf romeo 49570
+03303 lima kilo 78584
+03304 mike india 71190 changed
+03305 tango sierra 24785
+03306 romeo juliet 19472
+03307 quebec foxtrot 90615 changed
+03309 sierra papa 27425
+03310 kilo india 79506 changed
+03311 tango charlie 21945
+03312 quebec mike 98475
+inserted after 03312 lima
+03313 quebec lima 65350
+03314 quebec oscar 23461
+03315 kilo lima 68875
+03316 papa papa 62096
+03317 sierra golf 49047 changed
+inserted after 03317 alpha
+03318 kilo juliet 51315 changed
+03319 quebec bravo 70895 changed
+03320 quebec quebec 75638 changed
+03321 juliet november 49425
+inserted after 03321 india
+03322 sierra foxtrot 49034
+03323 hotel charlie 45687 changed
+03324 echo charlie 38672
+03325 oscar quebec 46081
+03326 delta india 67508 changed
+03327 oscar quebec 81412
+03328 bravo golf 5513 changed
+03329 mike quebec 41649 changed
+03331 india mike 3239
+03332 tango bravo 20285 changed
+03333 india charlie 47067
+03335 quebec romeo 84365
+03336 delta november 12243 changed
+03337 delta delta 9351
+03338 lima bravo 71568
+03340 kilo india 39677
+03341 lima sierra 96448 changed
+03342 golf foxtrot 54240 changed
+03343 romeo india 1118
+03344 juliet juliet 45433
+03345 mike mike 76015
+03346 lima romeo 8778 changed
+03348 lima hotel 47807 changed
+03349 golf papa 30634
+03350 quebec sierra 72432
+03351 foxtrot mike 52452 changed
+03352 papa kilo 73342 changed
+inserted after 03352 kilo
+03353 november november 27470
+03355 alpha lima 18212
+03356 sierra echo 40051
+03357 quebec kilo 26805 changed
+03358 lima kilo 29555
+03359 november november 89884
+03360 mike romeo 39274
+03361 charlie lima 96816 changed
+03362 echo quebec 48577 changed
+03364 romeo oscar 24961 changed
+03365 sierra papa 16392 changed
+03366 mike charlie 70056
+03367 mike golf 62230
+03368 delta kilo 74647
+03369 oscar juliet 12221
+03370 foxtrot delta 88458
+03371 romeo foxtrot 4202
+03372 tango papa 3517
+03373 echo papa 85520 changed
+03374 alpha tango 8058 changed
+inserted after 03374 charlie
+03375 bravo echo 93890 changed
+03376 juliet juliet 64075 changed
+03377 bravo lima 67964
+03378 alpha foxtrot 42830
+03379 november mike 20582
+03380 delta echo 70313
+03381 november papa 97405
+03382 charlie mike 27063
+03383 sierra sierra 82692 changed
+03384 tango november 45857 changed
+03386 tango tango 94821 changed
+03387 oscar india 26437
+03388 india alpha 2289 changed
+03389 foxtrot juliet 18141 changed
+03390 lima golf 60148 changed
+03391 sierra papa 60319
+03392 oscar sierra 5122
+03393 charlie juliet 84711
+03394 oscar lima 91791
+inserted after 03394 alpha
+03395 juliet papa 88049 changed
+03396 delta kilo 64597 changed
+03397 foxtrot tango 96107
+03398 november oscar 50418
+inserted after 03398 delta
+03399 mike echo 54926 changed
+inserted after 03399 quebec
+03400 mike lima 73469 changed
+03401 india oscar 44074 changed
+03402 romeo juliet 87380
+03403 kilo juliet 66532 changed
+03404 papa charlie 78659 changed
+03405 mike papa 74728 changed
+03406 hotel quebec 54154 changed
+03407 juliet hotel 20416 changed
+inserted after 03407 golf
+03408 papa echo 86166 changed
+03409 quebec echo 40681 changed
+03410 sierra foxtrot 94451 changed
+03411 alpha bravo 4506 changed
+03412 mike bravo 1407
+03413 mike bravo 11319 changed
+03414 echo kilo 87856
+03415 sierra alpha 73331 changed
+03416 echo papa 15013 changed
+03417 hotel oscar 18383
+03418 papa india 21150
+03419 hotel kilo 55156 changed
+03420 delta foxtrot 38554
+03421 delta romeo 97182
+03422 alpha charlie 7630 changed
+03423 bravo quebec 78012 changed
+03424 oscar quebec 14936 changed
+03425 golf bravo 88479
+03426 romeo golf 57941
+03427 hotel kilo 91621 changed
+03428 romeo tango 99090 changed
+03429 juliet oscar 6870
+03430 india hotel 83015 changed
+03433 charlie alpha 55270
+inserted after 03433 charlie
+03434 echo november 68146 changed
+03435 golf charlie 28910
+03436 delta foxtrot 94897
+03437 foxtrot bravo 54484
+03438 quebec delta 42879
+03439 kilo romeo 82154
+03440 charlie bravo 45724 changed
+03441 romeo mike 56083
+03442 delta hotel 28020
+inserted after 03442 tango
+03444 foxtrot alpha 52709
+03445 echo delta 73098 changed
+03446 juliet echo 87459 changed
+03447 november lima 84887 changed
+inserted after 03447 delta
+03449 charlie golf 53883
+03450 juliet tango 65480
+03451 delta romeo 74606
+03452 foxtrot india 12418
+03453 hotel november 71401 changed
+03454 mike echo 43522
+03455 mike foxtrot 60278 changed
+03456 foxtrot foxtrot 55720 changed
+03458 oscar mike 66981
+03459 hotel quebec 77000
+03460 mike kilo 22152 changed
+03461 tango delta 40481
+03462 hotel november 99253
+03463 hotel tango 10405
+03464 bravo echo 49089
+03465 romeo delta 17770 changed
+03466 echo mike 26789
+03467 kilo tango 65012 changed
+03468 golf romeo 48412 changed
+03469 kilo echo 36454
+03470 kilo bravo 68271
+03471 november juliet 98376
+03472 alpha hotel 96059
+03473 kilo kilo 31752
+03474 golf romeo 7087
+03475 hotel hotel 79700
+03476 lima mike 45995 changed
+03477 foxtrot oscar 82546
+03478 alpha charlie 64440
+03479 november bravo 7350 changed
+03480 bravo alpha 94162 changed
+03481 tango foxtrot 68531 changed
+03482 romeo golf 30973
+03483 oscar bravo 82111 changed
+03484 echo sierra 25713 changed
+inserted after 03484 delta
+03485 golf hotel 55576
+03486 foxtrot tango 32632
+03487 juliet juliet 75552
+03488 india foxtrot 74923 changed
+03489 tango lima 19560 changed
+03490 golf november 79262 changed
+03491 romeo alpha 50389 changed
+03492 papa golf 2596 changed
+03493 november echo 63176
+03494 alpha mike 56019
+03496 romeo echo 72463
+03497 juliet alpha 91394 changed
+03498 oscar juliet 59454
+03499 india juliet 51252 changed
+03500 tango papa 9429
+03502 papa golf 20280
+inserted after 03502 mike
+03503 golf alpha 1682
+03504 juliet india 48847 changed
+03505 charlie india 49914 changed
+03506 lima mike 64166
+03507 juliet sierra 9336
+03508 november bravo 16315
+03509 mike sierra 21281
+03510 golf november 33457
+03511 lima quebec 92946
+03512 papa lima 91285
+03513 bravo mike 55579
+03514 hotel hotel 62616
+03515 bravo lima 82700
+03516 alpha echo 34253
+03517 tango oscar 89268
+03518 oscar papa 47830 changed
+03519 quebec tango 38106 changed
+03520 foxtrot alpha 15300
+03521 charlie mike 52122
+03522 india juliet 31962 changed
+03523 golf november 21734
+03524 november india 90680
+03525 alpha juliet 41828 changed
+03526 bravo tango 22920 changed
+03528 sierra lima 18705
+03529 foxtrot tango 99416 changed
+03530 oscar oscar 29789 changed
+03531 foxtrot papa 206
+03532 delta charlie 91267
+03533 november quebec 54636
+03534 juliet november 22365
+03535 romeo alpha 8314 changed
+03536 lima delta 46445 changed
+inserted after 03536 echo
+03537 foxtrot quebec 14449
+03538 kilo alpha 86236 changed
+03539 foxtrot golf 7730
+03540 charlie echo 60816 changed
+03541 november oscar 82160
+03542 tango delta 83418
+03543 foxtrot charlie 38420
+03544 charlie mike 16342
+03545 delta delta 18643 changed
+03546 alpha india 21871 changed
+03547 oscar india 19528 changed
+03548 delta alpha 8002
+03549 lima delta 90688 changed
+03550 hotel quebec 25223 changed
+03551 golf quebec 951
+03552 charlie india 82827 changed
+03553 india papa 62027
+03554 kilo tango 56289
+03555 kilo lima 89372
+03556 juliet lima 46855 changed
+03557 lima mike 49602
+03558 tango bravo 46665
+03560 oscar mike 95056
+03561 echo alpha 78893
+03562 delta echo 11386 changed
+03563 hotel lima 59233
+03565 november golf 410
+03567 november alpha 67331 changed
+03568 oscar mike 20943 changed
+inserted after 03568 tango
+03569 tango papa 52450
+03570 tango november 31522 changed
+inserted after 03570 hotel
+03571 november papa 86289
+03572 delta mike 38517
+03573 tango golf 93315
+03574 kilo tango 77355 changed
+03575 quebec bravo 16759
+03576 papa charlie 39498
+03578 foxtrot golf 36752 changed
+03579 romeo hotel 31897
+03580 golf foxtrot 98730
+03581 lima charlie 86189 changed
+03582 echo lima 79666 changed
+03584 india papa 87897
+03585 hotel delta 32285 changed
+03586 papa charlie 90673
+03588 tango charlie 84408
+03589 kilo mike 94036
+03590 juliet india 25438 changed
+03591 hotel hotel 33959
+03592 delta juliet 11492
+03593 delta charlie 44595
+03594 sierra golf 97598
+03595 foxtrot sierra 63413 changed
+03596 echo kilo 49832
+03597 echo sierra 15032 changed
+03598 bravo sierra 70202
+03599 kilo charlie 59233 changed
+03600 delta november 18514 changed
+03601 bravo quebec 64116 changed
+03602 tango sierra 29116
+03603 delta mike 1204
+03604 romeo oscar 41409
+03605 golf oscar 57035 changed
+03606 alpha lima 17944 changed
+03607 tango juliet 19119
+03609 juliet quebec 90256
+03610 delta india 92605
+03611 sierra papa 82716
+03612 bravo alpha 23275 changed
+inserted after 03612 mike
+03613 mike bravo 43665
+03614 echo golf 96030
+03615 golf juliet 83617 changed
+03616 tango kilo 65929 changed
+03617 foxtrot alpha 71819
+inserted after 03617 bravo
+03618 tango golf 35801 changed
+03619 papa lima 99315
+03620 charlie romeo 93190 changed
+03621 november romeo 66189 changed
+03622 hotel romeo 87166 changed
+03623 bravo kilo 13124 changed
+03624 bravo delta 71498 changed
+03625 delta hotel 70178 changed
+03626 hotel foxtrot 4132 changed
+03627 oscar papa 38152
+03628 mike quebec 15932 changed
+03629 golf alpha 47477
+03630 sierra delta 88908
+03631 echo mike 55982
+03632 papa hotel 96767 changed
+03633 quebec sierra 92593 changed
+03634 bravo delta 67559
+03635 alpha lima 16960 changed
+03636 echo mike 32112
+03637 papa alpha 59867 changed
+03638 romeo lima 3615 changed
+03639 tango foxtrot 85563
+03640 foxtrot golf 60132 changed
+inserted after 03640 lima
+03641 delta sierra 98759 changed
+03642 juliet lima 34018 changed
+03644 delta papa 84070
+03645 delta tango 24387 changed
+03646 sierra sierra 75055
+03648 quebec quebec 54430 changed
+03649 mike papa 84488
+03650 delta echo 97279 changed
+03651 echo delta 42628
+03653 lima papa 27193 changed
+03654 quebec papa 97968 changed
+03655 papa charlie 68013
+03656 juliet mike 9023 changed
+03657 delta golf 86321
+03658 november golf 95357 changed
+03659 delta charlie 59910 changed
+03660 juliet foxtrot 82078 changed
+03661 juliet quebec 29722 changed
+03662 romeo november 27159 changed
+03664 bravo charlie 16346
+03665 sierra mike 77746 changed
+03666 romeo foxtrot 55450
+inserted after 03666 mike
+03667 alpha hotel 39400
+03668 alpha india 70947 changed
+03669 romeo oscar 18331
+03670 hotel charlie 45156 changed
+03671 echo tango 14891 changed
+03672 bravo mike 43231 changed
+03673 bravo india 6537 changed
+03674 bravo hotel 4814
+03675 romeo oscar 22326 changed
+03676 papa delta 67973 changed
+03677 delta oscar 91294 changed
+03678 lima india 16841
+03679 papa kilo 88754 changed
+03680 romeo india 34167
+03681 mike foxtrot 52436
+03682 oscar charlie 33315
+03683 tango oscar 81825 changed
+03684 echo delta 64268 changed
+03685 november kilo 54723 changed
+03686 lima sierra 86155
+03687 quebec tango 21501
+03688 november echo 41465
+03690 tango hotel 10161
+03691 india delta 69660
+03693 charlie kilo 83909
+03694 tango oscar 48040 changed
+03696 india alpha 12838
+03699 quebec juliet 77178
+03700 papa delta 69331
+03701 lima sierra 36961
+03702 romeo india 79621
+03703 delta bravo 22380
+03704 kilo mike 23681
+03705 golf alpha 65482 changed
+03706 tango mike 62503
+03707 sierra echo 33955
+03708 hotel golf 55258 changed
+03709 echo echo 18700
+03710 mike sierra 96393
+03711 sierra bravo 98869 changed
+03712 tango bravo 31807 changed
+03713 lima juliet 48702 changed
+03714 hotel kilo 91074 changed
+03715 lima oscar 65828
+03716 juliet india 56068
+03717 quebec hotel 40001
+03718 india golf 79135 changed
+03719 kilo kilo 13872 changed
+03720 tango foxtrot 42293 changed
+03721 hotel charlie 21641
+03722 sierra bravo 11086
+03723 juliet romeo 64598
+03724 alpha november 88740
+03725 quebec echo 62869
+03726 papa quebec 89800
+03727 bravo delta 91254 changed
+03728 tango india 46924 changed
+03729 alpha november 92090
+03730 romeo lima 32011
+03731 mike golf 6910 changed
+03732 papa tango 52421 changed
+03733 quebec hotel 22913
+03734 charlie lima 17474
+03736 sierra romeo 60924 changed
+03737 bravo romeo 98206 changed
+03738 kilo hotel 70663
+03739 delta juliet 39213
+03740 papa juliet 34701
+03741 golf alpha 96734
+03743 golf golf 81487 changed
+03744 oscar tango 63998
+03745 bravo lima 772
+03746 tango oscar 43063
+03747 alpha foxtrot 40059 changed
+03748 foxtrot india 12328 changed
+03749 foxtrot mike 46469
+03750 alpha delta 56466
+03751 hotel foxtrot 96143 changed
+03752 alpha delta 71339 changed
+03753 november delta 63886
+03754 romeo india 20355 changed
+03755 india hotel 61695
+03756 lima alpha 91449 changed
+03758 romeo india 14246
+03759 oscar oscar 21211
+03760 echo lima 97922
+03762 golf delta 24846
+03763 papa lima 25218 changed
+03764 mike november 97507
+03765 bravo kilo 40769 changed
+03766 kilo charlie 89702 changed
+03767 foxtrot mike 9973 changed
+03768 papa romeo 64955
+03769 echo kilo 98446
+03770 india foxtrot 98218 changed
+03771 mike echo 14382
+inserted after 03771 foxtrot
+03772 mike mike 56725 changed
+03773 echo lima 65536
+03774 foxtrot sierra 45478 changed
+03775 kilo november 78261
+03776 charlie romeo 98893 changed
+03777 juliet juliet 63691
+03778 charlie november 32472
+03779 india echo 38542 changed
+inserted after 03779 november
+03780 quebec foxtrot 32698
+03781 november golf 26420 changed
+03782 hotel november 26006
+03783 hotel india 27353 changed
+03784 quebec mike 57170 changed
+03785 bravo quebec 56971 changed
+03786 juliet foxtrot 37260 changed
+03787 echo mike 5028
+03788 india golf 19163
+03789 alpha oscar 35256 changed
+03790 golf charlie 6678
+inserted after 03790 lima
+03791 romeo quebec 81456 changed
+03792 juliet hotel 29068
+03793 kilo november 62809
+03794 bravo quebec 55977
+03796 india lima 36773
+03797 kilo tango 12599 changed
+03798 kilo bravo 23822
+03799 delta romeo 68555 changed
+03800 sierra sierra 44593 changed
+03801 papa india 79498
+03802 india juliet 96937 changed
+03803 india papa 47655
+03804 kilo juliet 14618
+03806 romeo echo 43412
+03808 sierra quebec 79261
+03809 november sierra 6748 changed
+03810 oscar charlie 10589 changed
+inserted after 03810 golf
+03811 mike charlie 13941
+03812 echo tango 15775
+03813 bravo sierra 85767
+03814 lima november 56640 changed
+03815 kilo charlie 71148 changed
+inserted after 03816 delta
+03817 juliet india 73790 changed
+03818 golf romeo 94472
+03819 echo bravo 16755
+03820 november sierra 67780 changed
+03821 india romeo 45526
+03822 alpha kilo 53603 changed
+03823 delta november 8874
+03824 kilo juliet 5971 changed
+03825 quebec alpha 21880
+03826 tango india 91318
+03828 sierra bravo 90938
+03829 golf mike 64884
+03830 bravo echo 43311 changed
+03831 foxtrot oscar 98399
+03832 quebec mike 73727
+03833 mike mike 79589
+03834 mike juliet 67392 changed
+03835 november hotel 67803 changed
+03836 golf sierra 91320
+03838 mike golf 42346 changed
+03839 charlie alpha 10415 changed
+03840 romeo sierra 49462 changed
+03841 tango golf 201 changed
+03842 romeo hotel 38252
+03843 papa oscar 45911 changed
+03844 echo india 6752
+inserted after 03844 golf
+03845 november echo 6764 changed
+03846 delta alpha 85019
+03847 juliet golf 82426 changed
+03849 hotel hotel 13756 changed
+03850 echo november 80148
+03851 oscar november 11636 changed
+03852 alpha lima 28741
+03854 oscar juliet 36692 changed
+03855 sierra delta 94712
+03856 november echo 50872 changed
+03857 romeo kilo 91307 changed
+inserted after 03857 tango
+03858 oscar hotel 42501
+03859 india golf 76239
+03860 mike echo 58465
+03861 hotel november 48318
+03862 echo papa 12280
+03863 papa foxtrot 60213
+03864 foxtrot foxtrot 24754
+03865 lima golf 58474 changed
+03866 foxtrot juliet 2758
+03867 juliet foxtrot 23295
+03868 mike tango 24621
+03869 charlie echo 9443
+03870 india echo 2952 changed
+03871 mike delta 94936
+03872 tango oscar 45971 changed
+03873 kilo papa 27223 changed
+03874 tango sierra 7626 changed
+03875 delta alpha 84473
+inserted after 03875 india
+03876 bravo echo 32550
+03877 lima quebec 19662 changed
+03878 india kilo 32003 changed
+03879 delta romeo 96486
+03880 kilo charlie 26518
+03881 foxtrot golf 88713 changed
+03883 juliet kilo 62771
+03884 echo hotel 7323
+inserted after 03884 bravo
+03885 alpha sierra 96582 changed
+03886 hotel juliet 76665 changed
+03887 bravo delta 71387
+03888 tango tango 65780 changed
+03889 november echo 158
+03890 hotel alpha 29710
+03891 kilo quebec 28185 changed
+03894 foxtrot delta 29428
+03896 charlie tango 43741
+03897 delta lima 11115
+03898 oscar sierra 53950 changed
+03899 foxtrot november 69531
+03900 echo tango 2073 changed
+03901 november echo 87460
+03902 tango sierra 49142 changed
+inserted after 03902 tango
+03903 foxtrot hotel 90656 changed
+03904 papa lima 34786
+03905 november juliet 2273 changed
+03906 echo kilo 19369
+03907 mike oscar 94547
+03908 papa charlie 14832
+03909 charlie golf 11565 changed
+03910 juliet papa 40308 changed
+03911 romeo sierra 11834 changed
+03912 mike lima 41853
+03913 oscar juliet 39642 changed
+03914 kilo tango 34400 changed
+03915 foxtrot hotel 66132 changed
+03916 lima charlie 70421 changed
+03917 romeo papa 70614
+03919 romeo hotel 50413
+03920 golf charlie 26680 changed
+03921 golf alpha 18527 changed
+03922 india november 41717 changed
+03923 golf tango 69104 changed
+03924 foxtrot delta 64088 changed
+03925 tango tango 7587 changed
+03926 bravo lima 47298
+03927 echo juliet 60344
+03928 echo romeo 55191
+03929 hotel golf 29437
+03930 quebec delta 49386 changed
+03931 echo mike 96086
+03932 alpha november 48717
+03933 hotel juliet 69794 changed
+03934 sierra charlie 62498
+03935 tango foxtrot 3956
+inserted after 03935 bravo
+03936 echo lima 18517
+03937 india mike 24782 changed
+03938 alpha sierra 54590
+03939 foxtrot delta 90326 changed
+03940 oscar hotel 6818 changed
+03941 juliet papa 53939
+03942 kilo echo 61889 changed
+03943 charlie juliet 94860 changed
+03944 charlie kilo 84032 changed
+03945 bravo charlie 42038 changed
+03946 juliet juliet 1345 changed
+03947 alpha mike 55524
+03948 bravo tango 97045 changed
+03949 india sierra 65781
+03950 juliet hotel 55531
+03953 juliet delta 73185 changed
+03954 sierra delta 18528 changed
+03955 foxtrot romeo 79309
+03956 echo bravo 54653 changed
+03957 tango delta 3002 changed
+03958 mike mike 90442 changed
+03959 quebec echo 20976 changed
+03960 delta mike 70195 changed
+03961 lima tango 43970
+03962 charlie papa 46640 changed
+03964 tango sierra 49998 changed
+03965 golf india 65086 changed
+03966 romeo golf 83674
+03967 lima sierra 30198 changed
+03968 charlie sierra 74029
+03969 bravo sierra 63413
+03970 bravo bravo 41232
+03971 charlie juliet 1111
+03972 lima juliet 52184
+03973 oscar india 73250 changed
+03974 mike lima 16976
+03975 delta kilo 53383
+03976 quebec delta 65821
+03977 juliet kilo 24414 changed
+03978 mike papa 76855
+03979 bravo juliet 21131
+03980 echo oscar 10322
+inserted after 03980 echo
+03981 charlie hotel 28265
+03982 mike bravo 37753 changed
+03983 foxtrot india 1676 changed
+03984 juliet papa 34536 changed
+03985 echo kilo 38121
+03986 lima tango 56479
+03987 bravo mike 31340
+inserted after 03987 charlie
+03988 golf tango 79544
+03989 charlie echo 74304
+03990 india golf 4623 changed
+03991 lima november 17634 changed
+03992 charlie papa 12335
+03993 oscar kilo 22245
+03994 juliet foxtrot 8934
+03995 india sierra 47622
+03996 lima charlie 9323
+03997 mike bravo 54616 changed
+03998 papa india 57939
+03999 echo delta 74545
+04000 papa bravo 47641
+04001 juliet mike 53612
+04002 india papa 77217 changed
+04003 lima quebec 81871
+04004 sierra tango 2021 changed
+04005 kilo delta 99605 changed
+04006 quebec sierra 42290 changed
+04007 bravo hotel 91717
+04008 romeo alpha 20258
+04009 delta juliet 49259
+04010 sierra bravo 47407 changed
+04012 oscar charlie 45735
+04013 oscar oscar 84211
+04014 bravo sierra 43434 changed
+04015 mike papa 1025 changed
+04016 quebec quebec 52954 changed
+04017 golf mike 43086
+04018 charlie kilo 44882
+04019 tango papa 27870
+04020 papa delta 36487
+04021 oscar bravo 71444
+04022 echo papa 19072
+04023 foxtrot romeo 211 changed
+04024 golf echo 32174 changed
+04025 quebec quebec 44937 changed
+04026 papa golf 7088
+04027 golf alpha 99433
+04029 mike india 42460 changed
+04030 india india 75305 changed
+04031 charlie juliet 93350
+04032 lima golf 10637 changed
+04033 lima kilo 78603 changed
+04034 bravo charlie 56168
+04035 kilo juliet 21565
+04036 golf lima 54932
+04037 papa papa 70189
+04038 foxtrot november 46490
+04039 foxtrot november 58164 changed
+04040 delta tango 81109 changed
+04041 hotel india 80363 changed
+04042 echo kilo 87040
+04043 november juliet 14626 changed
+04045 alpha bravo 74150 changed
+04046 quebec foxtrot 7998 changed
+04047 golf bravo 11254 changed
+04048 papa echo 22616 changed
+04049 quebec india 99526 changed
+04050 golf november 91284
+04051 romeo foxtrot 78766
+04052 romeo bravo 74412 changed
+04053 golf golf 89080
+04054 sierra alpha 48530
+04055 lima alpha 39576
+04056 juliet quebec 16350
+04057 papa oscar 54270
+04058 alpha charlie 43731 changed
+04060 kilo delta 23044
+04062 lima kilo 34237 changed
+04063 foxtrot romeo 57131
+04064 mike juliet 86455
+04065 november papa 35038 changed
+04066 tango delta 11484
+04067 delta charlie 85147
+04068 kilo golf 51784 changed
+04069 delta papa 98296
+04070 tango romeo 13068
+04071 oscar quebec 76183
+04072 bravo juliet 55134
+04074 romeo mike 15007
+04075 bravo foxtrot 11205 changed
+04076 lima oscar 54124
+04077 mike alpha 49105
+04078 hotel quebec 37172
+04079 india india 40291
+04080 november hotel 544
+04081 november bravo 2035
+04082 foxtrot mike 23906 changed
+04083 tango lima 52122 changed
+04084 kilo foxtrot 74997
+04085 oscar romeo 79889 changed
+04086 papa kilo 10772 changed
+04087 mike bravo 75740
+04088 november echo 83397
+04089 papa lima 48539 changed
+04090 kilo quebec 20767
+04091 juliet tango 21654 changed
+04092 echo quebec 15515
+04093 romeo foxtrot 68159 changed
+04094 india romeo 20847
+04095 kilo golf 12223
+04096 charlie alpha 57333
+04098 bravo papa 2456 changed
+04099 tango india 85018 changed
+04100 juliet hotel 56611 changed
+04101 echo oscar 83160
+04102 lima foxtrot 31420
+04103 echo alpha 76318 changed
+04104 romeo hotel 95199
+04105 mike india 86410
+04106 bravo india 10874
+04107 golf lima 77822 changed
+04108 bravo bravo 14390 changed
+04109 india oscar 59618 changed
+04110 delta echo 37022
+04111 charlie india 90994 changed
+04112 lima lima 61380 changed
+04113 india delta 29261 changed
+04114 papa alpha 54230
+04115 charlie papa 82009
+04116 charlie golf 90090
+04117 golf tango 87187 changed
+04118 echo romeo 48066 changed
+04119 alpha sierra 45090 changed
+04120 sierra tango 4122
+04121 quebec delta 85671 changed
+04122 quebec india 82322 changed
+04123 romeo alpha 20760
+04124 juliet oscar 246 changed
+04125 golf tango 3873
+04126 romeo alpha 67894
+04128 papa sierra 64112 changed
+04129 alpha kilo 18161
+04130 hotel charlie 95386
+04131 kilo sierra 44570 changed
+04132 papa golf 12054
+04133 lima romeo 85449
+04134 juliet oscar 97674
+inserted after 04134 oscar
+04135 tango mike 13208 changed
+inserted after 04135 oscar
+04136 alpha bravo 99349 changed
+04137 foxtrot golf 90053
+04138 india mike 13486
+04139 bravo papa 71171 changed
+04140 foxtrot golf 94641
+04141 delta mike 92226 changed
+04142 november tango 97921
+04143 india kilo 81646
+04144 delta tango 50206
+04145 november golf 74336
+04146 lima lima 82929
+04147 november papa 31477 changed
+04148 bravo quebec 33169
+04149 sierra november 38466
+04150 tango quebec 46170
+04151 romeo golf 35401 changed
+04152 foxtrot kilo 56280
+04153 delta golf 80228 changed
+inserted after 04153 india
+04154 tango oscar 40617 changed
+04155 lima lima 19010
+04156 mike hotel 41110 changed
+04157 kilo alpha 93952
+04159 india quebec 2929 changed
+04160 romeo charlie 50540
+04161 juliet tango 27810
+04162 quebec golf 13489
+04163 lima november 47809 changed
+04164 alpha quebec 22820 changed
+04165 november hotel 95611 changed
+04166 kilo golf 25837
+04167 bravo papa 65359
+04168 bravo india 55212
+04169 delta delta 59347
+04170 foxtrot tango 42844
+04171 echo golf 21790 changed
+04172 sierra alpha 37360
+04173 alpha sierra 609
+04174 delta sierra 64124 changed
+04175 mike bravo 69922
+04176 kilo tango 40125 changed
+04177 alpha charlie 61589
+04178 delta november 94798
+04179 lima golf 23706 changed
+04180 lima mike 10455
+04181 romeo kilo 64725
+04182 romeo kilo 11184 changed
+04183 juliet oscar 64662
+04184 delta lima 80999
+04185 golf romeo 84943 changed
+04186 sierra golf 58269 changed
+04187 delta kilo 90124
+04188 november hotel 22307
+04189 charlie golf 94910
+04190 lima romeo 647
+04191 bravo india 5646
+04192 delta bravo 39883
+04193 charlie india 43165
+04194 bravo delta 14587 changed
+04195 golf mike 1496 changed
+04196 oscar delta 16552
+04197 juliet oscar 63295 changed
+inserted after 04197 sierra
+04198 november papa 57080 changed
+04199 oscar delta 68388
+04200 tango lima 338 changed
+04201 papa papa 36771
+04202 november foxtrot 12295 changed
+04203 romeo quebec 67652 changed
+04204 juliet delta 65667 changed
+04205 hotel golf 91090
+inserted after 04205 foxtrot
+04206 juliet kilo 52508 changed
+04208 golf oscar 50470
+04209 hotel tango 89355 changed
+inserted after 04209 india
+04210 kilo golf 77401
+04211 quebec quebec 41072
+04212 juliet oscar 85890
+04213 echo kilo 86770 changed
+04214 echo hotel 47663
+04215 mike oscar 81327
+04216 lima romeo 75218 changed
+04217 romeo echo 75966 changed
+04218 november foxtrot 89950
+04219 kilo hotel 8779 changed
+04220 delta echo 60418
+04221 kilo foxtrot 52629 changed
+04222 delta november 74892 changed
+04223 india alpha 62421
+04224 quebec oscar 46131
+04225 alpha echo 79099 changed
+04226 charlie lima 56554
+04227 quebec juliet 25182 changed
+04228 quebec november 66574
+04230 india lima 12820
+04231 juliet kilo 33255 changed
+04232 lima delta 3407 changed
+04233 golf mike 23153
+04234 tango india 69410
+04235 romeo hotel 24824 changed
+04236 quebec sierra 92606 changed
+04237 bravo hotel 14559
+04238 tango oscar 13102 changed
+04239 bravo sierra 34888
+04240 hotel charlie 69747
+04241 quebec oscar 7468 changed
+04242 echo india 91573 changed
+04243 mike india 70892 changed
+04244 india papa 26962
+04245 foxtrot golf 45564
+04247 romeo oscar 52915 changed
+04248 quebec tango 62489
+04249 mike india 29417 changed
+04250 kilo charlie 21842
+04251 foxtrot kilo 59666
+04252 echo alpha 87298
+04253 papa november 43785
+04254 papa hotel 5846 changed
+04255 sierra november 98096 changed
+04256 alpha tango 46156
+04257 papa sierra 131
+04258 papa hotel 61940
+04259 alpha juliet 71151 changed
+04260 sierra juliet 29922
+inserted after 04260 juliet
+04261 quebec quebec 21928
+04262 echo delta 13106
+04263 charlie lima 50727 changed
+inserted after 04263 kilo
+04264 papa lima 71527
+04265 tango sierra 47170 changed
+04266 lima oscar 1777
+04267 lima juliet 93081
+04268 bravo papa 75514 changed
+04269 oscar lima 38001 changed
+04270 kilo oscar 19642 changed
+04271 alpha echo 53781
+04272 sierra golf 38802 changed
+04273 alpha golf 76017 changed
+inserted after 04273 quebec
+04274 mike quebec 45727 changed
+04275 november mike 94839 changed
+04276 mike delta 35903
+04277 romeo oscar 69062
+04279 november romeo 62437 changed
+inserted after 04279 oscar
+04280 sierra november 36208
+04282 golf sierra 74055 changed
+04284 november oscar 74273
+04285 lima juliet 14442
+04286 alpha papa 89853
+04287 echo oscar 89249
+04289 echo romeo 78259 changed
+04290 bravo november 70731 changed
+04291 juliet charlie 38630
+04292 hotel golf 89707 changed
+04293 echo golf 80842 changed
+04294 india mike 2956 changed
+04295 juliet alpha 56403
+04296 lima alpha 6540
+04297 india hotel 89135 changed
+04298 lima echo 24999 changed
+04299 romeo echo 11272
+04300 india echo 96082
+04301 quebec kilo 31777 changed
+04302 charlie juliet 28686
+inserted after 04302 mike
+04303 bravo papa 46482
+04304 hotel mike 55386
+04305 romeo papa 44648 changed
+04306 sierra quebec 1285 changed
+04307 juliet echo 69390 changed
+04308 oscar november 99632 changed
+04309 golf india 17785
+04310 november romeo 26151
+04311 juliet juliet 11219
+04312 juliet sierra 82355
+04314 mike november 12588
+inserted after 04314 sierra
+04315 echo quebec 57920
+04316 charlie papa 4480 changed
+04317 kilo romeo 52597 changed
+04318 november oscar 55116
+04319 november oscar 3627
+04320 romeo alpha 55170
+04321 charlie echo 80636
+04322 juliet hotel 76064
+04323 charlie india 20644 changed
+04324 tango romeo 74130
+04325 delta papa 87363 changed
+04326 delta november 1093 changed
+04327 alpha oscar 67896
+04328 oscar bravo 11096
+04329 charlie bravo 23435 changed
+04330 charlie echo 2779 changed
+04331 alpha charlie 94785 changed
+04332 lima india 8758 changed
+04333 delta sierra 88396
+04334 quebec bravo 91956
+04335 india mike 54401 changed
+04336 romeo papa 17878
+04337 delta lima 22428 changed
+04338 juliet alpha 63564
+04339 bravo hotel 94543 changed
+04340 charlie alpha 20056
+04341 romeo golf 26432 changed
+inserted after 04341 lima
+04342 delta hotel 26777
+04343 delta papa 3231
+04344 romeo alpha 55868 changed
+inserted after 04344 charlie
+04345 bravo delta 39311
+04346 mike papa 24123
+04347 papa charlie 35113 changed
+04348 tango oscar 86266
+04349 oscar alpha 12537 changed
+04350 echo alpha 24223
+04351 echo hotel 22383
+04352 quebec romeo 26260
+04353 echo lima 9648 changed
+04354 romeo echo 72051 changed
+04355 hotel hotel 92409 changed
+04356 india mike 50570
+04357 delta oscar 54643
+04358 november echo 3666
+04359 juliet oscar 15745
+04360 sierra mike 1444
+04361 sierra juliet 4467
+04362 tango oscar 5587
+04363 lima echo 61329
+04364 oscar india 1195
+04365 foxtrot lima 65619
+04366 quebec golf 45722
+04367 quebec mike 67245
+04368 charlie foxtrot 85972
+04369 echo lima 85974
+04370 sierra kilo 60225
+04371 romeo oscar 31224 changed
+04372 echo lima 78812 changed
+04373 papa mike 61833
+04374 juliet sierra 61581 changed
+04375 november oscar 62916 changed
+04376 echo kilo 77182
+04377 sierra lima 76610
+04378 tango mike 8856
+04379 bravo alpha 96059
+04380 foxtrot hotel 12653
+04381 delta papa 89040
+04382 mike juliet 29202 changed
+04383 hotel hotel 13819
+04384 foxtrot mike 99066
+04385 november charlie 8116
+04386 romeo alpha 83978 changed
+04387 sierra november 6627 changed
+04388 lima tango 82744
+04389 charlie november 91619 changed
+04390 november echo 37746 changed
+04392 golf golf 33095
+04393 india tango 20157 changed
+04394 tango hotel 6953 changed
+04395 india bravo 13140 changed
+04396 hotel delta 93158 changed
+04397 alpha delta 26678
+04398 charlie india 64401 changed
+04399 sierra alpha 1510 changed
+04400 romeo charlie 44657
+04401 foxtrot quebec 65034
+04402 golf golf 74759
+04403 papa quebec 46151
+04404 lima tango 73229
+04405 echo charlie 57524
+04406 november mike 9288
+04407 sierra charlie 16671
+04409 delta papa 30221
+04410 bravo tango 70849
+04411 tango alpha 22126 changed
+04412 juliet india 51173
+04413 hotel mike 42525 changed
+inserted after 04413 golf
+04414 sierra alpha 75320 changed
+inserted after 04414 bravo
+04417 mike tango 7424
+04418 romeo delta 76385
+04419 papa india 85620
+04420 bravo juliet 23073 changed
+04421 tango papa 78471 changed
+04422 kilo bravo 18256
+04424 kilo bravo 30882
+04425 papa charlie 73905
+04426 hotel sierra 52460 changed
+04427 golf sierra 24015 changed
+04428 tango charlie 72276
+04429 papa echo 35456
+04430 golf hotel 66970 changed
+04431 alpha papa 30466 changed
+04432 golf bravo 23696 changed
+04434 juliet papa 33226 changed
+inserted after 04434 sierra
+04435 romeo tango 49727
+04436 alpha romeo 63199
+04437 lima bravo 42493 changed
+04438 echo hotel 17310 changed
+04439 november romeo 18057
+04440 lima kilo 70034 changed
+04441 sierra india 83106 changed
+04442 echo echo 84886 changed
+04443 bravo hotel 30413
+04444 charlie charlie 77821 changed
+04445 lima charlie 17248 changed
+04446 romeo sierra 6000
+04447 alpha hotel 7455
+04448 charlie hotel 96044 changed
+04449 alpha lima 93781 changed
+04450 bravo kilo 45831
+04451 tango hotel 38327
+04452 echo tango 52142
+04453 papa delta 86060
+04454 charlie charlie 32794
+04455 papa delta 51423 changed
+04456 quebec echo 36394 changed
+04457 november delta 97646 changed
+04458 juliet hotel 69054
+04459 india kilo 91458
+04460 november hotel 41411 changed
+04461 bravo lima 53848
+inserted after 04461 november
+04462 tango papa 36671
+04463 bravo kilo 79575 changed
+04464 lima november 78072 changed
+04465 romeo golf 16088
+04466 lima echo 4701
+04468 oscar delta 2790
+04469 papa bravo 35428
+04470 juliet november 96040 changed
+04471 golf tango 19503 changed
+04472 india tango 50323
+04473 tango golf 5015 changed
+04474 mike oscar 5821
+04475 hotel romeo 68551 changed
+04476 foxtrot november 69794
+04477 bravo juliet 4103
+04478 romeo lima 3406
+04479 tango kilo 34410
+04480 lima bravo 86617 changed
+04481 mike romeo 70294 changed
+04482 foxtrot quebec 4492 changed
+inserted after 04482 echo
+04483 bravo delta 72521
+04484 romeo delta 88241 changed
+04485 oscar november 75052
+04486 sierra quebec 34091
+04487 juliet alpha 61093 changed
+04488 hotel echo 1990
+04489 romeo hotel 6516 changed
+04490 hotel romeo 38774
+04491 kilo sierra 51721
+04492 bravo tango 35949
+04493 india lima 37231 changed
+04494 oscar charlie 34106 changed
+04495 bravo november 49665 changed
+04496 kilo india 23433
+04497 romeo kilo 99989 changed
+04498 november juliet 46441 changed
+04499 tango lima 52713 changed
+04500 charlie quebec 6398 changed
+04501 bravo sierra 10426
+04502 india tango 72279
+inserted after 04502 bravo
+04503 quebec lima 56167 changed
+04504 foxtrot india 36194
+04505 india papa 16675
+04506 hotel foxtrot 19254
+inserted after 04506 golf
+04507 papa romeo 63049 changed
+04508 delta bravo 24150
+04509 juliet romeo 62978 changed
+04510 delta echo 34422 changed
+04511 lima juliet 44173 changed
+04512 india india 2112
+04513 bravo quebec 97566 changed
+04514 bravo tango 30762
+04515 lima delta 10155
+04516 quebec oscar 14835
+04517 quebec charlie 31061
+04518 golf kilo 74758
+04519 golf alpha 26502 changed
+04520 november juliet 18753
+04521 bravo alpha 3920 changed
+04522 kilo foxtrot 80620 changed
+04523 lima papa 38543
+04524 tango alpha 21012
+04525 oscar sierra 74238 changed
+04528 kilo quebec 93817
+04529 delta quebec 79381 changed
+04530 kilo echo 59289 changed
+04531 sierra bravo 86122
+04532 hotel bravo 16992 changed
+04533 charlie charlie 29436
+inserted after 04533 mike
+04534 sierra quebec 75292
+04535 romeo november 70643
+04536 charlie lima 67981 changed
+04537 india delta 67709 changed
+04538 quebec alpha 44146 changed
+inserted after 04539 romeo
+04540 sierra juliet 31985
+04541 echo papa 69101 changed
+04542 hotel oscar 41263
+04543 delta hotel 58328
+04544 golf november 10865 changed
+04545 lima romeo 66275
+04546 charlie lima 85633
+04547 papa tango 30192
+04548 alpha echo 20980 changed
+04549 romeo echo 32907 changed
+04550 hotel november 88356
+04551 oscar hotel 60558 changed
+04552 hotel charlie 14401 changed
+04553 echo mike 89003 changed
+04554 november november 66194
+04555 delta tango 99907 changed
+04556 golf foxtrot 59515
+inserted after 04556 charlie
+04557 oscar charlie 65714 changed
+04558 november india 72689
+04559 papa delta 16567
+04560 bravo november 3136
+04561 foxtrot charlie 17351
+04562 quebec quebec 50870
+04563 november lima 16705
+04565 juliet delta 44146
+04566 kilo sierra 79791
+04567 charlie golf 99040 changed
+04568 romeo delta 40901 changed
+inserted after 04568 kilo
+04569 lima oscar 53592
+04570 kilo delta 58318 changed
+04571 papa echo 96133
+04572 foxtrot sierra 66764
+04574 bravo mike 59406 changed
+04575 oscar mike 42000
+04576 oscar foxtrot 66672
+04577 india lima 99998 changed
+04578 papa echo 19984 changed
+04579 kilo bravo 73941
+04580 bravo oscar 95111 changed
+04581 oscar india 33852 changed
+04582 kilo mike 41756
+04583 foxtrot echo 5496
+inserted after 04583 hotel
+04584 delta hotel 51535 changed
+04585 india sierra 80671
+04586 mike juliet 9280 changed
+inserted after 04586 mike
+04587 foxtrot november 99493 changed
+04588 charlie romeo 5960 changed
+04589 oscar hotel 22193
+04590 bravo charlie 3507 changed
+04591 delta hotel 87350
+04592 delta foxtrot 42220 changed
+04593 juliet alpha 8052 changed
+04594 quebec mike 60801 changed
+04595 bravo romeo 70505
+04596 golf alpha 64011
+04597 alpha lima 26626
+04598 charlie oscar 1588 changed
+04599 delta alpha 7019 changed
+04600 oscar juliet 14367
+04601 delta oscar 56657
+04602 papa india 11385
+04603 papa kilo 75251 changed
+04604 delta lima 10363
+04605 hotel charlie 42875
+04607 india oscar 82657
+04608 november bravo 4785 changed
+04609 charlie india 37567 changed
+04610 delta quebec 41618
+04611 sierra november 58686 changed
+04612 quebec juliet 86978 changed
+04614 foxtrot hotel 74389 changed
+04615 papa echo 63505
+04616 foxtrot papa 37040
+04617 alpha bravo 40778 changed
+04618 charlie quebec 94802
+04619 mike lima 28107 changed
+04620 charlie papa 73103
+04621 tango golf 93059
+04622 foxtrot bravo 54808
+04623 india tango 49845
+04624 sierra hotel 83586
+04625 lima papa 69528
+04626 foxtrot juliet 30394
+04627 golf romeo 45743 changed
+04628 kilo hotel 81491 changed
+04629 romeo papa 38720
+04630 delta hotel 14728
+04631 charlie hotel 35845 changed
+04632 kilo hotel 86824
+04633 november delta 23094
+inserted after 04634 alpha
+04635 romeo delta 62611 changed
+04636 mike echo 63404
+04637 delta mike 17858 changed
+04638 sierra romeo 80262 changed
+04639 india quebec 28194
+04640 mike golf 77664 changed
+04641 kilo india 88472
+inserted after 04641 juliet
+04642 kilo november 51298
+04643 papa alpha 30248 changed
+04644 echo papa 91175 changed
+04645 romeo mike 52105 changed
+04646 bravo juliet 58672
+04647 tango bravo 43157 changed
+inserted after 04647 foxtrot
+04648 bravo alpha 6279 changed
+04649 delta tango 80052
+04650 bravo charlie 42821 changed
+04652 alpha mike 11829
+04653 kilo lima 72468
+04654 charlie bravo 67980
+04655 charlie hotel 158 changed
+inserted after 04655 romeo
+04656 golf foxtrot 70215
+04657 juliet mike 75099 changed
+04658 foxtrot lima 43450
+04659 november golf 72476
+04660 hotel alpha 4728
+04661 golf charlie 8042 changed
+04662 delta papa 88639 changed
+04663 bravo foxtrot 37105
+04664 november lima 41551 changed
+04665 echo echo 9413 changed
+04666 delta mike 85888
+04667 november golf 98389 changed
+04668 india charlie 10030
+04669 papa mike 8274 changed
+04670 november alpha 1932
+04671 romeo tango 19902
+04673 golf tango 40919
+04674 quebec golf 41532 changed
+04675 alpha juliet 35920
+04676 oscar golf 13065
+04677 hotel echo 29534 changed
+04678 mike juliet 56299
+04679 charlie hotel 53258
+04680 romeo india 63353
+04681 juliet romeo 66400
+04682 hotel mike 2256
+04683 papa mike 48855
+04684 tango hotel 60436 changed
+04685 hotel sierra 3262
+04686 foxtrot foxtrot 41028 changed
+04687 lima papa 73813
+04688 quebec india 99630 changed
+04689 echo charlie 12502
+04691 papa sierra 32763
+04692 charlie echo 52847
+04693 hotel hotel 6072 changed
+04694 quebec alpha 42005 changed
+04695 papa india 53983
+04696 lima tango 88449 changed
+04697 bravo kilo 90308
+04698 sierra tango 53285
+04699 papa quebec 62771 changed
+04700 lima sierra 12840 changed
+04701 india mike 30851 changed
+04702 foxtrot mike 51808 changed
+04703 golf kilo 66678 changed
+04704 charlie delta 55797
+inserted after 04704 tango
+04705 tango sierra 74419 changed
+04706 alpha foxtrot 68149
+04707 delta foxtrot 25869
+04708 oscar delta 5119
+04709 papa sierra 41398 changed
+04710 echo india 94347 changed
+04711 romeo november 52350
+04712 alpha juliet 15411
+04713 oscar alpha 28628 changed
+04715 oscar november 13641 changed
+04716 romeo juliet 95719 changed
+04717 alpha alpha 71177 changed
+inserted after 04717 mike
+04718 lima quebec 79235
+inserted after 04718 quebec
+04719 india papa 60670
+04720 india romeo 18260 changed
+04721 foxtrot delta 5153 changed
+04722 papa alpha 41640
+04723 foxtrot oscar 30084 changed
+04724 papa charlie 734
+04725 lima echo 24103 changed
+inserted after 04725 echo
+04726 tango oscar 2949 changed
+04727 papa india 88266 changed
+04728 tango oscar 77916
+04729 foxtrot charlie 45934
+04730 romeo hotel 45214
+04731 foxtrot tango 95861 changed
+04732 charlie alpha 2401 changed
+04733 juliet lima 81854
+inserted after 04733 delta
+04734 mike india 73546
+04735 romeo golf 10154
+04736 foxtrot golf 90450 changed
+inserted after 04736 golf
+04738 hotel kilo 5018 changed
+04739 echo quebec 76980
+04740 mike kilo 75452
+04741 echo india 25885 changed
+04742 golf sierra 15037 changed
+04743 foxtrot alpha 30386
+04744 golf charlie 80599
+inserted after 04744 tango
+04745 november mike 28981 changed
+04746 papa alpha 42380
+04747 charlie bravo 17953
+04748 quebec oscar 55758
+04749 golf alpha 33323 changed
+04750 quebec delta 31558
+04751 delta november 51244 changed
+04752 mike papa 46529
+inserted after 04752 romeo
+04753 kilo romeo 3600 changed
+04754 quebec charlie 79348
+04756 india echo 57310
+04757 alpha sierra 16986 changed
+04758 alpha kilo 2380 changed
+04759 november lima 23332
+04760 alpha lima 61089
+04761 golf delta 43240 changed
+04762 tango romeo 25032
+04763 mike lima 23462
+04764 romeo bravo 42516 changed
+04765 lima quebec 25544
+04766 alpha sierra 40683
+04767 india bravo 91676 changed
+04768 mike foxtrot 44546 changed
+04769 tango india 4394
+04770 delta charlie 15179 changed
+04771 bravo india 35936
+04772 november foxtrot 60687 changed
+04773 papa tango 82868
+04775 papa romeo 13616
+04776 bravo lima 3779
+04777 lima romeo 66518 changed
+inserted after 04777 sierra
+04778 foxtrot echo 10855
+04780 oscar bravo 41187
+04781 delta romeo 36369
+04782 golf tango 96659
+04783 alpha kilo 88079
+04784 kilo foxtrot 76919
+04785 lima quebec 1857
+04786 kilo lima 73863 changed
+04787 papa tango 79595 changed
+04788 golf oscar 77648 changed
+04789 juliet kilo 61307 changed
+04790 india kilo 89499 changed
+04791 tango golf 90271
+inserted after 04791 sierra
+04792 quebec november 22671
+04793 alpha juliet 35882
+04794 romeo lima 15429
+inserted after 04794 delta
+04795 kilo oscar 74471
+04796 charlie sierra 60687
+04797 charlie delta 11870
+04798 foxtrot charlie 24334
+04799 alpha quebec 25658 changed
+04801 quebec sierra 67661 changed
+04802 charlie hotel 40341
+inserted after 04802 papa
+04803 delta delta 98002 changed
+04804 bravo mike 92525
+04805 juliet foxtrot 36564
+04806 echo sierra 41358
+04807 november hotel 24673
+04808 india golf 23214
+04809 juliet india 91430
+04810 oscar india 12112
+04811 papa lima 75850
+04812 lima lima 84125
+04813 echo quebec 47906 changed
+04814 foxtrot bravo 76706
+04815 mike echo 70510
+04816 sierra golf 92037
+04817 november lima 84673
+04818 juliet golf 44850
+04819 quebec romeo 97403
+04820 india charlie 67275
+04821 golf india 28607
+04822 oscar india 4121
+04823 delta quebec 86288
+04824 foxtrot papa 18325
+04825 oscar sierra 42335
+04826 india juliet 36320 changed
+04827 sierra bravo 42253
+04828 delta lima 1035
+04829 foxtrot november 62324
+04830 kilo kilo 84919
+04831 hotel juliet 59234 changed
+04832 juliet foxtrot 61189
+04833 india hotel 44680 changed
+04834 alpha oscar 80820
+04835 oscar sierra 75492
+04836 november mike 62072
+04837 hotel india 94813
+04838 lima tango 44286
+04839 papa mike 39344
+04840 bravo hotel 66448
+04841 delta november 55822
+04842 india sierra 52527
+04843 sierra alpha 21499
+04844 papa quebec 40557 changed
+04845 juliet bravo 64068 changed
+04846 sierra echo 17025
+04848 juliet echo 45364
+04849 oscar mike 21671
+04850 oscar alpha 86325
+04851 echo golf 22553
+04852 alpha papa 66566 changed
+04853 foxtrot echo 25001 changed
+04854 november charlie 94913
+04855 golf november 76237 changed
+04856 romeo kilo 89406 changed
+04857 papa foxtrot 45182
+04858 delta papa 72067
+04859 mike golf 61906
+04860 golf foxtrot 60109 changed
+04861 hotel delta 50800
+04862 echo kilo 17501
+04863 mike kilo 37118
+04864 november tango 51622
+04865 romeo charlie 45464
+04866 papa sierra 3525
+04868 hotel lima 47484
+04869 kilo quebec 208
+04870 oscar bravo 19503 changed
+inserted after 04870 november
+04871 india charlie 25501 changed
+04872 lima sierra 35926 changed
+04873 golf bravo 27686
+04874 romeo sierra 32673 changed
+04875 kilo mike 85726
+04876 alpha november 42588 changed
+inserted after 04876 mike
+04877 echo foxtrot 19585 changed
+04878 papa bravo 34212
+04879 november foxtrot 21435
+inserted after 04879 mike
+04880 november romeo 91091 changed
+04881 oscar charlie 45388
+04882 kilo kilo 76104 changed
+04883 november golf 92496 changed
+04884 papa papa 70639 changed
+04885 oscar alpha 63719
+04886 echo papa 53731 changed
+04887 tango bravo 34452 changed
+inserted after 04888 foxtrot
+04889 quebec lima 62068
+04891 delta foxtrot 55583
+04892 november sierra 2276 changed
+04893 charlie echo 911
+04894 kilo sierra 33795
+04895 alpha mike 13655 changed
+04896 oscar november 6362
+04897 oscar juliet 5222
+04898 delta papa 60325
+04899 delta foxtrot 5068 changed
+04900 lima india 55797
+04901 bravo oscar 57202 changed
+04902 romeo india 23426
+04903 charlie romeo 85072 changed
+04904 hotel sierra 96297 changed
+04905 juliet bravo 78089
+04906 mike tango 19229 changed
+04907 bravo romeo 96820
+04908 mike hotel 22968
+04909 charlie romeo 12395
+inserted after 04909 bravo
+04910 echo echo 82958
+04911 hotel oscar 58257 changed
+04912 bravo kilo 37496 changed
+04913 romeo romeo 58314 changed
+04914 quebec sierra 60085
+04915 golf echo 20811 changed
+04916 lima bravo 19234
+04917 tango delta 50058
+04918 quebec charlie 44272
+04919 juliet november 52525
+04920 alpha foxtrot 97880
+04921 india charlie 56811
+04922 delta golf 74828
+04923 india juliet 80685
+04924 sierra november 90781 changed
+04925 bravo lima 75148
+04926 papa golf 99708
+04927 november india 97893
+04928 foxtrot india 65740
+04929 golf oscar 72104 changed
+04930 papa romeo 70299 changed
+04932 alpha november 86142
+04933 oscar oscar 6928 changed
+04934 tango quebec 65552 changed
+04935 kilo delta 29009
+04936 mike quebec 8034 changed
+04937 echo mike 90048 changed
+04938 tango juliet 95441
+04939 oscar alpha 171 changed
+04940 november tango 43090
+04941 romeo mike 62338
+04942 mike romeo 67542 changed
+inserted after 04942 golf
+04943 mike mike 40057 changed
+04944 oscar echo 60548
+04945 charlie echo 61107 changed
+04946 delta foxtrot 99741 changed
+04947 romeo lima 31224 changed
+04948 sierra charlie 82756
+04949 papa romeo 45259
+04950 tango charlie 80845 changed
+04951 alpha quebec 57670 changed
+inserted after 04951 delta
+04952 juliet kilo 59178
+04953 oscar alpha 20434
+04954 tango sierra 21854
+04955 bravo papa 61255 changed
+04956 november november 3068
+04957 juliet romeo 97524
+04958 november romeo 75888 changed
+04960 tango delta 12711
+04961 charlie bravo 42929 changed
+04962 sierra alpha 6716 changed
+04963 delta papa 72780 changed
+04964 foxtrot alpha 48788 changed
+inserted after 04964 lima
+04965 lima golf 54811
+04966 hotel tango 23019 changed
+inserted after 04966 alpha
+04967 lima delta 87062
+04968 kilo quebec 70205
+04969 romeo mike 29504
+04970 mike papa 99198
+04971 oscar juliet 58911
+04972 foxtrot foxtrot 52435
+04973 tango november 42112 changed
+04974 kilo oscar 86008
+04975 foxtrot lima 19837 changed
+04976 sierra november 54823
+04977 november golf 83416
+04978 juliet charlie 53013 changed
+04979 golf oscar 38236 changed
+inserted after 04979 lima
+04980 golf hotel 60107 changed
+04981 sierra november 2992
+04982 kilo tango 32760
+04983 foxtrot sierra 81984
+04984 papa charlie 48535
+04985 alpha tango 85736
+04986 mike alpha 69493 changed
+04987 golf foxtrot 60000
+04988 lima hotel 22965
+04989 papa golf 42300
+04990 echo juliet 8495
+04991 quebec charlie 36049 changed
+04992 oscar oscar 32118
+04993 kilo quebec 52529 changed
+04994 foxtrot oscar 65564
+04996 tango sierra 73117 changed
+04997 lima hotel 41594 changed
+04999 delta charlie 90632 changed
+05000 november india 93844
+05001 romeo delta 93820
+05002 tango romeo 93685
+05003 alpha oscar 63020
+05004 bravo juliet 52218
+05005 bravo lima 52354
+05006 quebec oscar 56175
+05007 sierra november 15438 changed
+05008 oscar golf 85306 changed
+05009 delta foxtrot 48033
+05010 november kilo 18605
+inserted after 05010 echo
+05011 november india 20298 changed
+05012 india delta 43257
+05013 charlie oscar 92940
+inserted after 05013 kilo
+05014 foxtrot sierra 67769 changed
+05015 india kilo 38704
+05016 oscar kilo 59031
+05017 india sierra 36083
+05018 tango bravo 99788
+05019 echo echo 68390
+05020 juliet alpha 28969
+05022 sierra hotel 59725 changed
+05023 foxtrot sierra 83085
+05024 papa foxtrot 10564 changed
+05025 foxtrot papa 44033 changed
+05026 echo echo 79619
+05027 foxtrot november 58459 changed
+05028 hotel alpha 27742
+05029 sierra juliet 19446
+05030 sierra alpha 34002
+05031 lima quebec 97708
+05032 india kilo 67203 changed
+05033 tango foxtrot 45116
+05034 india alpha 15144 changed
+05035 kilo quebec 49068
+05036 mike papa 84984
+05037 foxtrot quebec 63183
+05038 foxtrot papa 49790
+inserted after 05038 kilo
+05039 alpha charlie 44874
+05040 hotel juliet 27057
+05041 hotel echo 36479
+05042 tango delta 85196
+05043 golf lima 65377
+05044 echo india 69204 changed
+05045 tango hotel 55303 changed
+05046 golf lima 87063
+05047 bravo mike 82103
+05048 romeo mike 17839 changed
+05049 charlie india 72520
+05050 romeo romeo 10413
+05051 bravo oscar 74278
+inserted after 05051 november
+05052 india quebec 3965 changed
+05053 india foxtrot 90400
+05054 echo oscar 83317 changed
+05055 bravo golf 57670 changed
+05056 papa charlie 70371 changed
+05057 india charlie 97400
+05058 golf charlie 17373
+05060 golf hotel 31973
+05061 sierra sierra 62558
+05062 oscar delta 70376
+05063 bravo kilo 83087
+05064 charlie golf 62691
+05065 mike november 10167 changed
+05066 papa golf 13090
+05067 romeo sierra 28179
+05070 quebec alpha 21659 changed
+05071 oscar golf 77193
+05072 charlie foxtrot 86870 changed
+05073 india november 78820
+05074 kilo tango 35718 changed
+05075 foxtrot kilo 66491
+05076 papa quebec 37192
+05077 juliet india 69755
+05078 hotel kilo 36082
+05079 bravo kilo 20200 changed
+inserted after 05079 charlie
+05080 oscar delta 99170
+05081 tango romeo 72808 changed
+05082 kilo quebec 61670
+05083 papa foxtrot 23435
+05084 charlie november 88208
+05085 november mike 68544 changed
+05086 oscar papa 71452 changed
+05088 hotel golf 40265
+05089 quebec juliet 41945
+05090 quebec papa 13489
+05091 juliet tango 27563
+05092 sierra echo 42436
+05094 charlie alpha 53306 changed
+05095 foxtrot kilo 67694
+05096 lima lima 62958 changed
+05097 india hotel 34452
+05098 papa juliet 48600
+05099 echo juliet 43741
+05100 lima kilo 58944
+05101 india kilo 27913 changed
+05102 sierra papa 28616 changed
+05103 oscar hotel 97709 changed
+05104 lima echo 59885
+05105 oscar alpha 40917 changed
+05106 golf golf 86776
+inserted after 05106 echo
+05107 kilo juliet 53810 changed
+05108 alpha kilo 56033
+05109 sierra oscar 60051 changed
+05110 delta november 62478 changed
+05111 tango quebec 57685
+05112 sierra november 83575 changed
+05113 oscar hotel 69159 changed
+05114 papa sierra 61587
+05115 alpha juliet 36508 changed
+05116 papa hotel 36718
+05117 tango sierra 49154
+05118 foxtrot foxtrot 81736 changed
+05119 kilo india 70503
+05120 lima oscar 37255
+05121 delta papa 17600
+inserted after 05122 november
+05123 november echo 19715
+05124 sierra juliet 75246
+05125 golf romeo 11535
+05126 oscar hotel 42970
+inserted after 05127 november
+05128 romeo tango 42340 changed
+05129 bravo hotel 32104 changed
+05130 delta hotel 94547 changed
+05131 oscar golf 24135
+05132 romeo hotel 32473 changed
+05133 oscar lima 43648
+05134 golf india 33470
+05135 tango alpha 18385
+inserted after 05135 alpha
+05136 delta november 56011
+05137 oscar india 25916 changed
+05138 quebec bravo 67143
+05139 lima alpha 74149
+05140 november bravo 66088
+05141 kilo romeo 64488
+05142 november tango 48246 changed
+05143 charlie charlie 74095
+05144 papa kilo 74494 changed
+05145 romeo foxtrot 67305
+05146 kilo kilo 85005 changed
+05147 tango golf 98554
+05148 charlie november 36289
+05149 quebec lima 37516 changed
+05150 echo kilo 9571
+05151 foxtrot sierra 44539
+05152 lima echo 8087 changed
+05153 november alpha 52620
+05154 sierra juliet 832
+05155 tango mike 2473
+05156 alpha hotel 42255
+05157 foxtrot charlie 39238 changed
+05158 juliet juliet 41899 changed
+05159 kilo romeo 59998
+inserted after 05159 echo
+05160 golf sierra 46484
+05161 sierra echo 24752
+05162 quebec romeo 18546 changed
+05163 lima hotel 22584 changed
+05164 foxtrot juliet 37451 changed
+inserted after 05164 foxtrot
+05165 echo romeo 45681
+05167 hotel golf 26437
+05168 juliet foxtrot 55611
+05169 india hotel 28473
+05170 lima alpha 17997
+inserted after 05170 foxtrot
+05171 sierra kilo 76414 changed
+05172 alpha oscar 97510
+05173 golf mike 6450
+05174 echo hotel 20167 changed
+05176 sierra delta 12170
+05177 foxtrot quebec 75799
+05178 quebec delta 21349
+05179 golf delta 64108
+05180 tango lima 98262
+05181 kilo november 25032
+05182 golf charlie 66441
+05184 quebec delta 59893
+05185 papa hotel 38057 changed
+05186 delta echo 3397 changed
+05187 lima lima 40629
+05188 charlie november 85459
+05189 juliet hotel 91909
+inserted after 05189 juliet
+05190 charlie mike 61782
+05191 tango quebec 78950 changed
+05192 kilo bravo 18446
+05193 mike november 39586 changed
+05194 delta sierra 14115 changed
+05195 echo echo 91104
+inserted after 05195 echo
+05196 golf golf 42065 changed
+05197 tango golf 96973
+05198 oscar echo 30605 changed
+05199 november foxtrot 54950
+05200 foxtrot foxtrot 67973
+05201 echo foxtrot 47850
+05202 delta foxtrot 3929
+05203 papa golf 40116
+inserted after 05203 golf
+05204 mike lima 34757
+05205 delta quebec 99972 changed
+05206 alpha delta 31349 changed
+05207 papa bravo 96331
+inserted after 05207 hotel
+05208 india sierra 48218 changed
+05209 romeo mike 99942
+05210 tango quebec 22248
+05211 bravo papa 59478 changed
+05212 lima hotel 12074
+05213 november charlie 14733
+05214 mike golf 15423 changed
+05215 romeo oscar 17616
+05216 tango alpha 40819
+05217 bravo kilo 90443 changed
+05218 echo kilo 86032
+05219 romeo lima 80427
+05220 delta papa 64592
+05221 sierra golf 16493
+05222 oscar alpha 1791 changed
+05223 echo hotel 86403
+05224 charlie delta 94013
+05225 tango hotel 93809 changed
+05226 delta hotel 29651
+05227 india foxtrot 95686
+inserted after 05227 delta
+05228 juliet kilo 93121
+05229 oscar sierra 68146
+05230 quebec sierra 34960
+05231 bravo romeo 55162 changed
+05232 juliet golf 4013 changed
+05234 bravo golf 23877
+05235 alpha echo 83182
+05236 bravo hotel 21218
+05237 mike kilo 1535
+05238 sierra papa 63418
+05239 sierra papa 24445 changed
+05240 sierra mike 59258
+05241 golf oscar 81436
+05242 india romeo 57653
+05243 india lima 41466 changed
+05244 tango delta 75511 changed
+05245 foxtrot india 44693
+05246 papa romeo 59810
+05247 hotel november 64960 changed
+05248 india charlie 47896
+05249 november alpha 71213
+05250 echo delta 29769
+05251 hotel romeo 2227 changed
+inserted after 05251 hotel
+05253 lima juliet 59318
+05254 november romeo 10874
+05256 quebec golf 18574
+05257 charlie echo 5058 changed
+05258 kilo lima 22106 changed
+05259 echo sierra 69541
+inserted after 05259 india
+05260 juliet alpha 67223 changed
+05261 lima romeo 30202
+05262 quebec foxtrot 49082
+05263 delta juliet 93236 changed
+05264 charlie charlie 54273 changed
+05265 juliet mike 4069 changed
+05266 november golf 36493
+05267 bravo mike 38862
+05268 mike quebec 55215
+inserted after 05268 kilo
+05269 india mike 45958 changed
+05270 mike quebec 32348 changed
+05271 charlie india 92843
+05272 romeo juliet 27361
+05273 tango tango 8757
+05274 india alpha 26005 changed
+05275 echo papa 21004
+05276 hotel mike 20898
+05277 sierra lima 88416 changed
+inserted after 05278 alpha
+05279 charlie hotel 36204
+05280 echo mike 16183
+05281 papa echo 28907 changed
+05282 sierra papa 35003 changed
+05283 india kilo 1411
+05284 delta quebec 40784
+05285 quebec delta 82384
+05286 quebec hotel 70133 changed
+05287 oscar juliet 16366
+05288 romeo tango 59554
+05289 echo charlie 98861
+inserted after 05289 sierra
+05290 alpha tango 75181 changed
+05291 mike india 14789
+05292 delta charlie 24769 changed
+05293 foxtrot papa 99412
+05294 juliet hotel 68529
+05295 india quebec 82361 changed
+05296 papa oscar 4446 changed
+inserted after 05296 november
+05297 papa sierra 43348 changed
+05298 november november 7425
+05299 foxtrot tango 46582 changed
+05300 india india 83920
+05301 quebec kilo 55003
+05302 india lima 10891
+05303 alpha delta 93466
+05304 papa hotel 76779
+05305 papa hotel 77474
+05306 quebec alpha 1570 changed
+05307 papa romeo 79513
+05308 sierra mike 79511
+05309 quebec mike 5518
+05311 delta sierra 12440
+05312 kilo sierra 24133 changed
+05313 sierra tango 55290
+05314 mike bravo 45521
+05315 oscar oscar 75149
+05316 quebec bravo 52257
+05317 november alpha 28316
+05318 sierra foxtrot 3164
+05319 oscar alpha 60964 changed
+05320 november alpha 95559
+05321 oscar india 47000
+05322 lima lima 32597
+05323 india oscar 6265
+05324 india sierra 39549 changed
+05325 juliet foxtrot 81987 changed
+05326 romeo romeo 84972
+05327 lima echo 71017 changed
+05328 foxtrot romeo 61849 changed
+05329 charlie kilo 46111
+05330 tango romeo 96974
+05331 hotel kilo 40086
+inserted after 05331 echo
+05333 oscar papa 12564 changed
+05334 romeo echo 95520 changed
+05335 quebec oscar 4917 changed
+05336 papa lima 44171
+05337 alpha papa 95383 changed
+05338 november delta 9970 changed
+05340 sierra juliet 66338
+05341 sierra quebec 31603 changed
+05342 romeo romeo 23318
+05343 juliet papa 27903 changed
+05344 charlie golf 12237
+05345 charlie tango 86925
+05346 mike india 19105
+05347 papa papa 38324 changed
+05348 mike echo 50494
+05349 delta juliet 80402
+05350 sierra charlie 42445
+05351 hotel oscar 5344
+05352 delta foxtrot 11343 changed
+05353 india alpha 64814
+05354 foxtrot foxtrot 53238 changed
+05355 hotel oscar 84920
+05357 juliet hotel 2722
+05359 november romeo 72250
+05360 sierra lima 60211 changed
+05361 quebec echo 14210 changed
+05362 alpha golf 89504 changed
+05363 india lima 34544
+05364 november lima 47777
+05365 bravo hotel 63886 changed
+05366 quebec november 93532 changed
+05368 hotel romeo 75885
+05369 echo delta 66512
+05370 papa romeo 41089
+inserted after 05370 quebec
+05371 quebec india 77839 changed
+05372 lima romeo 29355
+05373 oscar india 75269
+05374 bravo oscar 81108
+05375 november lima 7768 changed
+05376 november charlie 22458
+05377 kilo mike 41505 changed
+05379 papa echo 8359
+05380 lima charlie 94223
+05381 sierra india 65327 changed
+05382 bravo golf 40282 changed
+05383 echo bravo 24366 changed
+05384 tango hotel 7647 changed
+05385 romeo juliet 43323
+05386 hotel sierra 66578
+05387 lima oscar 29187 changed
+05388 sierra kilo 888
+05389 oscar india 99693 changed
+inserted after 05389 mike
+05390 charlie november 67494 changed
+05391 charlie tango 8339
+05392 papa lima 16013 changed
+05393 foxtrot golf 32610
+05394 tango foxtrot 23755
+05395 alpha papa 95507
+05396 delta kilo 11679
+05397 delta mike 75235
+05398 mike november 49976
+05399 papa echo 44996
+05400 foxtrot delta 40789
+05401 lima foxtrot 92702
+05402 november india 65494
+05404 mike golf 29706
+05405 hotel papa 88364 changed
+05406 sierra golf 13370 changed
+inserted after 05406 hotel
+05407 india alpha 79450
+05408 bravo romeo 7752
+05409 romeo sierra 40919 changed
+05410 bravo golf 97394 changed
+05411 golf hotel 99832 changed
+05412 romeo quebec 27596 changed
+05413 charlie echo 47192 changed
+05414 foxtrot golf 83424
+05415 oscar hotel 57657 changed
+05416 romeo golf 45252
+05417 delta echo 78606
+05418 lima sierra 23190
+05419 oscar foxtrot 66496
+05420 alpha mike 38770 changed
+05421 tango bravo 70462
+05422 delta juliet 38198
+05423 papa romeo 29157 changed
+05424 foxtrot sierra 67959
+05425 golf echo 82475 changed
+05426 tango november 68471 changed
+05427 tango kilo 59594
+05428 romeo mike 58711
+05429 delta romeo 8580
+05430 kilo hotel 47932
+05431 echo hotel 64325
+05432 golf mike 5451
+05433 lima bravo 62970
+05434 sierra delta 68136
+05435 hotel foxtrot 12399 changed
+05436 sierra november 45278 changed
+05437 romeo quebec 51666
+05438 romeo golf 37035
+05439 november november 96526 changed
+05441 oscar hotel 39015 changed
+05442 mike charlie 64286
+05443 alpha papa 13673
+05444 kilo romeo 63452
+05445 tango mike 40094
+05446 papa juliet 89660
+05447 quebec kilo 24274 changed
+05448 golf charlie 40254
+05449 kilo lima 74184 changed
+05450 oscar juliet 26987 changed
+05451 bravo romeo 3665
+05452 bravo juliet 50449
+05453 golf lima 70485
+05454 sierra lima 41993 changed
+05455 lima november 86838 changed
+05456 papa bravo 67311 changed
+05457 echo charlie 2057 changed
+05458 oscar foxtrot 29041
+05459 kilo charlie 93589
+05460 foxtrot lima 96446 changed
+05461 sierra tango 2043
+05462 bravo mike 27004
+05463 delta juliet 621
+05464 hotel kilo 23207
+05465 mike hotel 48730
+05466 mike alpha 12587 changed
+05467 alpha juliet 71921 changed
+05468 alpha oscar 27246 changed
+05469 sierra juliet 26853
+05470 oscar romeo 74844 changed
+05471 papa quebec 46845 changed
+05472 mike india 24837
+05473 papa india 78660
+05474 tango alpha 78573 changed
+05475 november juliet 92701 changed
+05476 romeo delta 1897 changed
+05477 delta delta 20830
+05478 papa charlie 24033
+05479 romeo kilo 21937
+05480 papa golf 90264 changed
+05481 oscar romeo 7465 changed
+05482 sierra india 14220
+05483 quebec sierra 3931 changed
+05484 lima charlie 72499 changed
+05485 golf echo 67924
+05486 bravo papa 62759
+05487 delta delta 29968
+05488 bravo mike 24179
+05490 bravo tango 52858 changed
+05491 oscar echo 57936
+05492 kilo bravo 19634 changed
+05493 quebec golf 27581
+05494 kilo bravo 74553
+05495 tango foxtrot 34762 changed
+05496 hotel lima 32916 changed
+05497 oscar golf 84428
+05498 delta lima 50970 changed
+inserted after 05498 hotel
+05499 echo juliet 66269
+05500 charlie hotel 24112
+inserted after 05500 kilo
+05501 golf kilo 86246
+05502 november alpha 39276 changed
+05503 papa mike 34020 changed
+05504 quebec juliet 72987
+05505 foxtrot echo 71712
+05506 kilo bravo 14596
+05507 delta kilo 5803 changed
+05508 sierra mike 91586 changed
+05509 november quebec 93186 changed
+05510 sierra bravo 5558 changed
+05511 kilo quebec 78928 changed
+05512 echo romeo 54523 changed
+05513 mike sierra 15681
+inserted after 05513 hotel
+05514 hotel bravo 73877
+05515 alpha foxtrot 76824 changed
+05516 papa sierra 84513
+05517 mike juliet 89864
+05518 tango mike 58939
+inserted after 05518 foxtrot
+05519 hotel papa 80295
+05520 india lima 83453
+05521 oscar papa 20072
+05522 oscar romeo 47203
+05523 hotel echo 37599
+05524 foxtrot mike 33713
+05525 foxtrot lima 96994
+05526 alpha november 39302
+05527 echo bravo 60284
+inserted after 05527 lima
+05528 sierra delta 88059 changed
+05529 mike echo 82116
+05530 lima golf 53188
+05532 oscar oscar 50913
+05533 oscar lima 44276
+05534 kilo mike 17447
+05535 golf foxtrot 98463 changed
+05536 golf golf 74499
+05537 golf tango 47633
+05538 oscar romeo 53504
+05539 lima juliet 27985
+05540 november charlie 20145 changed
+05541 echo charlie 99930 changed
+05542 oscar juliet 81735
+05543 sierra india 5419 changed
+05544 golf kilo 72311
+05545 foxtrot mike 67829
+05546 november foxtrot 58062
+05547 romeo lima 50509 changed
+05549 delta charlie 90505 changed
+05550 mike sierra 25927
+05552 bravo hotel 7804 changed
+05553 echo papa 41446
+05554 tango tango 69545
+05555 bravo delta 8566
+05556 romeo november 6300 changed
+05557 charlie delta 87454 changed
+05558 kilo lima 26608
+05559 echo golf 40312
+05560 charlie lima 81688
+05561 bravo foxtrot 42538 changed
+05562 papa kilo 92222
+05563 foxtrot juliet 39746
+05564 november echo 28988 changed
+05565 kilo tango 56423 changed
+05566 delta romeo 81040
+05567 november foxtrot 73618
+05568 romeo papa 91732
+05569 india hotel 14858
+05570 echo oscar 12723
+05571 bravo echo 49931
+05572 lima foxtrot 11672 changed
+05573 foxtrot alpha 76831
+05574 lima oscar 76662
+inserted after 05574 delta
+05576 romeo alpha 33183 changed
+05577 sierra lima 44535
+05578 romeo charlie 90674 changed
+05579 foxtrot echo 81793
+05580 juliet mike 19593
+05581 november sierra 42687 changed
+05582 kilo juliet 93245
+05583 charlie lima 79011
+inserted after 05583 kilo
+05584 papa alpha 81508
+05585 echo oscar 34377 changed
+05587 quebec india 68214
+05588 alpha papa 41755
+05589 foxtrot bravo 85118
+05590 india charlie 39983 changed
+05591 oscar november 44239
+inserted after 05591 tango
+05592 oscar november 23480 changed
+05593 romeo juliet 59524 changed
+05594 charlie tango 45271 changed
+05595 juliet papa 18216 changed
+05596 sierra alpha 39676
+05597 mike golf 61619
+05598 quebec kilo 76342 changed
+05599 mike echo 79790 changed
+05600 lima quebec 55641
+05601 november kilo 17346
+05602 lima india 72401
+05604 quebec echo 35398 changed
+05606 delta alpha 16846
+05607 delta hotel 9753
+05608 mike lima 49607 changed
+05609 echo sierra 31056
+05610 charlie charlie 1264
+inserted after 05610 charlie
+05611 alpha kilo 80931
+05612 charlie echo 76382
+05613 echo kilo 19393 changed
+05614 delta tango 15987
+05615 mike bravo 90 changed
+05616 charlie foxtrot 12019
+05617 charlie alpha 56750
+05618 hotel golf 6553
+05619 bravo kilo 19686 changed
+inserted after 05619 lima
+05620 quebec golf 62396
+05621 charlie golf 94239 changed
+05622 november alpha 43173 changed
+05623 sierra bravo 58001
+05624 foxtrot quebec 827
+05625 delta alpha 79237 changed
+05626 sierra india 33835 changed
+05627 delta india 91534 changed
+05628 alpha romeo 63632 changed
+05629 golf oscar 63139 changed
+05630 hotel foxtrot 51729
+05631 echo delta 15041 changed
+05632 november quebec 83964
+05633 tango sierra 89319 changed
+05634 india lima 96396
+05635 hotel quebec 915
+05636 india juliet 98867
+05637 juliet foxtrot 53529 changed
+05638 charlie papa 45118
+05639 bravo tango 99044
+05640 kilo lima 66051 changed
+05641 oscar alpha 97552
+05642 charlie kilo 77088
+05644 quebec romeo 18835 changed
+05645 kilo oscar 46938
+05646 papa lima 65496
+05647 foxtrot echo 83806 changed
+05648 charlie oscar 68994 changed
+05649 sierra foxtrot 5596
+05650 hotel india 44093 changed
+05651 oscar kilo 52853
+05652 oscar oscar 59267
+05653 india oscar 51997 changed
+05654 mike bravo 69766 changed
+05655 echo kilo 49998
+05656 quebec oscar 10358 changed
+05657 papa kilo 27211 changed
+05658 foxtrot echo 77717
+05659 foxtrot golf 12431
+05660 alpha mike 61903
+05661 echo india 44212
+05662 delta bravo 63014 changed
+05663 mike foxtrot 39783
+05664 india hotel 497 changed
+05665 mike charlie 36354 changed
+05666 sierra tango 50063 changed
+05667 oscar juliet 35549 changed
+05668 tango tango 62760 changed
+05669 lima hotel 29764 changed
+05670 papa tango 37921
+05671 echo hotel 67995
+05673 alpha bravo 97820 changed
+05674 foxtrot kilo 82635
+05675 tango papa 47749 changed
+05676 tango delta 78527
+05677 echo quebec 36948
+05678 quebec quebec 66399 changed
+05679 echo lima 74098
+05680 echo delta 48019 changed
+05681 tango india 28488 changed
+05682 hotel golf 42755
+05683 juliet sierra 5902 changed
+05684 delta foxtrot 21938 changed
+05685 kilo sierra 43392
+05686 golf echo 42183
+05688 delta juliet 95923 changed
+05689 hotel papa 73832
+05690 mike romeo 60728 changed
+05691 quebec delta 50350
+05692 oscar alpha 28990 changed
+05694 oscar tango 95397
+05695 oscar mike 93984 changed
+05696 mike golf 36203
+05697 foxtrot romeo 16653 changed
+05698 papa hotel 29272
+05699 alpha kilo 46683
+05700 tango papa 73646
+05701 echo india 41947
+05703 romeo golf 84651
+05704 alpha juliet 94623 changed
+05705 delta juliet 96130
+05707 quebec juliet 32535
+05709 india romeo 46178 changed
+05710 golf india 85646 changed
+05711 kilo quebec 95289 changed
+05712 november charlie 48317
+05713 quebec juliet 56753 changed
+05714 india foxtrot 15512 changed
+inserted after 05714 mike
+05715 tango oscar 99413
+05716 kilo delta 35855
+05717 oscar india 25923
+05718 tango oscar 37324
+05719 foxtrot sierra 16847
+05720 kilo alpha 16241
+05721 bravo kilo 72427
+05722 papa lima 18579
+05723 kilo mike 72106
+05724 alpha november 84715
+05725 kilo mike 23330
+05726 hotel papa 75210 changed
+05727 bravo juliet 42469
+05728 sierra sierra 5161
+05729 quebec bravo 94735
+05730 echo papa 8372
+05731 charlie echo 19866
+05732 delta quebec 21414
+05733 romeo november 9424 changed
+05734 lima lima 44323
+05735 tango charlie 76654 changed
+05736 charlie papa 52502
+05737 romeo romeo 39030 changed
+05738 november mike 91040
+05739 tango tango 1702 changed
+05740 golf oscar 20848
+05741 alpha bravo 12317 changed
+05742 delta kilo 40363 changed
+05743 juliet foxtrot 98223 changed
+05744 hotel papa 5556
+05745 charlie india 76680 changed
+05746 quebec mike 12746 changed
+05747 india oscar 92279 changed
+05748 tango sierra 11739 changed
+05749 quebec juliet 64517
+05750 alpha november 72093
+inserted after 05750 oscar
+05751 charlie bravo 26230
+05752 sierra bravo 27372
+05753 hotel sierra 64417
+05754 alpha lima 91989
+05755 foxtrot golf 60040 changed
+05756 foxtrot bravo 47688 changed
+05757 sierra oscar 20739 changed
+05758 alpha tango 36885
+05759 india romeo 49060
+05760 quebec mike 20953
+05761 golf tango 33590
+05762 papa oscar 932 changed
+05763 india mike 15619
+05764 juliet oscar 3777
+05765 oscar tango 85381
+05766 quebec mike 26816
+05767 foxtrot delta 5460
+05768 mike delta 97362
+05769 golf golf 99583
+05770 sierra juliet 90406
+05771 golf sierra 39763
+05772 lima oscar 7126
+inserted after 05772 quebec
+05773 tango papa 26275 changed
+05774 golf quebec 3121
+05775 juliet alpha 28367
+05776 foxtrot kilo 27047
+05777 papa mike 94367
+05778 kilo oscar 51216
+05780 papa romeo 78215
+05781 papa mike 64591 changed
+05782 tango delta 35
+05783 mike india 96384 changed
+05785 india sierra 82970 changed
+05787 hotel india 58111 changed
+05788 golf november 97235
+05789 lima charlie 36697
+05790 lima hotel 58023 changed
+05791 bravo delta 39590
+inserted after 05791 india
+05792 echo india 59890
+05793 golf delta 83454
+05794 tango india 43616 changed
+05795 lima india 72609 changed
+05796 papa quebec 955 changed
+05797 romeo india 35398
+05798 alpha sierra 62878
+05799 charlie echo 28242
+05800 charlie mike 88869
+05801 mike alpha 4870
+05802 papa november 61040
+inserted after 05802 india
+05803 november foxtrot 1739
+inserted after 05803 hotel
+05804 sierra bravo 86063
+05805 charlie india 93048
+05806 mike golf 23157 changed
+05807 india alpha 87981
+05808 bravo echo 53426 changed
+05809 romeo oscar 82790 changed
+05810 juliet mike 61247 changed
+05812 bravo juliet 47714
+05813 november bravo 32458 changed
+05814 oscar papa 71380
+05815 foxtrot lima 86324
+05816 lima romeo 70879
+05817 tango echo 7036 changed
+05818 lima november 22801
+05819 sierra mike 48773
+05820 foxtrot papa 57175 changed
+inserted after 05820 romeo
+05821 tango kilo 15071 changed
+05822 romeo november 47229
+05823 november charlie 78925
+05824 india echo 43621
+05825 hotel alpha 55982 changed
+05826 kilo oscar 85891 changed
+05827 kilo quebec 81928
+05828 echo tango 44780
+05829 lima foxtrot 53725 changed
+inserted after 05829 oscar
+05830 mike quebec 61652 changed
+05831 mike charlie 54916
+05832 romeo delta 20961 changed
+05833 mike delta 28628 changed
+05834 papa oscar 33233 changed
+05835 romeo foxtrot 96955
+05836 delta golf 32566 changed
+05837 delta kilo 95925
+05838 quebec alpha 64130 changed
+05839 quebec mike 28714
+05840 sierra lima 98281
+05841 alpha november 35039 changed
+inserted after 05841 bravo
+05842 oscar echo 90956
+05843 golf alpha 66127
+05844 quebec india 67146 changed
+05845 charlie juliet 31697
+05846 mike juliet 27426
+05847 romeo delta 25035
+05848 alpha alpha 4076
+05849 juliet delta 27143
+inserted after 05849 juliet
+05850 foxtrot charlie 8784
+05851 india oscar 15591
+05852 november lima 86715
+05853 mike alpha 91464
+05854 tango juliet 44979
+05855 mike lima 27321
+05856 juliet november 81167
+05857 sierra papa 83259
+05858 tango sierra 5488
+05859 papa bravo 65535
+05860 kilo lima 4068
+05861 india papa 50299
+05862 romeo delta 55404
+05863 sierra tango 46013
+05864 foxtrot bravo 60446 changed
+05865 alpha kilo 20252 changed
+05866 charlie papa 33050
+05867 romeo charlie 10874
+05868 hotel delta 59596
+05869 mike kilo 31637
+05870 tango papa 4501
+05871 hotel alpha 78695 changed
+05872 hotel lima 52369 changed
+05873 november delta 1349
+05874 tango sierra 15379 changed
+05875 bravo foxtrot 89472 changed
+05876 charlie quebec 23754
+inserted after 05876 echo
+05877 oscar india 91374
+05878 charlie romeo 42776 changed
+inserted after 05878 juliet
+05879 charlie romeo 18354 changed
+05880 delta quebec 64369
+05881 quebec echo 7270 changed
+05882 foxtrot bravo 38048
+05883 hotel bravo 45428 changed
+05884 oscar golf 67660 changed
+05885 golf papa 63733
+05887 foxtrot mike 5750
+05888 kilo kilo 31025 changed
+05889 charlie romeo 20553 changed
+05890 hotel oscar 91852
+05891 delta delta 21552
+05892 echo echo 97039
+05893 tango sierra 3103
+05894 kilo foxtrot 47492 changed
+05895 november alpha 92852
+05896 quebec lima 83208
+05897 romeo delta 54869
+05898 bravo hotel 7030 changed
+05899 november tango 43036 changed
+05900 quebec oscar 50814 changed
+05901 charlie india 87123
+inserted after 05901 juliet
+05902 lima papa 52602
+05903 quebec hotel 18025
+05904 delta alpha 21233
+05905 charlie sierra 24483
+05906 november juliet 5383 changed
+05907 oscar november 78074 changed
+05908 lima tango 91457 changed
+05909 foxtrot sierra 54166
+05910 quebec charlie 8126 changed
+05911 hotel golf 19318
+05913 oscar papa 64639 changed
+05914 bravo quebec 1594
+05915 delta echo 28419 changed
+05916 juliet sierra 32547 changed
+05917 alpha juliet 17964
+inserted after 05917 papa
+05918 juliet kilo 47734 changed
+05919 juliet sierra 90176 changed
+05920 papa papa 62748
+05921 golf delta 22599
+05923 romeo charlie 19151
+05925 kilo lima 76824 changed
+05926 charlie sierra 21591
+05927 hotel november 82001
+05928 alpha mike 39469 changed
+05929 echo papa 19336 changed
+05930 golf charlie 37096 changed
+05931 mike alpha 25245
+05932 delta papa 83488 changed
+05933 juliet lima 44091 changed
+05934 echo papa 80595
+05935 quebec november 84677
+05936 foxtrot hotel 78509
+05937 quebec juliet 65160
+05939 alpha november 8694
+05940 papa november 54363 changed
+05941 echo bravo 48433
+05942 alpha juliet 97493 changed
+05943 november bravo 38496 changed
+05944 romeo tango 42872
+05945 papa romeo 42081 changed
+05946 sierra oscar 76424 changed
+05947 mike bravo 80748 changed
+05948 charlie november 4724 changed
+05949 sierra echo 61515
+05950 kilo charlie 90626
+05951 papa kilo 69827
+inserted after 05951 charlie
+05952 lima romeo 25808 changed
+05953 lima golf 22703 changed
+inserted after 05953 mike
+05954 bravo tango 92820 changed
+05955 tango quebec 29863
+05956 sierra november 31849 changed
+05957 alpha hotel 71217 changed
+05959 quebec november 36506
+05960 india tango 55554
+05961 golf tango 18255
+05962 juliet golf 90060
+05963 lima romeo 72470
+05964 kilo golf 60645
+05965 sierra quebec 22729
+05966 delta juliet 83701
+05967 hotel juliet 67174 changed
+05968 foxtrot mike 57011 changed
+05969 november juliet 36020 changed
+05970 romeo golf 89682 changed
+05971 india sierra 60172
+05973 india tango 9443
+05974 india delta 49356
+05975 romeo mike 428
+05976 charlie golf 33398
+05977 papa oscar 72174
+05978 sierra india 66993
+05979 india mike 79935 changed
+05980 india bravo 56060
+05981 charlie kilo 43290 changed
+05983 india alpha 20001 changed
+05984 foxtrot delta 47360
+05985 romeo sierra 49156 changed
+05986 india delta 71891
+05988 delta november 26855
+05989 romeo foxtrot 18232 changed
+05990 alpha delta 44250
+05991 tango india 37249
+05992 november hotel 30210
+05993 papa echo 24345 changed
+05994 golf hotel 63697 changed
+05995 lima hotel 19884
+05996 charlie golf 67460 changed
+05997 kilo hotel 22523
+05998 mike golf 71003
+05999 tango alpha 21023

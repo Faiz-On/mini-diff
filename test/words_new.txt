@@ -1,0 +1,9 @@
+Diff++ Lab Report - Week 4
+
+The program reads two text files and compares them line by line.
+Each distinct line is stored in a hash map and given a unique integer ID.
+Myers' greedy algorithm then finds the shortest edit script in O(ND) time.
+The result is shown side by side, with deleted lines in red and inserted lines in green.
+Testing was done on 5,000 random pairs of files.
+Two tests failed at first because of a bug in the backtracking step.
+Submitted by: Group 4, Section A
